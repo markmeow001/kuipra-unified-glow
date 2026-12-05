@@ -50,7 +50,7 @@ faq:
 - **你一年後還會在。**SEO 投報率最大的預測因子,就是撐得夠久、收得到成果。
 - **你的客人買前會做功課**——診所、裝修、顧問、任何高單價。衛教型內容累積的信任,廣告買不到。
 - **「附近」搜尋是你的主食。**以我們的經驗，對本地意圖搜尋，地圖前三名的產出對多數在地生意勝過付費版位，而且地圖包幾乎一定在：Whitespark 2025 年在美國三個城市收集 540 組查詢，有本地意圖的查詢中 93% 出現地圖包（[Whitespark](https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/)）。地圖排名是免費蓋出來的：完整的 [Google 商家檔案](/zh/blog/google-business-profile-guide-vancouver/)、穩定的[評論](/zh/blog/google-reviews-management-guide/)、[一致的目錄資料](/zh/blog/local-business-citations-guide/)。
-- **AI 搜尋的紅利：**能排名的清楚、事實型內容，正是 [ChatGPT 和 AI 助理推薦商家時引用的東西](/zh/blog/generative-engine-optimization-guide/)，而它們挑本地商家時看的訊號，大多也是 SEO 在累積的那些（[AI 助理怎麼挑商家](/zh/blog/how-ai-assistants-recommend-local-businesses/)）。廣告也開始進到 AI 答案裡：Google 已在 AI 摘要裡放「贊助」廣告（下一段細說），OpenAI 也在 2026 年 2 月於美國開始測試 ChatGPT 廣告，並表示廣告不會影響 ChatGPT 給你的答案（[The Register](https://www.theregister.com/2026/02/10/openai_ads)）。但廣告是答案旁邊一個有標示的版位；要成為答案裡被點名的那一家，還是得自己掙。
+- **AI 搜尋的紅利：**能排名的清楚、事實型內容，正是 [ChatGPT 和 AI 助理推薦商家時引用的東西](/zh/blog/generative-engine-optimization-guide/)，而它們挑本地商家時看的訊號，大多也是 SEO 在累積的那些（[AI 助理怎麼挑商家](/zh/blog/how-ai-assistants-recommend-local-businesses/)）。廣告也開始進到 AI 答案裡：Google 已在 AI 摘要裡放「贊助」廣告（下一段細說），OpenAI 也在 2026 年 2 月於美國開始測試 ChatGPT 廣告，並表示廣告不會影響 ChatGPT 給你的答案（[The Register](https://www.theregister.com/2026/02/10/openai_ads)），它的[更新紀錄](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)也顯示，2026 年 4 月起已在加拿大對免費版和 Go 方案的使用者推出廣告。但廣告是答案旁邊一個有標示的版位；要成為答案裡被點名的那一家，還是得自己掙。
 
 ## 2025–2026 年廣告端的變化
 
