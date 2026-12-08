@@ -2,7 +2,7 @@
 title: '溫哥華美業行銷攻略：把預約表填滿的打法'
 description: '美髮、美甲、美睫、皮膚管理——溫哥華美業怎麼把行事曆填滿：Google 地圖、前後對比內容、小紅書、回訪預約系統與防 no-show。'
 pubDate: 2026-08-12
-updatedDate: 2026-11-06
+updatedDate: 2026-12-08
 lang: zh
 translationKey: beauty-salon-marketing
 category: local-marketing
@@ -38,7 +38,7 @@ faq:
 - **照片就是菜單。**上傳真實作品（不要圖庫）、店內環境照，每月更新。就我們的經驗，美業客人會**像翻作品集一樣翻你的 GBP 照片**，翻完才決定預約。
 - **評論，每位客人都用同一套方式邀。**提到服務名稱的具體評論，確實可能幫你對上「Richmond gel-X」這類搜尋，但你不能替客人寫稿。Google 2026 年的政策寫明，商家不應要求客人寫進特定內容、不應在客人還在店裡時施壓，也不能只挑會滿意的客人邀請（[Google 政策](https://support.google.com/contributionpolicy/answer/7400114)）。櫃檯放一張 QR code，每位客人離店後收到的訊息裡都附上評論連結，怎麼寫交給她自己。服務名稱取得清楚（下面會講），客人自然就有字可用，不用你開口。完整系統在我們的[評論經營指南](/zh/blog/google-reviews-management-guide/)。
 - **接好預約連結**，讓搜到你的人兩個點擊內訂到位子。
-- **其他平台的資料也要一致。**把一模一樣的店名、地址、營業時間和預約連結同步到 Bing Places 和 Apple Business Connect，目錄網站上的資料也保持一致。我們的 [Bing Places 設定教學](/zh/blog/bing-places-setup-guide/)和[引用版圖指南](/zh/blog/local-business-citations-guide/)講了先後順序。
+- **其他平台的資料也要一致。**把一模一樣的店名、地址、營業時間和預約連結同步到 Bing Places 和 Apple Business（管理 Apple 地圖商家資訊卡的免費工具，2026 年 4 月 14 日取代了 Apple Business Connect，[Apple](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/)），目錄網站上的資料也保持一致。我們的 [Bing Places 設定教學](/zh/blog/bing-places-setup-guide/)和[引用版圖指南](/zh/blog/local-business-citations-guide/)講了先後順序。
 
 ## 用「街區」思考，不要只想著「溫哥華」
 
@@ -55,6 +55,7 @@ faq:
 
 - **每次都拍「後」。**固定同一個角落、同一組光（一盞便宜的環形燈就能讓每張椅子變攝影棚），每位客人五秒鐘。先徵求同意，要拍到臉就另外再問一次；就我們的經驗，很多客人被問到其實很開心。
 - **短影音勝過靜態照。**變身揭曉、凝膠固化、捲度放下來的那一刻——15 秒，不用講話。就我們看到的，這是美業最被浪費的免費流量；開頭怎麼抓人、小工作室撐得住哪幾種格式，可以看我們的[短影音實戰](/zh/blog/short-form-video-guide-vancouver/)。
+- **成果要是真的。**修到改變成果的照片，或用 AI「美化」過的完成照，騙到的正是那個在考慮要不要信任你的客人。Google 要求商家照片反映真實樣貌，不能大幅修改或過度使用濾鏡、AI（[Google](https://support.google.com/business/answer/6123536)）；而從 2026 年 12 月 2 日起，在 Instagram 和 Facebook 上沒加標示的擬真 AI 生成或 AI 修改圖片，不會再被推薦給新受眾（[Meta 透明度中心](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media)）。好的光線比任何濾鏡都有用。
 - **給招牌服務取名字。**「玻璃肌煥膚」會被指名、被搜尋；「臉部護理 3 號」不會。這就是我們在 [Aritzia 拆解](/zh/blog/aritzia-social-strategy-teardown/)講過的「有名字的產品」機制。
 
 ## 小紅書紅利（溫哥華限定）

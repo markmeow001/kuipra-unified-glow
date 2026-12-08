@@ -2,7 +2,7 @@
 title: 'Beauty Salon Marketing in Vancouver: The Booked-Solid Playbook'
 description: 'Hair, nails, lashes, skin — how Vancouver beauty businesses fill their calendars: Google Maps, before-and-afters, Xiaohongshu, rebooking systems and no-show defence.'
 pubDate: 2026-08-12
-updatedDate: 2026-11-06
+updatedDate: 2026-12-08
 lang: en
 translationKey: beauty-salon-marketing
 category: local-marketing
@@ -38,7 +38,7 @@ Beauty searches are overwhelmingly local and time-pressed: "nails near me," "bal
 - **Photos are the menu.** Load real work (not stock), interior shots, and refresh monthly. In our experience, beauty clients scroll GBP photos like a portfolio before they book.
 - **Reviews, asked for the same way every time.** Detailed reviews that mention a service can help you match searches like "gel-X Richmond," but you can't script them. Google's 2026 policy says businesses should not ask customers to include specific content, pressure them to review while they're on the premises, or ask only the clients they expect to be happy ([Google policy](https://support.google.com/contributionpolicy/answer/7400114)). Put a QR code on the front desk, include the review link in the post-visit message every client gets, and leave the wording to them. Clear service names (more on that below) give clients the words without you asking. The full system is in our [reviews guide](/blog/google-reviews-management-guide/).
 - **Booking link wired in** so a searcher can go from Maps to a booked slot in two taps.
-- **The same details everywhere else.** Copy your exact name, address, hours and booking link to Bing Places and Apple Business Connect, then keep directory listings consistent. Our [Bing Places walkthrough](/blog/bing-places-setup-guide/) and [citations guide](/blog/local-business-citations-guide/) cover the order to do it in.
+- **The same details everywhere else.** Copy your exact name, address, hours and booking link to Bing Places and Apple Business (Apple's free tool for your Maps place card, which replaced Apple Business Connect on April 14, 2026, [Apple](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/)), then keep directory listings consistent. Our [Bing Places walkthrough](/blog/bing-places-setup-guide/) and [citations guide](/blog/local-business-citations-guide/) cover the order to do it in.
 
 ## Think in neighbourhoods, not "Vancouver"
 
@@ -55,6 +55,7 @@ You don't need content ideas; you produce content with every appointment. What y
 
 - **Shoot the after, every time.** Same corner of the studio, same light (an inexpensive ring light makes every chair a studio), five seconds per client. Consent first, and ask separately before showing a face; in our experience many clients are flattered to be asked.
 - **Short video beats stills.** The transformation reveal, the gel cure, the curl drop — 15 seconds, no talking needed. In our experience it's the most under-used free reach in the industry, and our [short-form video playbook](/blog/short-form-video-guide-vancouver/) covers the hooks and formats a small studio can keep up.
+- **Keep the results real.** Retouching that changes the result, or an AI-"improved" after shot, misleads the exact client deciding whether to trust you. Google asks for profile photos that represent reality, with no significant alterations or excessive use of filters or AI ([Google](https://support.google.com/business/answer/6123536)). And since December 2, 2026, realistic AI-generated or AI-altered images posted without a label on Instagram and Facebook are no longer suggested to new audiences ([Meta Transparency Center](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media)). Good light does more than any filter.
 - **Name your signature services.** "The Glass Skin Facial" gets asked for by name and searched by name; "Facial #3" doesn't. It's the same named-product mechanic we broke down in our [Aritzia teardown](/blog/aritzia-social-strategy-teardown/).
 
 ## The Xiaohongshu advantage (Vancouver-specific)
