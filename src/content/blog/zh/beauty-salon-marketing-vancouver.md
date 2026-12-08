@@ -77,4 +77,4 @@ faq:
 
 檔案和作品集還很弱就投廣告（等於花錢請人看一間空店面；這種流量要花多少，可以看我們的[溫哥華行銷渠道價格全解析](/zh/blog/vancouver-marketing-channels-costs/)）。追跟你手藝無關的 TikTok 流行。以及六個半死的平台——一個經營到位的視覺渠道加一個無懈可擊的 Google 檔案，比什麼都做更能填滿椅子。
 
-經營沙龍或工作室、想把這套變成針對你預約表的具體計畫？寫信給 [info@kuipra.ca](mailto:info@kuipra.ca)——我們用中英雙語服務大溫美業，上面這些視覺渠道都在我們[社群媒體經營](/zh/services/social-media-management/)服務的範圍內。
+經營沙龍或工作室、想把這套變成針對你預約表的具體計畫？寫信給 [info@kuipra.ca](mailto:info@kuipra.ca)——我們用中英雙語服務大溫美業，上面這些視覺渠道都在我們[社群媒體經營](/zh/services/social-media-management/)服務的範圍內。我們怎麼跟沙龍和工作室合作、遵守哪些規則，都整理在[美業行銷頁](/zh/industries/beauty/)。

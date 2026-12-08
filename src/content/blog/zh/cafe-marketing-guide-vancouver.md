@@ -65,4 +65,4 @@ faq:
 
 對一個大半靠體驗、利潤又薄的產品過度依賴外送平台。角落和檔案還沒建好就投廣告（等於在宣傳一間不值得發文的店）。複製上個月爆紅那家店的裝潢風格——打卡經濟獎勵的是*有識別度*，不是*一模一樣*。還有用 AI 生成或「美化」的飲品照：Google 要求商家照片反映真實樣貌，不能大幅修改或過度使用濾鏡、AI（[Google](https://support.google.com/business/answer/6123536)）；而從 2026 年 12 月 2 日起，在 Instagram 和 Facebook 上沒加標示的擬真 AI 圖片，不會再被推薦給新受眾（[Meta 透明度中心](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media)）。窗邊拍的那杯真飲品，就是最好的貼文。
 
-正要開店，或想把一間安靜的店救起來？視覺識別、開幕內容、雙語渠道系統都是我們的本業，從[社群經營管理](/zh/services/social-media-management/)到[小紅書與微信](/zh/services/chinese-marketing/)都能接手：[info@kuipra.ca](mailto:info@kuipra.ca)。
+正要開店，或想把一間安靜的店救起來？視覺識別、開幕內容、雙語渠道系統都是我們的本業，從[社群經營管理](/zh/services/social-media-management/)到[小紅書與微信](/zh/services/chinese-marketing/)都能接手：[info@kuipra.ca](mailto:info@kuipra.ca)。我們的做法和遵守的規則，整理在[咖啡店與烘焙坊行銷頁](/zh/industries/cafes/)。
