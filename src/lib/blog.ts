@@ -22,8 +22,12 @@ export async function getPosts(lang: 'en' | 'zh'): Promise<Post[]> {
     (p) =>
       p.data.lang === lang && !p.data.draft && p.data.pubDate.valueOf() <= now,
   );
+  // Many posts share a pubDate; break ties by id so the order doesn't
+  // depend on how the content loader happens to enumerate files.
   return posts.sort(
-    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+    (a, b) =>
+      b.data.pubDate.valueOf() - a.data.pubDate.valueOf() ||
+      (a.id < b.id ? -1 : a.id > b.id ? 1 : 0),
   );
 }
 

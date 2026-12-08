@@ -101,3 +101,4 @@ git config core.hooksPath .githooks
 - 批次插入 quickAnswer 可參考 `scripts/add-quick-answers.py`(冪等,已含 2026-08 批次)。
 - IndexNow 於部署時自動提交變更頁面,無需手動。
 - 中文粗體:`astro.config.mjs` 掛了 `remark-cjk-friendly`(2026-12-08)。原本 `**標題。**文字` 這種標記貼著全形標點又接中文字的寫法,標準 CommonMark 不認、頁面會露出 `**`(當時約 40 篇 zh 文受影響)。現在照常寫 `**…**` 即可;同批 14 個 zh 檔裡先前轉成的 `<strong>` 保留,效果相同。
+- Astro 7(2026-12-08 從 5 升上來):Markdown 刻意用 `@astrojs/markdown-remark` 的 `unified()` 處理器,不用 Astro 7 預設的 Sätteri——因為上面那個中文粗體外掛是 remark 外掛,換掉會讓 `**` 又露出來。`compressHTML: true` 也是刻意的(Astro 7 預設改成 JSX 規則,會吃掉相鄰行內元素之間的空格)。文章同一天發布時,列表依 id 字母序排(`src/lib/blog.ts`)。
