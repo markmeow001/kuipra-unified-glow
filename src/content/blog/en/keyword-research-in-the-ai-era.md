@@ -2,7 +2,7 @@
 title: 'Keyword Research in the AI Era: Intent Beats Volume'
 description: 'AI Overviews and assistants are absorbing generic searches. Here is how small businesses should do keyword research now — mine real questions, target intent, win the long tail.'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-08
 lang: en
 translationKey: keyword-research-ai-era
 category: ai-marketing
@@ -23,7 +23,7 @@ faq:
   - q: 'Where can I find keyword ideas without paying for a tool?'
     a: 'Four free sources cover most needs: search engine autocomplete, the People Also Ask box, your own Google Search Console query report, and the exact language customers use in reviews, emails, and sales calls. Together they surface the real questions your buyers ask, in the words they actually use.'
   - q: 'Can Search Console show me which of my keywords trigger AI Overviews?'
-    a: 'Not by keyword. Since August 31, 2026, every site has a Generative AI performance report in Search Console, but it shows impressions in AI Overviews and AI Mode broken down by page, country, device and date, with no query list. Traffic from those features is also counted inside the regular Performance report under the Web search type, so do your query research there and use the new report to see which pages AI features are picking up.'
+    a: 'Not by keyword. Since August 31, 2026, every site has a Generative AI performance report in Search Console, broken down by page, country, device and date. Since December 1, 2026 it shows clicks and click-through rate as well as impressions, and some sites also get broad query groups in the Insights report, but there is still no list of individual queries. Traffic from those features is also counted inside the regular Performance report under the Web search type, so do your query research there and use the new report to see which pages AI features are picking up.'
 ---
 
 For years, keyword research meant one thing: find terms with high search volume and tolerable competition, then write pages to match. That playbook is breaking — not because search is dying, but because a growing share of answers now come from AI Overviews and assistants instead of blue links.
@@ -88,7 +88,7 @@ You can do all of the above without a subscription:
 
 1. **Autocomplete** — type your service plus "for", "vs", "in", and read what suggests. That's real query data.
 2. **People Also Ask** — expand a few entries and the box refreshes with more; it maps question clusters for you.
-3. **Google Search Console** — the queries you *almost* rank for (positions 8–20) are your cheapest wins. Traffic from AI Overviews and AI Mode is counted in the same Performance report, under the "Web" search type. Since August 31, 2026, every site also gets a Generative AI performance report showing which pages appear in those features, but it reports impressions only, by page, country, device and date, with no query list ([Search Console Help](https://support.google.com/webmasters/answer/16984139)). The keyword work still happens in the main report.
+3. **Google Search Console** — the queries you *almost* rank for (positions 8–20) are your cheapest wins. Traffic from AI Overviews and AI Mode is counted in the same Performance report, under the "Web" search type. Since August 31, 2026, every site also gets a Generative AI performance report showing which pages appear in those features, broken down by page, country, device and date ([Search Console Help](https://support.google.com/webmasters/answer/16984139)). It launched with impressions only; since December 1, 2026 it also shows clicks and click-through rate, and Google is rolling out broad AI query groups to a subset of sites in the Insights report ([Google Search Central](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)). There is still no list of individual queries. The keyword work still happens in the main report.
 4. **Review language** — the exact phrases customers use are the phrases future customers search with.
 
 What about Google Keyword Planner? Google calls it a free tool ([Google](https://business.google.com/us/ad-tools/keyword-planner/)), but you have to finish setting up a Google Ads account, billing details included, before it will suggest keywords ([Google Ads Help](https://support.google.com/google-ads/answer/7337243)). It's useful for seasonality and the rough size of broad demand. It's weakest exactly where small businesses win: Google notes that keywords with very low search volumes aren't discoverable in it, and that is where a lot of local, question-shaped demand lives. If you do run a small ads test, its search terms report shows the searches that actually triggered your ads, which is the sequence we lay out in [Google Ads vs. SEO](/blog/google-ads-vs-seo-small-business/).

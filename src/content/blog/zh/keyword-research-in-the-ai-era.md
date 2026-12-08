@@ -2,7 +2,7 @@
 title: 'AI 時代的關鍵字研究：搜尋意圖比搜尋量重要'
 description: 'AI Overview 和 AI 助理正在吸走泛用型搜尋。小企業的關鍵字研究該怎麼做：挖掘真實問題、鎖定意圖、贏在長尾。'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-08
 lang: zh
 translationKey: keyword-research-ai-era
 category: ai-marketing
@@ -23,7 +23,7 @@ faq:
   - q: '不付費買工具，去哪裡找關鍵字靈感？'
     a: '四個免費來源就能覆蓋大部分需求：搜尋引擎的自動完成建議、People Also Ask（相關問題）區塊、你自己的 Google Search Console 查詢報表，以及客戶在評論、郵件、銷售對話裡的原話。它們共同呈現買家真正在問的問題，以及他們實際使用的措辭。'
   - q: 'Search Console 看得到哪些關鍵字會觸發 AI Overview 嗎？'
-    a: '看不到關鍵字層級。2026 年 8 月 31 日起，所有網站的 Search Console 都有「生成式 AI 成效報表」，但它只列出你在 AI Overview 和 AI 模式裡的曝光次數，能按網頁、國家、裝置和日期拆，沒有查詢清單。這些 AI 功能帶來的流量，也已經算進一般成效報表的「網頁」搜尋類型裡。所以查詢研究照樣在一般報表做，新報表拿來看哪些網頁被 AI 功能選中。'
+    a: '看不到關鍵字層級。2026 年 8 月 31 日起，所有網站的 Search Console 都有「生成式 AI 成效報表」，能按網頁、國家、裝置和日期拆。2026 年 12 月 1 日起，除了曝光次數，也看得到點擊次數和點閱率，部分網站的「深入分析」報表還會出現粗略的 AI 查詢群組，但仍然沒有個別查詢清單。這些 AI 功能帶來的流量，也已經算進一般成效報表的「網頁」搜尋類型裡。所以查詢研究照樣在一般報表做，新報表拿來看哪些網頁被 AI 功能選中。'
 ---
 
 多年來，關鍵字研究只有一套玩法：找出搜尋量高、競爭還能接受的詞，然後圍繞它寫頁面。這套玩法正在失效——不是因為搜尋消失了，而是因為越來越多答案來自 AI Overview 和 AI 助理，而不是藍色連結。
@@ -88,7 +88,7 @@ faq:
 
 1. **自動完成**——輸入你的服務加上「怎麼」「還是」「多少錢」，看搜尋框建議什麼。那是真實查詢資料。
 2. **People Also Ask**——展開幾條，區塊會補充更多；它等於免費幫你畫問題群地圖。
-3. **Google Search Console**——那些你「差一點」排上的查詢（第 8–20 名）是成本最低的勝利。AI Overview 和 AI 模式帶來的流量，也算在同一份成效報表的「網頁」搜尋類型裡。2026 年 8 月 31 日起，每個網站另外多了一份「生成式 AI 成效報表」，看得到哪些網頁出現在這些功能裡，但只有曝光次數，按網頁、國家、裝置、日期拆，沒有查詢清單（[Search Console 說明，英文](https://support.google.com/webmasters/answer/16984139)）。關鍵字研究還是要回到一般報表做。
+3. **Google Search Console**——那些你「差一點」排上的查詢（第 8–20 名）是成本最低的勝利。AI Overview 和 AI 模式帶來的流量，也算在同一份成效報表的「網頁」搜尋類型裡。2026 年 8 月 31 日起，每個網站另外多了一份「生成式 AI 成效報表」，看得到哪些網頁出現在這些功能裡，按網頁、國家、裝置、日期拆（[Search Console 說明，英文](https://support.google.com/webmasters/answer/16984139)）。這份報表剛推出時只有曝光次數，2026 年 12 月 1 日起加上了點擊次數和點閱率，Google 也正逐步對部分網站開放「深入分析」報表裡的 AI 查詢群組（[Google 搜尋中心，英文](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)），但仍然沒有個別查詢清單。關鍵字研究還是要回到一般報表做。
 4. **評論措辭**——現有客戶用的詞，就是未來客戶搜尋時會打的詞。
 
 那 Google 關鍵字規劃工具（Keyword Planner）呢？Google 說它是免費工具（[Google，英文](https://business.google.com/us/ad-tools/keyword-planner/)），但你得先把 Google Ads 帳戶設定完成，包括填好付款資料，它才會給你關鍵字建議（[Google Ads 說明，英文](https://support.google.com/google-ads/answer/7337243)）。拿來看季節變化、估大方向的需求規模很好用；但它偏偏在小生意最能贏的地方最弱：Google 自己註明，搜尋量非常低的關鍵字在工具裡找不到，而大量在地、問句型的需求就落在那裡。如果你有跑小額廣告測試，「搜尋字詞報表」會列出實際觸發廣告的搜尋，這個順序我們在 [Google 廣告 vs SEO](/zh/blog/google-ads-vs-seo-small-business/) 裡講過。
