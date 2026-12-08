@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import remarkCjkFriendly from 'remark-cjk-friendly';
 
 // https://astro.build/config
 export default defineConfig({
@@ -14,5 +15,12 @@ export default defineConfig({
   ],
   build: {
     format: 'directory',
+  },
+  markdown: {
+    // Plain CommonMark won't close `**bold**` when a marker sits between
+    // full-width punctuation and a CJK character (e.g. `**標題。**文字`), which
+    // left literal asterisks across the zh journal. This applies CJK-friendly
+    // emphasis rules.
+    remarkPlugins: [remarkCjkFriendly],
   },
 });
