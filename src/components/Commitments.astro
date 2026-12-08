@@ -1,0 +1,129 @@
+---
+/**
+ * "What we won't do" block. The homepage (public/index.html) carries a static
+ * copy of the same four items — keep both in sync when editing.
+ */
+interface Props {
+  lang: 'en' | 'zh';
+}
+
+const { lang } = Astro.props;
+
+const COPY = {
+  en: {
+    eyebrow: 'Our commitments',
+    heading: "What we won't do",
+    intro:
+      'Marketing has plenty of shortcuts that work for a month and cost you for years. These are the ones we turn down.',
+    items: [
+      {
+        title: 'Guarantee rankings or AI mentions',
+        body: 'No one controls what Google or ChatGPT shows. We commit to the work, and we report honestly on what it moves.',
+      },
+      {
+        title: 'Buy, filter or script reviews',
+        body: "Google's rules ban incentives and asking only happy customers, and some B.C. health colleges ban asking at all. We build review habits that stay inside the rules.",
+      },
+      {
+        title: 'Stuff keywords or fake listings',
+        body: 'Keyword-stuffed business names and made-up locations can get a Google profile suspended. We fix your real information instead.',
+      },
+      {
+        title: 'Invent results',
+        body: 'No made-up case studies, testimonials or statistics. Our case study is a real client, and the brand analyses in our journal are labelled as analyses of public brands.',
+      },
+    ],
+  },
+  zh: {
+    eyebrow: '我們的承諾',
+    heading: '我們不做的事',
+    intro: '行銷有很多捷徑，有效一個月，後患好幾年。以下這些，我們不接。',
+    items: [
+      {
+        title: '保證排名或 AI 推薦',
+        body: '沒有人能控制 Google 或 ChatGPT 顯示什麼。我們承諾的是把事情做好，並誠實回報實際帶來的變化。',
+      },
+      {
+        title: '買評論、篩選評論、代寫評論',
+        body: 'Google 禁止用好處換評論，也禁止只邀請滿意的客人；BC 部分醫療學院甚至完全禁止邀評。我們建立的是在規則內的評論習慣。',
+      },
+      {
+        title: '塞關鍵字、登記假地點',
+        body: '在商家名稱塞關鍵字、登記不存在的地點，都可能讓 Google 商家檔案被停權。我們修的是你真實的資料。',
+      },
+      {
+        title: '捏造成效',
+        body: '不編案例、不編推薦見證、不編數據。我們的客戶案例是真實客戶，專欄裡的品牌拆解都標明是公開品牌分析。',
+      },
+    ],
+  },
+} as const;
+
+const c = COPY[lang];
+---
+
+<section class="commit">
+  <p class="journal-eyebrow">{c.eyebrow}</p>
+  <h2>{c.heading}</h2>
+  <p class="commit-intro">{c.intro}</p>
+  <ul>
+    {c.items.map((item) => (
+      <li>
+        <h3>{item.title}</h3>
+        <p>{item.body}</p>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  .commit {
+    margin-top: 72px;
+    padding: 48px;
+    background: var(--deep);
+    color: var(--paper);
+  }
+  .commit h2 {
+    font-family: var(--serif);
+    font-size: 30px;
+    margin: 12px 0 12px;
+  }
+  .commit-intro {
+    max-width: 640px;
+    opacity: 0.8;
+    line-height: 1.7;
+    font-weight: 300;
+  }
+  .commit ul {
+    list-style: none;
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 48px;
+  }
+  .commit h3 {
+    font-family: var(--serif);
+    font-size: 19px;
+    margin-bottom: 8px;
+  }
+  .commit h3::before {
+    content: '✕ ';
+    color: var(--orange);
+    font-family: var(--mono);
+    font-size: 15px;
+  }
+  .commit li p {
+    opacity: 0.78;
+    line-height: 1.65;
+    font-weight: 300;
+    font-size: 15px;
+  }
+  @media (max-width: 760px) {
+    .commit {
+      padding: 36px 24px;
+    }
+    .commit ul {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

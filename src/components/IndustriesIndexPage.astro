@@ -1,0 +1,153 @@
+---
+import BlogLayout from '../layouts/BlogLayout.astro';
+import ContactForm from './ContactForm.astro';
+import { INDUSTRIES } from '../data/industries';
+
+interface Props {
+  lang: 'en' | 'zh';
+}
+
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const prefix = zh ? '/zh' : '';
+const base = `${prefix}/industries/`;
+const altBase = `${zh ? '' : '/zh'}/industries/`;
+const SITE = 'https://www.kuipra.ca';
+
+const title = zh
+  ? '產業方案｜溫哥華餐廳與診所行銷｜Kuipra Communications'
+  : 'Industries | Restaurant & Clinic Marketing Vancouver | Kuipra';
+const intro = zh
+  ? '不同產業的客人，用不同的方式找到你，要守的規則也不一樣。這裡是我們針對特定產業整理的做法。'
+  : 'Customers find a restaurant differently from a clinic, and the rules each business works under differ too. Here is how we approach specific industries.';
+
+const listLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: INDUSTRIES.map((ind, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: ind[lang].heading,
+    url: `${SITE}${base}${ind.slug}/`,
+  })),
+};
+---
+
+<BlogLayout
+  lang={lang}
+  title={title}
+  description={intro}
+  path={base}
+  altPath={altBase}
+  active="services"
+  jsonLd={[listLd]}
+>
+  <div class="ii">
+    <header>
+      <p class="journal-eyebrow">{zh ? '產業方案 · 溫哥華' : 'Industries · Vancouver'}</p>
+      <h1>{zh ? '產業方案' : 'Industries'}</h1>
+      <p class="ii-intro">{intro}</p>
+    </header>
+
+    <div class="ii-list">
+      {INDUSTRIES.map((ind) => (
+        <a href={`${base}${ind.slug}/`} class="ii-card">
+          <img src={ind.heroImage} alt="" loading="lazy" />
+          <div>
+            <h2>{ind[lang].heading}</h2>
+            <p>{ind[lang].intro}</p>
+            <span>{zh ? '了解更多 →' : 'Learn more →'}</span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <p class="ii-other">
+      {zh ? '你的產業不在上面？請看' : 'In a different industry? See'}
+      <a href={`${prefix}/services/`}>{zh ? '所有服務' : 'all our services'}</a>
+      {zh ? '，或申請' : ', or request a'}
+      <a href={`${prefix}/audit/`}>{zh ? '免費 AI 能見度健檢' : 'free AI visibility check'}</a>{zh ? '。' : '.'}
+    </p>
+  </div>
+
+  <ContactForm lang={lang} service="industries-index" />
+</BlogLayout>
+
+<style>
+  .ii {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 80px 48px 0;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(36px, 5vw, 56px);
+    margin-top: 16px;
+  }
+  .ii-intro {
+    margin-top: 20px;
+    max-width: 640px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    font-weight: 300;
+  }
+  .ii-list {
+    margin-top: 56px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .ii-card {
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--paper-pure);
+    border: 1px solid var(--rule);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .ii-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(13, 13, 13, 0.08);
+  }
+  .ii-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+  }
+  .ii-card div {
+    padding: 24px;
+  }
+  .ii-card h2 {
+    font-family: var(--serif);
+    font-size: 24px;
+  }
+  .ii-card p {
+    margin-top: 12px;
+    color: var(--ink-soft);
+    line-height: 1.65;
+    font-weight: 300;
+  }
+  .ii-card span {
+    display: inline-block;
+    margin-top: 16px;
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--orange);
+  }
+  .ii-other {
+    margin-top: 40px;
+    color: var(--ink-soft);
+  }
+  .ii-other a {
+    color: var(--orange);
+  }
+  @media (max-width: 760px) {
+    .ii {
+      padding: 56px 24px 0;
+    }
+    .ii-list {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

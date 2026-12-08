@@ -720,6 +720,29 @@
   }
   button.team-toggle.open .toggle-arrow { transform: rotate(180deg); }
 
+  /* ── COMMITMENTS ─────────────────────────────── */
+  #commitments { background: var(--deep); color: var(--paper); padding: 100px 48px; }
+  .commit-inner { max-width: 1100px; margin: 0 auto; }
+  #commitments .section-label { color: var(--orange); }
+  .commit-headline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 52px); font-weight: 700;
+    line-height: 1.1; letter-spacing: -0.02em; margin-top: 8px;
+  }
+  .commit-intro { margin-top: 20px; max-width: 640px; font-size: 17px; line-height: 1.7; opacity: 0.8; font-weight: 300; }
+  .commit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 64px; margin-top: 48px; }
+  .commit-item h3 { font-family: 'Playfair Display', serif; font-size: 21px; margin-bottom: 10px; }
+  .commit-item h3::before { content: '✕ '; color: var(--orange); font-family: 'DM Mono', monospace; font-size: 16px; }
+  .commit-item p { opacity: 0.75; line-height: 1.7; font-weight: 300; font-size: 15px; }
+  .cta-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 18px; }
+  .cta-audit { color: white; font-size: 15px; opacity: 0.9; }
+  .cta-audit:hover { opacity: 1; }
+  @media (max-width: 768px) {
+    #commitments { padding: 72px 20px; }
+    .commit-grid { grid-template-columns: 1fr; gap: 28px; }
+    .cta-actions { align-items: flex-start; }
+  }
+
   /* ── CTA BAND ────────────────────────────────── */
   #cta {
     background: var(--orange);
@@ -1504,6 +1527,7 @@
     <a href="#projects" data-en="Work" data-zh="案例">Work</a>
     <a href="#team" data-en="Team" data-zh="團隊">Team</a>
     <a href="/blog/" data-zh-href="/zh/blog/" data-en-href="/blog/" data-en="Journal" data-zh="專欄">Journal</a>
+    <a href="/audit/" data-zh-href="/zh/audit/" data-en-href="/audit/" data-en="Free AI check" data-zh="免費 AI 健檢" style="color:var(--orange);">Free AI check</a>
     <a class="lang-toggle-desktop" href="/zh/" style="font-family:'DM Mono',monospace;font-size:14px;letter-spacing:0.08em;color:var(--ink-soft);text-decoration:none;padding:0;opacity:0.7;transition:opacity 0.2s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.7">中文</a>
     <a href="#" onclick="openModal();return false;" class="nav-cta" data-en="Get in touch" data-zh="聯繫我們">Get in touch</a>
   </div>
@@ -1521,6 +1545,7 @@
   <a href="#projects" onclick="closeMenu()" data-en="Work" data-zh="案例">Work</a>
   <a href="#team" onclick="closeMenu()" data-en="Team" data-zh="團隊">Team</a>
   <a href="/blog/" data-zh-href="/zh/blog/" data-en-href="/blog/" data-en="Journal" data-zh="專欄">Journal</a>
+  <a href="/audit/" data-zh-href="/zh/audit/" data-en-href="/audit/" data-en="Free AI check" data-zh="免費 AI 健檢">Free AI check</a>
   <a href="#" onclick="openModal();return false;" class="nav-mobile-cta" data-en="Get in touch" data-zh="聯繫我們">Get in touch</a>
 </div>
 
@@ -1754,13 +1779,41 @@
 </section>
 
 <!-- CTA BAND -->
+<!-- COMMITMENTS (keep in sync with src/components/Commitments.astro) -->
+<section id="commitments">
+  <div class="commit-inner">
+    <div class="section-label reveal" data-en="Our commitments" data-zh="我們的承諾">Our commitments</div>
+    <h2 class="commit-headline reveal" data-en="What we won't do" data-zh="我們不做的事">What we won't do</h2>
+    <p class="commit-intro reveal" data-en="Marketing has plenty of shortcuts that work for a month and cost you for years. These are the ones we turn down." data-zh="行銷有很多捷徑，有效一個月，後患好幾年。以下這些，我們不接。">Marketing has plenty of shortcuts that work for a month and cost you for years. These are the ones we turn down.</p>
+    <div class="commit-grid">
+      <div class="commit-item reveal">
+        <h3 data-en="Guarantee rankings or AI mentions" data-zh="保證排名或 AI 推薦">Guarantee rankings or AI mentions</h3>
+        <p data-en="No one controls what Google or ChatGPT shows. We commit to the work, and we report honestly on what it moves." data-zh="沒有人能控制 Google 或 ChatGPT 顯示什麼。我們承諾的是把事情做好，並誠實回報實際帶來的變化。">No one controls what Google or ChatGPT shows. We commit to the work, and we report honestly on what it moves.</p>
+      </div>
+      <div class="commit-item reveal">
+        <h3 data-en="Buy, filter or script reviews" data-zh="買評論、篩選評論、代寫評論">Buy, filter or script reviews</h3>
+        <p data-en="Google's rules ban incentives and asking only happy customers, and some B.C. health colleges ban asking at all. We build review habits that stay inside the rules." data-zh="Google 禁止用好處換評論，也禁止只邀請滿意的客人；BC 部分醫療學院甚至完全禁止邀評。我們建立的是在規則內的評論習慣。">Google's rules ban incentives and asking only happy customers, and some B.C. health colleges ban asking at all. We build review habits that stay inside the rules.</p>
+      </div>
+      <div class="commit-item reveal">
+        <h3 data-en="Stuff keywords or fake listings" data-zh="塞關鍵字、登記假地點">Stuff keywords or fake listings</h3>
+        <p data-en="Keyword-stuffed business names and made-up locations can get a Google profile suspended. We fix your real information instead." data-zh="在商家名稱塞關鍵字、登記不存在的地點，都可能讓 Google 商家檔案被停權。我們修的是你真實的資料。">Keyword-stuffed business names and made-up locations can get a Google profile suspended. We fix your real information instead.</p>
+      </div>
+      <div class="commit-item reveal">
+        <h3 data-en="Invent results" data-zh="捏造成效">Invent results</h3>
+        <p data-en="No made-up case studies, testimonials or statistics. Our case study is a real client, and the brand analyses in our journal are labelled as analyses of public brands." data-zh="不編案例、不編推薦見證、不編數據。我們的客戶案例是真實客戶，專欄裡的品牌拆解都標明是公開品牌分析。">No made-up case studies, testimonials or statistics. Our case study is a real client, and the brand analyses in our journal are labelled as analyses of public brands.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="cta">
   <h2 class="cta-headline reveal">
     <span data-en="Ready to discover your" data-zh="準備好探索您">Ready to discover your</span><br><em data-en="brand's brilliance?" data-zh="品牌的光芒了嗎？">brand's brilliance?</em>
   </h2>
-  <a href="#" onclick="openModal();return false;" class="cta-btn reveal">
-    Start the conversation →
-  </a>
+  <div class="cta-actions">
+    <a href="#" onclick="openModal();return false;" class="cta-btn reveal" data-en="Start the conversation →" data-zh="開始聊聊 →">Start the conversation →</a>
+    <a href="/audit/" data-zh-href="/zh/audit/" data-en-href="/audit/" class="cta-audit reveal" data-en="or start with a free AI visibility check →" data-zh="或先申請免費 AI 能見度健檢 →">or start with a free AI visibility check →</a>
+  </div>
 </section>
 
 <!-- FAQ -->
@@ -1823,6 +1876,8 @@
         <li><a href="#projects" data-en="Work" data-zh="案例">Work</a></li>
         <li><a href="#team" data-en="Team" data-zh="團隊">Team</a></li>
         <li><a href="/blog/" data-zh-href="/zh/blog/" data-en-href="/blog/" data-en="Journal" data-zh="專欄">Journal</a></li>
+        <li><a href="/industries/" data-zh-href="/zh/industries/" data-en-href="/industries/" data-en="Industries" data-zh="產業方案">Industries</a></li>
+        <li><a href="/audit/" data-zh-href="/zh/audit/" data-en-href="/audit/" data-en="Free AI check" data-zh="免費 AI 健檢">Free AI check</a></li>
         <li><a href="/contact/" data-zh-href="/zh/contact/" data-en-href="/contact/" data-en="Contact" data-zh="聯絡我們">Contact</a></li>
       </ul>
     </div>

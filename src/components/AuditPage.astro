@@ -1,0 +1,457 @@
+---
+import BlogLayout from '../layouts/BlogLayout.astro';
+import AuditForm from './AuditForm.astro';
+import Commitments from './Commitments.astro';
+import { getPosts, postPath, type Post } from '../lib/blog';
+
+interface Props {
+  lang: 'en' | 'zh';
+}
+
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const prefix = zh ? '/zh' : '';
+const path = `${prefix}/audit/`;
+const altPath = `${zh ? '' : '/zh'}/audit/`;
+const SITE = 'https://www.kuipra.ca';
+const blog = `${prefix}/blog/`;
+
+const COPY = {
+  en: {
+    metaTitle: 'Free AI Visibility Check for Vancouver Businesses | Kuipra',
+    metaDescription:
+      "Find out what Google, Google Maps, ChatGPT and Gemini say about your business, in English and Chinese. A free written summary of what's right, what's wrong and what to fix first.",
+    eyebrow: 'Free AI visibility check · Vancouver',
+    heading: 'What do Google and ChatGPT say about your business?',
+    intro:
+      "Customers now ask Google Maps and AI assistants where to go before they ever see your website. We'll check what they find, in English and in Chinese, and send you a short written summary: what's accurate, what's wrong or missing, and what to fix first. It's free, with no obligation.",
+    checksHeading: 'What we check',
+    checks: [
+      {
+        title: 'Google Search and Maps',
+        body: 'How your Business Profile appears for your name and for the searches customers actually make: category, hours, photos, reviews and replies.',
+      },
+      {
+        title: 'AI assistants',
+        body: "What ChatGPT, Gemini, Google's AI Mode and Copilot say when someone asks about you, or about your kind of business in your area. In English and in Chinese.",
+      },
+      {
+        title: 'Your other listings',
+        body: 'Whether your name, address, phone and hours match on Bing Places, Apple Maps, Yelp and the main directories. Mismatches are a common source of wrong AI answers.',
+      },
+      {
+        title: 'Your website',
+        body: 'Whether the facts that matter (services, prices, location, hours, languages) are on the page as text that search engines and AI assistants can read.',
+      },
+    ],
+    getHeading: 'What you get',
+    get: [
+      'A written summary by email, in English or Chinese, within 3 business days.',
+      'Your top three to five fixes, in priority order, with the reason for each.',
+      "Fixes you can make yourself are marked. If you'd like help with the rest, we can talk. If not, the summary is yours to keep.",
+    ],
+    stepsHeading: 'How it works',
+    steps: [
+      { title: 'Tell us about your business', body: 'The form takes about two minutes. No logins or passwords needed.' },
+      { title: 'We run the checks', body: 'Google, Maps, the main AI assistants, your listings and your website.' },
+      { title: 'You get your summary', body: 'In your inbox within 3 business days, in the language you chose.' },
+    ],
+    faqHeading: 'Frequently Asked Questions',
+    faq: [
+      {
+        q: 'Is it really free?',
+        a: "Yes. There's no charge and no obligation. If you want help with the fixes afterwards, we can talk about it. If not, the summary is yours to keep.",
+      },
+      {
+        q: 'What do you need from me?',
+        a: "Just the form. Your business name and city are enough to start, and a website helps if you have one. We never need logins or passwords for this check.",
+      },
+      {
+        q: 'Will fixing these issues guarantee more customers?',
+        a: 'No, and be wary of anyone who says otherwise. Accurate, consistent information makes it more likely that Google and AI assistants describe you correctly and include you when relevant, but no one controls their results.',
+      },
+      {
+        q: 'Can I check this myself?',
+        a: `Yes. Our guide to <a href="${blog}how-ai-assistants-recommend-local-businesses/">how AI assistants recommend local businesses</a> explains what they look at, and our <a href="${blog}google-business-profile-guide-vancouver/">Google Business Profile guide</a> covers the basics. The free check saves you the time and gives you a second pair of eyes.`,
+      },
+    ],
+    relatedHeading: 'Read more',
+    formHeading: 'Request your free check',
+  },
+  zh: {
+    metaTitle: '免費 AI 能見度健檢｜溫哥華商家｜Kuipra Communications',
+    metaDescription:
+      '看看 Google、Google 地圖、ChatGPT 和 Gemini 怎麼介紹你的店，中文英文都查。免費提供書面摘要：哪些正確、哪些錯了、最該先修什麼。',
+    eyebrow: '免費 AI 能見度健檢 · 溫哥華',
+    heading: 'Google 和 ChatGPT 怎麼介紹你的店？',
+    intro:
+      '現在的客人，在看到你的網站之前，就先問了 Google 地圖和 AI 助理該去哪家。我們幫你查他們看到了什麼（中文和英文都查），再寄給你一份簡短的書面摘要：哪些資訊正確、哪些錯了或缺了、最該先修什麼。完全免費，沒有任何附帶條件。',
+    checksHeading: '我們查什麼',
+    checks: [
+      {
+        title: 'Google 搜尋與地圖',
+        body: '搜尋你的店名、以及客人實際會搜尋的字詞時，你的商家檔案長什麼樣子：類別、營業時間、照片、評論與回覆。',
+      },
+      {
+        title: 'AI 助理',
+        body: '有人問起你、或問起你所在區域的同類商家時，ChatGPT、Gemini、Google AI 模式和 Copilot 怎麼回答。中文英文都問。',
+      },
+      {
+        title: '其他平台的資料',
+        body: '你的店名、地址、電話和營業時間，在 Bing Places、Apple 地圖、Yelp 和主要目錄上是否一致。資料不一致，是 AI 答錯最常見的原因之一。',
+      },
+      {
+        title: '你的網站',
+        body: '重要資訊（服務、價格、地點、營業時間、提供的語言）是否以搜尋引擎和 AI 讀得懂的文字出現在網頁上。',
+      },
+    ],
+    getHeading: '你會拿到什麼',
+    get: [
+      '一份書面摘要，3 個工作天內以電子郵件寄出，中文或英文由你選。',
+      '依優先順序排好的 3 到 5 項修正，每一項都附上原因。',
+      '你自己就能修的會特別標出來。其他部分如果需要幫忙，我們可以再談；不需要的話，這份摘要就送給你。',
+    ],
+    stepsHeading: '流程',
+    steps: [
+      { title: '告訴我們你的商家', body: '表單大約兩分鐘可以填完，不需要任何帳號密碼。' },
+      { title: '我們進行檢查', body: 'Google、地圖、主要 AI 助理、各平台資料和你的網站。' },
+      { title: '收到你的摘要', body: '3 個工作天內寄到你的信箱，用你選的語言。' },
+    ],
+    faqHeading: '常見問題',
+    faq: [
+      {
+        q: '真的免費嗎？',
+        a: '真的。不收費，也沒有任何附帶條件。之後如果想請我們協助修正，可以再談；不需要的話，這份摘要就送給你。',
+      },
+      {
+        q: '需要我提供什麼？',
+        a: '填好表單就可以。有店名和城市就能開始，有網站的話更好。這個健檢不需要任何帳號或密碼。',
+      },
+      {
+        q: '修好這些問題，保證客人會變多嗎？',
+        a: '不保證，任何這樣保證的人都要小心。資訊正確又一致，Google 和 AI 助理比較有可能正確介紹你、在相關的時候提到你，但沒有人能控制它們的結果。',
+      },
+      {
+        q: '我可以自己檢查嗎？',
+        a: `可以。我們的<a href="${blog}how-ai-assistants-recommend-local-businesses/">AI 助理如何推薦在地商家</a>一文說明了它們看什麼，<a href="${blog}google-business-profile-guide-vancouver/">Google 商家檔案指南</a>則涵蓋基本設定。免費健檢替你省下時間，也多一雙眼睛幫你看。`,
+      },
+    ],
+    relatedHeading: '延伸閱讀',
+    formHeading: '申請免費健檢',
+  },
+} as const;
+
+const c = COPY[lang];
+
+const RELATED_SLUGS = [
+  'how-ai-assistants-recommend-local-businesses',
+  'fix-wrong-ai-answers-about-your-business',
+  'google-business-profile-guide-vancouver',
+  'local-business-citations-guide',
+  'generative-engine-optimization-guide',
+];
+const posts = await getPosts(lang);
+const related = RELATED_SLUGS.map((slug) => posts.find((p) => p.id === `${lang}/${slug}`))
+  .filter((p): p is Post => Boolean(p))
+  .slice(0, 4);
+
+const stripTags = (html: string) => html.replace(/<[^>]+>/g, '');
+
+const offerLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: zh ? '免費 AI 能見度健檢' : 'Free AI visibility check',
+  description: c.metaDescription,
+  url: SITE + path,
+  areaServed: { '@type': 'AdministrativeArea', name: 'Greater Vancouver, British Columbia' },
+  availableLanguage: ['en', 'zh-Hant'],
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+  provider: { '@type': 'ProfessionalService', name: 'Kuipra Communications', url: SITE },
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: c.faq.map(({ q, a }) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: stripTags(a) },
+  })),
+};
+---
+
+<BlogLayout
+  lang={lang}
+  title={c.metaTitle}
+  description={c.metaDescription}
+  path={path}
+  altPath={altPath}
+  active="audit"
+  jsonLd={[offerLd, faqLd]}
+>
+  <div class="au">
+    <div class="au-top">
+      <div class="au-copy">
+        <p class="journal-eyebrow">{c.eyebrow}</p>
+        <h1>{c.heading}</h1>
+        <p class="au-intro">{c.intro}</p>
+        <a href="#request" class="au-jump">{c.formHeading} ↓</a>
+
+        <h2>{c.checksHeading}</h2>
+        <ul class="au-checks">
+          {c.checks.map((item) => (
+            <li>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </li>
+          ))}
+        </ul>
+
+        <h2>{c.getHeading}</h2>
+        <ul class="au-get">
+          {c.get.map((g) => <li>{g}</li>)}
+        </ul>
+      </div>
+
+      <aside class="au-form" id="request">
+        <h2>{c.formHeading}</h2>
+        <AuditForm lang={lang} />
+      </aside>
+    </div>
+
+    <section>
+      <h2>{c.stepsHeading}</h2>
+      <ol class="au-steps">
+        {c.steps.map((s, i) => (
+          <li>
+            <span>{String(i + 1).padStart(2, '0')}</span>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <Commitments lang={lang} />
+
+    <section class="au-faq">
+      <h2>{c.faqHeading}</h2>
+      {c.faq.map(({ q, a }) => (
+        <details>
+          <summary>{q}</summary>
+          <p set:html={a} />
+        </details>
+      ))}
+    </section>
+
+    {related.length > 0 && (
+      <section>
+        <h2>{c.relatedHeading}</h2>
+        <div class="au-related">
+          {related.map((post) => (
+            <a href={postPath(post)} class="au-rel-card">
+              {post.data.heroImage && (
+                <img src={post.data.heroImage} alt={post.data.heroImageAlt ?? ''} loading="lazy" />
+              )}
+              <h3>{post.data.title}</h3>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+</BlogLayout>
+
+<style>
+  .au {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 48px 0;
+  }
+  .au-top {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: start;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(34px, 4.6vw, 52px);
+    font-weight: 700;
+    line-height: 1.12;
+    margin-top: 16px;
+  }
+  .au-intro {
+    margin-top: 22px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    font-weight: 300;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-size: 28px;
+    margin: 48px 0 22px;
+  }
+  .au-checks {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .au-checks li {
+    padding: 20px;
+    background: var(--paper-pure);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--orange);
+  }
+  .au-checks h3 {
+    font-family: var(--serif);
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  .au-checks p {
+    color: var(--ink-soft);
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  .au-get {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .au-get li {
+    color: var(--ink-soft);
+    line-height: 1.65;
+    padding-left: 22px;
+    position: relative;
+  }
+  .au-get li::before {
+    content: '—';
+    color: var(--orange);
+    position: absolute;
+    left: 0;
+  }
+  .au-jump {
+    display: none;
+    margin-top: 22px;
+    background: var(--orange);
+    color: var(--paper);
+    border-radius: 100px;
+    padding: 12px 26px;
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .au-form {
+    position: sticky;
+    top: 96px;
+  }
+  .au-form h2 {
+    margin: 0 0 16px;
+    font-size: 24px;
+  }
+  section {
+    margin-top: 72px;
+  }
+  section h2 {
+    margin-top: 0;
+  }
+  .au-steps {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+  .au-steps span {
+    font-family: var(--mono);
+    font-size: 14px;
+    color: var(--orange);
+  }
+  .au-steps h3 {
+    font-family: var(--serif);
+    font-size: 20px;
+    margin: 10px 0 8px;
+  }
+  .au-steps p {
+    color: var(--ink-soft);
+    line-height: 1.65;
+    font-weight: 300;
+  }
+  .au-faq details {
+    border-bottom: 1px solid var(--rule);
+    padding: 18px 0;
+  }
+  .au-faq summary {
+    cursor: pointer;
+    font-weight: 500;
+  }
+  .au-faq p {
+    margin-top: 12px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+  .au-faq :global(a) {
+    color: var(--orange);
+  }
+  .au-related {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  .au-rel-card {
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--paper-pure);
+    border: 1px solid var(--rule);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .au-rel-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(13, 13, 13, 0.08);
+  }
+  .au-rel-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+  }
+  .au-rel-card h3 {
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.35;
+    padding: 16px;
+  }
+  @media (max-width: 1180px) {
+    .au-checks {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 960px) {
+    .au-top {
+      grid-template-columns: 1fr;
+    }
+    .au-form {
+      position: static;
+    }
+    .au-jump {
+      display: inline-block;
+    }
+    .au-steps {
+      grid-template-columns: 1fr;
+    }
+    .au-related {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 640px) {
+    .au {
+      padding: 48px 24px 0;
+    }
+    .au-checks,
+    .au-related {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

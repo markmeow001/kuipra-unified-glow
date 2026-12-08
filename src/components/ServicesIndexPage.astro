@@ -75,12 +75,48 @@ const ldServices = {
         </a>
       ))}
     </div>
+
+    <aside class="sv-ind">
+      <p class="journal-eyebrow">{lang === 'zh' ? '產業方案' : 'By industry'}</p>
+      <div class="sv-ind-links">
+        <a href={lang === 'zh' ? '/zh/industries/restaurants/' : '/industries/restaurants/'}>
+          {lang === 'zh' ? '餐廳行銷 →' : 'Restaurant marketing →'}
+        </a>
+        <a href={lang === 'zh' ? '/zh/industries/clinics/' : '/industries/clinics/'}>
+          {lang === 'zh' ? '診所行銷 →' : 'Clinic marketing →'}
+        </a>
+        <a href={lang === 'zh' ? '/zh/audit/' : '/audit/'}>
+          {lang === 'zh' ? '免費 AI 能見度健檢 →' : 'Free AI visibility check →'}
+        </a>
+      </div>
+    </aside>
   </div>
 
   <ContactForm lang={lang} />
 </BlogLayout>
 
 <style>
+  .sv-ind {
+    margin-top: 56px;
+    padding: 28px 32px;
+    border: 1px solid var(--rule);
+    background: var(--paper-pure);
+  }
+  .sv-ind-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 32px;
+    margin-top: 14px;
+  }
+  .sv-ind-links a {
+    font-family: var(--serif);
+    font-size: 20px;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .sv-ind-links a:hover {
+    color: var(--orange);
+  }
   .sv-head {
     padding-top: 96px;
     padding-bottom: 56px;

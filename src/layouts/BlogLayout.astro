@@ -13,7 +13,7 @@ interface Props {
   ogType?: 'website' | 'article';
   jsonLd?: object[];
   /** Which nav item is highlighted. */
-  active?: 'journal' | 'services';
+  active?: 'journal' | 'services' | 'audit';
 }
 
 const {
@@ -59,6 +59,8 @@ const t = {
   work: lang === 'zh' ? '案例' : 'Work',
   team: lang === 'zh' ? '團隊' : 'Team',
   journal: lang === 'zh' ? '專欄' : 'Journal',
+  audit: lang === 'zh' ? '免費 AI 健檢' : 'Free AI check',
+  industries: lang === 'zh' ? '產業方案' : 'Industries',
   contact: lang === 'zh' ? '聯繫我們' : 'Get in touch',
   langLabel: lang === 'zh' ? 'EN' : '中文',
   copy:
@@ -138,6 +140,10 @@ const t = {
         <a href={blogHome} class={active === 'journal' ? 'nav-active' : ''}
           >{t.journal}</a
         >
+        <a
+          href={lang === 'zh' ? '/zh/audit/' : '/audit/'}
+          class={`nav-audit ${active === 'audit' ? 'nav-active' : ''}`}>{t.audit}</a
+        >
         {altPath && <a href={altPath} class="nav-lang">{t.langLabel}</a>}
         <a
           href="mailto:info@kuipra.ca?subject=Hello%20Kuipra"
@@ -154,6 +160,8 @@ const t = {
         <span class="footer-copy">{t.copy}</span>
         <span class="footer-links">
           <a href={lang === 'zh' ? '/zh/about/' : '/about/'}>{t.about}</a>
+          <a href={lang === 'zh' ? '/zh/industries/' : '/industries/'}>{t.industries}</a>
+          <a href={lang === 'zh' ? '/zh/audit/' : '/audit/'}>{t.audit}</a>
           <a href={lang === 'zh' ? '/zh/contact/' : '/contact/'}>{t.contact}</a>
           <span class="footer-copy">kuipra.ca</span>
         </span>
@@ -308,6 +316,9 @@ const t = {
     color: var(--ink);
     border-bottom: 2px solid var(--orange);
     padding-bottom: 2px;
+  }
+  .nav-links a.nav-audit {
+    color: var(--orange);
   }
   .nav-lang {
     font-family: var(--mono);

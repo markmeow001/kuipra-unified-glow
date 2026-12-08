@@ -1,0 +1,259 @@
+---
+/** Free AI visibility check request form. Posts to the site-wide Formspree endpoint. */
+interface Props {
+  lang: 'en' | 'zh';
+}
+
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+
+const INDUSTRY_OPTIONS = [
+  { value: 'restaurant', en: 'Restaurant', zh: '餐廳' },
+  { value: 'cafe-bakery', en: 'Café or bakery', zh: '咖啡店或烘焙坊' },
+  { value: 'clinic', en: 'Clinic or health practice', zh: '診所或健康相關' },
+  { value: 'beauty', en: 'Beauty or salon', zh: '美容美髮' },
+  { value: 'retail', en: 'Retail', zh: '零售' },
+  { value: 'real-estate', en: 'Real estate', zh: '房地產' },
+  { value: 'professional', en: 'Professional services', zh: '專業服務（律師、會計等）' },
+  { value: 'trades', en: 'Trades or home services', zh: '裝修與居家服務' },
+  { value: 'other', en: 'Other', zh: '其他' },
+];
+
+const t = {
+  business: zh ? '商家名稱' : 'Business name',
+  website: zh ? '網站（如果有）' : 'Website (if you have one)',
+  industry: zh ? '產業' : 'Industry',
+  choose: zh ? '請選擇' : 'Choose one',
+  city: zh ? '城市／街區' : 'City / neighbourhood',
+  cityPh: zh ? '例：列治文、溫哥華 Kitsilano' : 'e.g. Richmond, Kitsilano',
+  name: zh ? '聯絡人姓名' : 'Your name',
+  email: zh ? '電子郵件' : 'Email',
+  phone: zh ? '電話（選填）' : 'Phone (optional)',
+  language: zh ? '摘要用哪種語言' : 'Summary language',
+  goal: zh ? '你最想改善什麼？' : 'What would you most like to improve?',
+  goalPh: zh
+    ? '例：想要更多 Google 地圖來電、客人問 AI 時希望出現我的店、評論太少……'
+    : 'e.g. more calls from Google Maps, showing up when people ask AI, too few reviews…',
+  consent: zh
+    ? '我同意 Kuipra 就這次健檢與我聯絡。'
+    : 'I agree that Kuipra may contact me about this check.',
+  privacy: zh
+    ? '你的資料只用來準備、寄送這份健檢，以及後續聯絡。'
+    : 'We use these details only to prepare and send your check and to follow up on it.',
+  submit: zh ? '申請免費健檢 →' : 'Request my free check →',
+  sending: zh ? '送出中...' : 'Sending...',
+  success: zh
+    ? '收到了！我們會在 3 個工作天內把健檢摘要寄到你的信箱。'
+    : "Got it. We'll email your summary within 3 business days.",
+  error: zh
+    ? '送出失敗，請直接來信 info@kuipra.ca'
+    : 'Something went wrong. Please email info@kuipra.ca directly.',
+};
+---
+
+<form
+  class="af"
+  data-success={t.success}
+  data-error={t.error}
+  data-sending={t.sending}
+>
+  <input type="hidden" name="service" value="ai-visibility-audit" />
+  <input type="hidden" name="_subject" value="Free AI visibility check request" />
+  <input type="hidden" name="page_lang" value={lang} />
+  <label>
+    <span>{t.business} *</span>
+    <input type="text" name="business" required autocomplete="organization" />
+  </label>
+  <label>
+    <span>{t.website}</span>
+    <input type="text" name="website" placeholder="example.com" inputmode="url" />
+  </label>
+  <div class="af-row">
+    <label>
+      <span>{t.industry} *</span>
+      <select name="industry" required>
+        <option value="" disabled selected>{t.choose}</option>
+        {INDUSTRY_OPTIONS.map((o) => <option value={o.value}>{o[lang]}</option>)}
+      </select>
+    </label>
+    <label>
+      <span>{t.city} *</span>
+      <input type="text" name="city" required placeholder={t.cityPh} />
+    </label>
+  </div>
+  <div class="af-row">
+    <label>
+      <span>{t.name} *</span>
+      <input type="text" name="name" required autocomplete="name" />
+    </label>
+    <label>
+      <span>{t.email} *</span>
+      <input type="email" name="email" required autocomplete="email" />
+    </label>
+  </div>
+  <div class="af-row">
+    <label>
+      <span>{t.phone}</span>
+      <input type="tel" name="phone" autocomplete="tel" />
+    </label>
+    <label>
+      <span>{t.language} *</span>
+      <select name="summary_language" required>
+        <option value="english" selected={!zh}>English</option>
+        <option value="chinese" selected={zh}>中文</option>
+      </select>
+    </label>
+  </div>
+  <label>
+    <span>{t.goal} *</span>
+    <textarea name="message" required placeholder={t.goalPh}></textarea>
+  </label>
+  <label class="af-consent">
+    <input type="checkbox" name="consent" value="yes" required />
+    <span>{t.consent}</span>
+  </label>
+  <button type="submit">{t.submit}</button>
+  <p class="af-status" role="status"></p>
+  <p class="af-privacy">{t.privacy}</p>
+</form>
+
+<script>
+  for (const form of document.querySelectorAll<HTMLFormElement>('form.af')) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button')!;
+      const status = form.querySelector('.af-status')!;
+      const original = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = form.dataset.sending ?? '...';
+      try {
+        const res = await fetch('https://formspree.io/f/xvzwlenq', {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        form.reset();
+        status.textContent = form.dataset.success ?? 'Sent.';
+        status.classList.add('ok');
+      } catch (err) {
+        console.error('Audit form submission failed', err);
+        status.textContent = form.dataset.error ?? 'Error.';
+        status.classList.remove('ok');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = original;
+      }
+    });
+  }
+</script>
+
+<style>
+  .af {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    background: var(--deep);
+    color: var(--paper);
+  }
+  .af-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  label span {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.75;
+  }
+  input,
+  select,
+  textarea {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--rule-light);
+    color: var(--paper);
+    padding: 11px 13px;
+    font-family: var(--sans);
+    font-size: 15px;
+    border-radius: 4px;
+  }
+  select option {
+    color: var(--ink);
+  }
+  input:focus,
+  select:focus,
+  textarea:focus {
+    outline: none;
+    border-color: var(--orange);
+  }
+  textarea {
+    min-height: 96px;
+    resize: vertical;
+  }
+  .af-consent {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .af-consent input {
+    margin-top: 3px;
+    accent-color: var(--orange);
+  }
+  .af-consent span {
+    font-family: var(--sans);
+    font-size: 14px;
+    letter-spacing: 0;
+    text-transform: none;
+    opacity: 0.85;
+    line-height: 1.5;
+  }
+  button {
+    align-self: flex-start;
+    background: var(--orange);
+    color: var(--paper);
+    border: none;
+    border-radius: 100px;
+    padding: 14px 32px;
+    font-family: var(--mono);
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  button:hover {
+    opacity: 0.85;
+  }
+  button:disabled {
+    opacity: 0.5;
+    cursor: wait;
+  }
+  .af-status {
+    font-size: 14px;
+    min-height: 20px;
+    color: #ffb4a0;
+  }
+  .af-status.ok {
+    color: #9fe3b0;
+  }
+  .af-privacy {
+    font-size: 13px;
+    opacity: 0.6;
+    line-height: 1.5;
+  }
+  @media (max-width: 560px) {
+    .af {
+      padding: 24px 20px;
+    }
+    .af-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

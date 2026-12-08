@@ -103,6 +103,9 @@ const t = {
         <a href="#contact" class="svc-cta-top">
           {lang === 'zh' ? '聯繫我們 →' : 'Get in touch →'}
         </a>
+        <a href={lang === 'zh' ? '/zh/audit/' : '/audit/'} class="svc-cta-audit">
+          {lang === 'zh' ? '或先申請免費 AI 能見度健檢' : 'or start with a free AI visibility check'}
+        </a>
       </div>
       <img
         class="svc-hero-img"
@@ -230,6 +233,12 @@ const t = {
     text-decoration: none;
     font-size: 15px;
     transition: all 0.2s;
+  }
+  .svc-cta-audit {
+    display: inline-block;
+    margin: 28px 0 0 18px;
+    font-size: 15px;
+    color: var(--orange);
   }
   .svc-cta-top:hover {
     background: var(--orange);
