@@ -2050,6 +2050,10 @@
         headers: { 'Accept': 'application/json' }
       });
       if (res.ok) {
+        if (typeof window.va === 'function') {
+          const service = (form.querySelector('[name="service"]') || {}).value || 'none';
+          window.va('event', { name: 'Form Submit', data: { form: 'home-modal', service: String(service).slice(0, 255) } });
+        }
         document.getElementById('contactForm').style.display = 'none';
         document.getElementById('modalSuccess').classList.add('show');
         if (currentLang === 'zh') {
@@ -2123,6 +2127,9 @@
   </div>
 </div>
 
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html><!-- deploy Thu Mar 19 23:34:46 UTC 2026 -->

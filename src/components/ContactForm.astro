@@ -71,6 +71,8 @@ const t = {
 </section>
 
 <script>
+  import { trackFormSubmit } from '../lib/track';
+
   for (const form of document.querySelectorAll<HTMLFormElement>('.cform-form')) {
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
@@ -80,12 +82,14 @@ const t = {
       btn.disabled = true;
       btn.textContent = form.dataset.sending ?? '...';
       try {
+        const data = new FormData(form);
         const res = await fetch('https://formspree.io/f/xvzwlenq', {
           method: 'POST',
           headers: { Accept: 'application/json' },
-          body: new FormData(form),
+          body: data,
         });
         if (!res.ok) throw new Error(String(res.status));
+        trackFormSubmit('contact', data.get('service'));
         form.reset();
         status.textContent = form.dataset.success ?? 'Sent.';
         status.classList.add('ok');
