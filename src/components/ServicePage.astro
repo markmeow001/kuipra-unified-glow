@@ -1,5 +1,6 @@
 ---
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID } from '../lib/org';
 import ContactForm from './ContactForm.astro';
 import { getPosts, postPath, type Post } from '../lib/blog';
 import type { Service } from '../data/services';
@@ -38,6 +39,7 @@ const serviceLd = {
   availableLanguage: ['en', 'zh-Hant'],
   provider: {
     '@type': 'ProfessionalService',
+    '@id': ORG_ID,
     name: 'Kuipra Communications',
     url: SITE,
     email: 'info@kuipra.ca',

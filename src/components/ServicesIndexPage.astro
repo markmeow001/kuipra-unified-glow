@@ -1,5 +1,6 @@
 ---
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID } from '../lib/org';
 import ContactForm from './ContactForm.astro';
 import { SERVICES } from '../data/services';
 
@@ -23,6 +24,7 @@ const intro =
 const ldServices = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  '@id': ORG_ID,
   name: 'Kuipra Communications',
   url: 'https://www.kuipra.ca',
   description: intro,

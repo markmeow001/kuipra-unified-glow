@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID } from '../lib/org';
 import ContactForm from './ContactForm.astro';
 import { CATEGORIES } from '../data/categories';
 import {
@@ -47,11 +48,13 @@ const articleLd = {
   keywords: post.data.keywords.join(', '),
   author: {
     '@type': 'Organization',
+    '@id': ORG_ID,
     name: 'Kuipra Communications',
     url: SITE,
   },
   publisher: {
     '@type': 'Organization',
+    '@id': ORG_ID,
     name: 'Kuipra Communications',
     logo: { '@type': 'ImageObject', url: SITE + '/kuipra-logo.png' },
   },

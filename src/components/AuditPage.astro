@@ -1,5 +1,6 @@
 ---
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID } from '../lib/org';
 import AuditForm from './AuditForm.astro';
 import Commitments from './Commitments.astro';
 import { getPosts, postPath, type Post } from '../lib/blog';
@@ -166,7 +167,7 @@ const offerLd = {
   areaServed: { '@type': 'AdministrativeArea', name: 'Greater Vancouver, British Columbia' },
   availableLanguage: ['en', 'zh-Hant'],
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
-  provider: { '@type': 'ProfessionalService', name: 'Kuipra Communications', url: SITE },
+  provider: { '@type': 'ProfessionalService', '@id': ORG_ID, name: 'Kuipra Communications', url: SITE },
 };
 
 const faqLd = {

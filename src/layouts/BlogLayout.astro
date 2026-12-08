@@ -1,5 +1,6 @@
 ---
 import ContactForm from '../components/ContactForm.astro';
+import { ORG_ID, ORG_SAME_AS } from '../lib/org';
 
 interface Props {
   lang: 'en' | 'zh';
@@ -38,6 +39,7 @@ const servicesHome = lang === 'zh' ? '/zh/services/' : '/services/';
 const orgLd = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
+  '@id': ORG_ID,
   name: 'Kuipra Communications',
   url: SITE,
   logo: SITE + '/kuipra-logo.png',
@@ -48,7 +50,7 @@ const orgLd = {
     addressRegion: 'BC',
     addressCountry: 'CA',
   },
-  sameAs: ['https://www.instagram.com/kuipra_communications/'],
+  sameAs: ORG_SAME_AS,
 };
 
 const homeBase = lang === 'zh' ? '/zh/' : '/';

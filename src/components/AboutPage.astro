@@ -1,5 +1,6 @@
 ---
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID, ORG_SAME_AS } from '../lib/org';
 
 interface Props {
   lang: 'en' | 'zh';
@@ -37,6 +38,7 @@ const servicesBase = zh ? '/zh/services/' : '/services/';
 const orgLd = {
   '@context': 'https://schema.org',
   '@type': 'MarketingAgency',
+  '@id': ORG_ID,
   name: 'Kuipra Communications',
   url: SITE + '/',
   email: 'info@kuipra.ca',
@@ -54,10 +56,7 @@ const orgLd = {
     (name) => ({ '@type': 'AdministrativeArea', name }),
   ),
   knowsLanguage: ['en', 'zh-Hant', 'zh-Hans'],
-  sameAs: [
-    'https://www.instagram.com/kuipra_communications/',
-    'https://www.facebook.com/kuipra',
-  ],
+  sameAs: ORG_SAME_AS,
   employee: TEAM.map((m) => ({
     '@type': 'Person',
     name: m.name,

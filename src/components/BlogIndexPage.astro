@@ -1,5 +1,6 @@
 ---
 import BlogLayout from '../layouts/BlogLayout.astro';
+import { ORG_ID } from '../lib/org';
 import { CATEGORIES, CATEGORY_SLUGS, type CategorySlug } from '../data/categories';
 import { getPosts, postPath, formatDate, type Post } from '../lib/blog';
 
@@ -47,7 +48,7 @@ const blogLd = {
   name: 'The Kuipra Journal',
   url: 'https://www.kuipra.ca' + path,
   description: intro,
-  publisher: { '@type': 'Organization', name: 'Kuipra Communications' },
+  publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'Kuipra Communications' },
 };
 
 function excerpt(post: Post): string {
