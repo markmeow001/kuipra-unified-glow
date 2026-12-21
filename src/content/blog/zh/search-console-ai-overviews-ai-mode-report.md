@@ -95,7 +95,7 @@ AI 報表不告訴你是哪些搜尋，就把三個地方合起來看。
 固定一天做，例如每月第一個星期一。
 
 1. **生成式 AI 報表（3 分鐘）**：日期設成上一個完整月份，和再前一個月比較，國家篩選加拿大。記下點擊、曝光、點閱率。
-2. **網頁（3 分鐘）**：每項主要服務，出現的是不是對的那一頁？有沒有新出現或消失的頁面？Google 自己的指南也建議分辨哪些頁面穩定出現、哪些只是一時衝高（[Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)）。
+2. **網頁（3 分鐘）**：每項主要服務，出現的是不是對的那一頁？有沒有新出現或消失的頁面？Google 自己的指南也建議分辨哪些頁面穩定出現、哪些只是一時衝高（[Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)）。
 3. **Insights（3 分鐘）**：如果你已經有 Generative AI features 卡片，找出最接近「你的主要服務 + 你的地區」的那一組，記下曝光佔比區間。
 4. **四組篩選（4 分鐘）**：在成效報表跑一次四組篩選，記下各組點擊數。
 5. **寫下來（2 分鐘）**：用匯出按鈕，或在試算表記三行：什麼上升、什麼下降、這個月要修的一件事。

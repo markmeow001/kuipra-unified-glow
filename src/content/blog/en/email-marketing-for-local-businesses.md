@@ -2,7 +2,7 @@
 title: 'Email Marketing for Local Businesses: The Channel You Actually Own'
 description: 'Social platforms rent you an audience; your email list is yours. How local businesses build a list the right way, what to send, how often, and which metrics actually mean anything.'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: email-marketing-local
 category: local-marketing
@@ -23,10 +23,10 @@ faq:
   - q: 'Can I add past customers to my email list automatically?'
     a: 'Not as a blanket rule. Canada''s anti-spam law (CASL) allows implied consent from an existing business relationship, but only for someone who bought from you in the past two years or made an inquiry in the past six months, and it lapses after that. Auto-subscribing everyone who ever emailed you ignores those limits. Use the window to ask recent customers to opt in explicitly: a smaller list of people who said yes outperforms a big list of people who didn''t.'
   - q: 'Why are my newsletters landing in spam?'
-    a: 'Often it is authentication. Google''s sender guidelines, in force since February 2024, require anyone sending to Gmail addresses to set up SPF or DKIM for their sending domain and to keep reported spam rates below 0.3%; senders of 5,000 or more messages a day also need DMARC and one-click unsubscribe. Your email platform will walk you through the DNS records. Beyond that, mailing only people who opted in is the best deliverability tactic there is.'
+    a: 'Often it is authentication. Google requires anyone sending to personal Gmail addresses to set up SPF or DKIM for their sending domain and to keep reported spam below 0.3% (it advises staying under 0.1%), and since November 2025 it has been stepping up enforcement, including rejections. Senders of about 5,000 or more messages a day need SPF, DKIM, DMARC and one-click unsubscribe. Yahoo''s rules are similar. Your email platform will walk you through the DNS records. Beyond that, mailing only people who opted in is the best deliverability tactic there is.'
 ---
 
-Every year, some social platform changes its algorithm and a wave of local businesses discovers their "audience" was rented, not owned. The account that reached thousands last spring reaches hundreds this fall, and there's nothing to appeal. Email is the opposite deal: nobody stands between you and the inbox. The list is yours, it moves with you between tools, and no algorithm decides who sees your message.
+Every year, some social platform changes its algorithm and a wave of local businesses discovers their "audience" was rented, not owned. An account that reached thousands one season can reach hundreds the next, and there's nothing to appeal. Email is the opposite deal: nobody stands between you and the inbox. The list is yours, it moves with you between tools, and no algorithm decides who sees your message.
 
 That's why we tell clients the same thing again and again: before you agonize over a fourth social platform, build the list.
 
@@ -38,7 +38,7 @@ Three reasons, in order of importance:
 2. **It's algorithm-proof.** Reach doesn't decay because a platform decided video is the new priority.
 3. **It's the highest-intent audience you have.** Nobody accidentally joins an email list. Everyone on it made a small deliberate choice to hear from you — which is more than you can say for most followers.
 
-Email doesn't replace social; it catches the people social introduced you to and keeps them.
+Email doesn't replace social; it keeps the people social introduced you to.
 
 ## Building the list as a local business
 
@@ -52,17 +52,24 @@ You have something online-only brands would kill for: people physically standing
 
 ### What not to do
 
-Never buy a list. Never auto-subscribe everyone who ever emailed you or handed over a business card. Beyond being ineffective — these people ignore you at best and report you at worst — Canada's Anti-Spam Legislation (CASL) prohibits sending a commercial electronic message without the recipient's consent, express or implied ([Justice Laws, s. 6](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/page-1.html)). Three rules cover most of what a local business does:
+Never buy a list. Never auto-subscribe everyone who ever emailed you or handed over a business card. Canada's Anti-Spam Legislation (CASL) prohibits sending a commercial electronic message without the recipient's consent, express or implied ([Justice Laws, s. 6](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/page-1.html)). Four rules cover most of what a local business does:
 
 - **Implied consent runs on a clock.** An existing business relationship covers someone who bought from you within the past two years, or made an inquiry within the past six months ([s. 10](https://laws-lois.justice.gc.ca/eng/acts/E-1.6/page-2.html)). After that it lapses. Use the window to ask for a proper yes.
 - **Every commercial message says who sent it and how to stop it.** The Act requires sender identification, contact information and an unsubscribe mechanism in each one. The unsubscribe has to keep working for at least 60 days after you send, and a request must take effect within 10 business days (s. 11). Most email platforms add the footer; your job is to fill in real business details and honour opt-outs that reach you any other way, like a reply or a word at the counter.
+- **Keep proof.** Federal guidance says senders "should be ready to provide proof" of consent ([ISED](https://ised-isde.canada.ca/site/canada-anti-spam-legislation/en/getting-consent-send-email)). Save the date and the form, or note who said yes at the counter.
 - **It isn't only email.** CASL's definition of an "electronic address" includes instant messaging accounts, so the same rules follow you onto WeChat. Our [WeChat private traffic playbook](/blog/wechat-private-traffic-playbook/) covers how to ask for consent there.
 
-We won't play lawyer on the edge cases (this is general information, not legal advice), but the principle is simple and worth internalizing: **if they didn't say yes, don't send.** A 400-person list of genuine opt-ins will outperform a 4,000-person list of conscripts every single time.
+This gets enforced. The company that runs Pizza Hut in Canada agreed to pay $500,000 in an undertaking with the CRTC dated October 1, 2026, over alleged emails sent without consent, without an unsubscribe, or after people had opted out, according to [SMTPedia's summary](https://smtpedia.com/pizza-hut-canada-casl-undertaking-500000/). It was a negotiated settlement, not a court ruling, and the company also promised to make sure anyone sending on its behalf complies. If an agency sends your emails, ask how it handles opt-outs.
+
+This is general information, not legal advice, but the principle is simple: **if they didn't say yes, don't send.**
+
+### Get past the spam filter
+
+Inbox providers have their own rules. Google says that since November 2025 mail to personal Gmail accounts that misses its [sender requirements](https://support.google.com/a/answer/14229414) faces "temporary and permanent rejections." At any volume, Google and [Yahoo](https://senders.yahooinc.com/best-practices/) want your domain authenticated with SPF or DKIM and spam complaints under 0.3%. If you send in bulk, they also expect SPF, DKIM and DMARC together, one-click unsubscribe, and opt-outs honoured within two days, much faster than CASL's ten business days. Most local lists are nowhere near bulk size, but two days is a good habit anyway.
 
 ## The cadence that actually works
 
-Monthly. Biweekly if you truly have that much worth saying. Not daily — daily is how businesses burn a list they spent a year building.
+Monthly. Biweekly if you truly have that much worth saying. Not daily: that burns out a list you spent a year building.
 
 The format we recommend fits in one line: **one useful thing + one offer.** A seasonal tip plus a booking link. A neighbourhood update plus this month's special. The useful thing earns the open; the offer earns the revenue. Skip the useful thing and you're just a coupon machine people learn to delete.
 
@@ -81,7 +88,7 @@ If you already run a content calendar, your newsletter slots into it as one more
 
 ## Bilingual email, done deliberately
 
-If you serve Metro Vancouver, odds are part of your audience prefers Chinese. Two workable approaches: **separate lists** (a language choice at signup, then each list gets natively written emails) or a **single bilingual email** with a clear language toggle or stacked sections. Separate lists perform better because subject lines can be written natively per language — a translated subject line reads like one, and the subject line decides whether anything else gets read. It's the same trade-off bilingual brands weigh on social, which we walk through in [one account or two](/blog/bilingual-social-media-account-strategy/).
+If you serve Metro Vancouver, odds are part of your audience prefers Chinese. Two workable approaches: **separate lists** (a language choice at signup, then each list gets natively written emails) or a **single bilingual email** with a clear language toggle or stacked sections. We prefer separate lists because subject lines can be written natively per language, and the subject line decides whether anything else gets read. It's the same trade-off bilingual brands weigh on social, which we walk through in [one account or two](/blog/bilingual-social-media-account-strategy/).
 
 ## Metrics that mean something
 
@@ -93,6 +100,6 @@ Open rates have been unreliable since privacy changes led mail clients to pre-lo
 
 ## Feed the newsletter with your blog
 
-Every article you publish is a newsletter section you don't have to write from scratch: two sentences of summary plus a link. The blog builds long-term search visibility — including [your presence on Google](/blog/google-business-profile-guide-vancouver/) and, increasingly, in [AI recommendations](/blog/how-ai-assistants-recommend-local-businesses/) — while the newsletter puts each piece in front of the people most likely to act on it. One effort, two channels.
+Every article you publish is a newsletter section you don't have to write from scratch: two sentences of summary plus a link. The blog builds visibility on [Google](/blog/google-business-profile-guide-vancouver/) and in [AI recommendations](/blog/how-ai-assistants-recommend-local-businesses/); the newsletter puts each piece in front of the people most likely to act on it.
 
 Want a list that's an asset instead of an afterthought? Newsletter writing in both languages is part of our [content creation service](/services/content-creation/), or [get in touch](mailto:info@kuipra.ca).

@@ -2,7 +2,7 @@
 title: 'How AI Assistants Decide Which Local Businesses to Recommend'
 description: 'When someone asks ChatGPT for the best dentist in Richmond, only a few businesses get named. Here is how AI picks them — and how to become one of them.'
 pubDate: 2026-07-28
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: ai-local-recommendations
 category: ai-marketing
@@ -14,21 +14,21 @@ keywords:
   - get recommended by AI assistants
 heroImage: /blog-images/how-ai-assistants-recommend-local-businesses.jpg
 heroImageAlt: 'Illustration of an AI assistant choosing among local business storefronts on a map'
-quickAnswer: 'AI assistants answer local questions by searching the web and summarizing what they find, so they name businesses whose details are clear and consistent across their website, Google Business Profile, review sites and local directories. Most people still double-check on Google or Maps before contacting a business. To get named, state your service and location plainly, keep your details identical everywhere, publish answers to real questions, earn genuine reviews and mentions, and let AI search crawlers read your site.'
+quickAnswer: 'AI assistants answer local questions by searching the web and summarizing what they find, so they name businesses whose details are clear and consistent across their website, Google Business Profile, review sites and local directories. Most people who use AI this way still check elsewhere, often on Google, before contacting a business. To get named, state your service and location plainly, keep your details identical everywhere, publish answers to real questions, earn genuine reviews and mentions, and let AI search crawlers read your site.'
 faq:
   - q: 'How does ChatGPT pick which local businesses to recommend?'
     a: 'When asked a local question, assistants like ChatGPT and Perplexity typically search the live web, retrieve pages that clearly match the service and location, and synthesize an answer from them. Businesses whose websites, reviews, and directory listings state plainly what they do and where they do it are the ones that get named.'
   - q: 'Why does my business not show up in AI answers?'
     a: 'The most common causes are a website that never states your services and city in plain sentences, inconsistent name, address, and phone details across the web, thin or generic reviews, and few third-party mentions. AI systems cannot recommend an entity they cannot clearly identify and locate.'
   - q: 'How can I check my own AI visibility?'
-    a: 'Once a month, ask ChatGPT, Claude, Gemini, and Perplexity the exact questions your customers would ask — "best [your service] in [your city]" — and log whether you appear, how you are described, and which competitors are named instead. Treat it like rank tracking and use the gaps to decide what to publish next.'
+    a: 'Once a month, ask ChatGPT, Gemini, Copilot, Perplexity and Claude the exact questions your customers would ask, such as "best [your service] in [your city]". Ask each one at least three times, because the names change between runs. Log how often you appear, how you are described, and who is named instead, then use the gaps to decide what to fix or publish next.'
   - q: 'Do people actually use AI to find local businesses?'
-    a: 'More every year. In a July 2026 BrightLocal survey of 1,227 US consumers, reported by eMarketer, 31% said they use AI monthly for local recommendations, up from 6% a year earlier. Most still double-check: 75% of those AI users looked at Google or Maps before contacting the business, and only 2% relied on AI alone. That makes your Google presence the confirmation step even when AI makes the first suggestion.'
+    a: 'Yes. In a July 2026 BrightLocal survey of 1,227 US consumers who had recently searched for a local business, 31% said they use AI tools for local recommendations at least monthly. Most still double-check: only 18% of AI users felt ready to contact the business the tool recommended, and of those whose latest search started on an AI tool, 43% went on to Google and just 2% used nothing else.'
 ---
 
-Someone in Richmond opens ChatGPT and types "best dentist in Richmond BC." The assistant thinks for a few seconds and names three or four clinics. That person will probably call one of them — and the twenty other dentists in the city will never know the conversation happened.
+Someone in Richmond opens ChatGPT and types "best dentist in Richmond BC." The assistant thinks for a few seconds and names three or four clinics. The other dentists in the city will never know the conversation happened.
 
-We wrote a full [guide to Generative Engine Optimization](/blog/generative-engine-optimization-guide/) covering how brands earn AI citations in general. This article is the local companion: how assistants handle "near me" questions specifically, and what a local business can do about it.
+Our [guide to Generative Engine Optimization](/blog/generative-engine-optimization-guide/) covers how brands earn AI citations in general. This is the local companion: how assistants handle "near me" questions, and what a local business can do about it.
 
 ## What actually happens when you ask an AI for a local recommendation
 
@@ -37,29 +37,36 @@ Modern assistants don't answer local questions from memory alone. For a query li
 1. **Retrieve** — run a live web search and pull in pages that match the service and the location: business websites, review platforms, directories, articles.
 2. **Synthesize** — compress those pages into a short answer, naming the businesses that appear most clearly and consistently across the retrieved sources.
 
-There is no local pack, no map widget, no page two. The synthesis step is brutal: a handful of names make the answer, and everyone else is invisible.
+What comes back is a short list. On iOS and Android, ChatGPT may add a map, but there is no page two. In a September 2026 study of about 200,000 local searches by the vendor [BrightLocal](https://www.brightlocal.com/research/local-ai-visibility-study/), ChatGPT named 4.1 businesses per answer on average, Google's AI Mode 3.5 and AI Overviews 2.5.
 
-How many people actually ask? In a July 2026 BrightLocal survey of 1,227 US consumers, reported by [eMarketer](https://www.emarketer.com/content/shoppers-use-ai-find-local-businesses--then-double-check-on-google), 31% said they now use AI monthly for local recommendations, up from 6% a year earlier. But 75% of those AI users checked Google or Maps before contacting the business, and only 2% relied on AI alone. It is US data, and Canada may lag, but the pattern matters: AI is becoming the first step, and your Google presence is still the confirmation step.
+Two more findings from the same study matter before you test your own business:
+
+- **The list changes.** Repeat runs of the same prompt overlapped by only 20–33% on average, depending on the platform. A business that appeared once came back in about half of later tries.
+- **Ranking on Google Maps doesn't carry over automatically.** The businesses being tracked showed up in 66% of Google Maps searches, but in only 32–38% of AI answers.
+
+How many people actually ask? In BrightLocal's July 2026 survey of 1,227 US consumers who had recently searched for a local business, 31% said they use AI tools for local recommendations at least monthly. But only 18% of AI users felt ready to contact the business the tool recommended. Among people whose latest search started on an AI tool, 43% went on to check Google and just 2% used nothing else ([BrightLocal](https://www.brightlocal.com/research/consumer-search-behavior-channels/)). It is US data, but the pattern matters: AI may make the first suggestion, and your Google presence is where many people confirm it. (Corrected December 21, 2026: an earlier version quoted a 6% figure that belongs to a different BrightLocal survey and a 75% figure we could not confirm.)
 
 ## The sources AI leans on for local answers
 
-In our own testing across assistants, local answers tend to draw on a recognizable set of sources:
+In our own testing across assistants, local answers tend to draw on a recognizable set of sources. The percentages below are shares of all citations in the BrightLocal study above.
 
-- **Business websites** — especially pages that state the service and the location in plain sentences an engine can quote.
-- **Review platforms** — Google reviews, Yelp, and industry-specific sites, where volume, recency, and the *content* of reviews all matter.
-- **Google Business Profile data** — categories, hours, service areas, and attributes. Google's own AI search guidance says Business Profiles help businesses show up in AI responses ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). Our [Google Business Profile guide](/blog/google-business-profile-guide-vancouver/) covers how to get this layer right.
-- **Bing Places** — Microsoft says Bing Places listings appear in Bing search and Bing Maps, and has promised deeper integration with Copilot ([Bing blog](https://blogs.bing.com/search/2025/10/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research/)). Our [Bing Places guide](/blog/bing-places-setup-guide/) walks through the setup.
-- **Booking and review partners** — OpenAI's help centre says ChatGPT search sometimes partners with other search providers and pulls restaurant reservations from OpenTable, Resy or Yelp ([OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)).
-- **Local directories** — chamber of commerce listings, neighbourhood guides, "best of" roundups.
-- **News and local media** — coverage that confirms you are a real, active business in that community.
+- **Business websites (42%)** — especially pages that state the service and the location in plain sentences an engine can quote.
+- **Google Business Profile (more than 28%)** — categories, hours, service areas, and attributes. AI Mode and AI Overviews lean on it heavily; ChatGPT hardly uses it. Google's own guidance says Business Profiles can help you show up in its AI responses ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). Our [Google Business Profile guide](/blog/google-business-profile-guide-vancouver/) covers how to get this layer right.
+- **Review platforms** — Yelp alone was about 9.5%, and all three platforms relied on it. Industry-specific sites matter too.
+- **Bing Places** — Microsoft says Bing Places listings appear in Bing search and Bing Maps, and has promised deeper integration with Copilot ([Bing blog](https://blogs.bing.com/search/2025/10/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research/)). Copilot may also fetch web information from Bing search ([Microsoft](https://learn.microsoft.com/en-us/copilot/plan/manage-public-web-access)). Our [Bing Places guide](/blog/bing-places-setup-guide/) walks through the setup.
+- **Booking partners** — in Canada, ChatGPT can pull restaurant reservations from OpenTable and Yelp; Resy is US only ([OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)). Google's AI Mode has helped Canadians find and book tables through partners such as OpenTable and Libro since April 10, 2026 ([Google](https://blog.google/intl/en-ca/products/explore-get-answers/booking-restaurants-in-canada-just-got-easier-with-ai/)).
+- **Your ChatGPT business profile** — since November 2026 some businesses can claim one. OpenAI says claiming "doesn't change its visibility in ChatGPT", but it lets you correct what people see. Our [ChatGPT business profile guide](/blog/chatgpt-business-profile-vancouver/) covers who can claim in Canada.
+- **Local directories and media** — chamber of commerce listings, neighbourhood guides, "best of" roundups, news coverage.
 
-Notice what's missing: your ad budget. AI answers are, for now, an organic channel — the assistant recommends whoever the evidence supports. Accuracy varies too: a 2026 study by the vendor SOCi, covering about 350,000 locations of multi-location brands, found Gemini's business information was fully accurate, which Search Engine Land attributed to its grounding in Google Maps, while ChatGPT and Perplexity were right about 68% of the time ([Search Engine Land](https://searchengineland.com/ai-local-visibility-report-2026-468085)). Assistants that are not reading a maps database are relying on whatever the web says about you, which is why consistency matters so much.
+Notice what's missing: your ad budget. You can now buy a labelled ad beside or inside these answers in Canada, in ChatGPT and in Google's AI Overviews and AI Mode. But OpenAI says advertising doesn't influence ChatGPT's independent answers ([OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)), and Google says the same of its AI responses ([Google Ads Help](https://support.google.com/google-ads/answer/16297775)). Our [Google Ads vs SEO guide](/blog/google-ads-vs-seo-small-business/) covers when those ads are worth paying for.
+
+Accuracy varies too. A 2026 study by the vendor SOCi, covering about 350,000 US locations of multi-location brands, scored business details in ChatGPT at 68.3% accurate and Perplexity at 68.0%. Gemini scored 100%, but it is grounded in Google Maps, which SOCi also used as its answer key ([SOCi](https://golocal.soci.ai/rs/355-TUF-572/images/SOCi%202026%20LVI.pdf)). An assistant that isn't reading a maps database relies on whatever the web says about you, which is why consistency matters so much.
 
 ## The cost of being invisible
 
-Here is what makes AI invisibility different from a low Google ranking: **there is no feedback signal.** With traditional search you can see impressions and clicks slipping. With AI recommendations, the customer asks, gets an answer that doesn't include you, and books a competitor. No analytics event fires. You lose the customer before you ever knew they were looking.
+Here is what makes AI invisibility different from a low Google ranking: **there is very little feedback.** The customer asks, gets an answer that doesn't include you, and books a competitor. Nothing shows up in your analytics.
 
-That's why we treat AI visibility as a standing audit item, not a one-time project.
+That improved a little in 2026. Search Console now reports impressions and, since December 1, clicks from Google's AI Overviews and AI Mode ([Google Help](https://support.google.com/webmasters/answer/16984139)), and a claimed ChatGPT profile shows [how often you were mentioned](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt). Neither lists the questions where you never came up, so you still have to ask them yourself.
 
 ## The local AI-visibility checklist
 
@@ -69,21 +76,23 @@ Your homepage and service pages should contain liftable statements: "We are a fa
 
 ### 2. Keep your name, address, and phone identical everywhere
 
-Assistants cross-reference sources to confirm an entity. If your website, Google Business Profile, Yelp page, and directory listings disagree on your suite number or phone format, you dilute the very signal that gets you named. Pick one canonical version and enforce it. Our [citation map guide](/blog/local-business-citations-guide/) lists where those listings live.
+Assistants cross-reference sources to confirm an entity. If your website, Google Business Profile, Yelp page, and directory listings disagree on your suite number or phone, pick one version and fix the rest. Our [citation map guide](/blog/local-business-citations-guide/) lists where those listings live.
 
 ### 3. Publish FAQ pages built from real customer questions
 
-The questions people ask assistants are the questions they used to ask your front desk: "Do you take new patients?" "Do you offer direct billing?" Answer them on your site in self-contained paragraphs — that's exactly the shape of content AI lifts into answers.
+The questions people ask assistants are the questions they used to ask your front desk: "Do you take new patients?" "Do you offer direct billing?" Answer each one on your site in a short paragraph that makes sense on its own.
 
 ### 4. Earn reviews with substance
 
 A hundred five-star reviews that say "Great!" teach an AI almost nothing. Reviews that mention the specific service, the neighbourhood, and the outcome give the model quotable evidence.
 
-Be careful how you get there, though. Since February 2026, Google's review policy says businesses should not pressure customers to review while they are on the premises, or request that specific content be included in a review ([Google policy](https://support.google.com/contributionpolicy/answer/7400114)). So don't script reviews. Ask at the right moment instead, right after a specific job or visit, and make it easy. A review requested while the experience is fresh naturally has more to say than one requested months later. (We've corrected this section; an earlier version suggested asking customers to mention what they came in for, which the updated policy rules out.)
+Be careful how you get there, though. Since February 2026, Google's review policy says businesses should not pressure customers to review while they are on the premises, or request that specific content be included in a review ([Google policy](https://support.google.com/contributionpolicy/answer/7400114)). So don't script reviews. Ask soon after a specific job or visit, once the customer has left, and make it easy.
+
+Some professions can't ask at all. Since April 1, 2026, B.C. chiropractors, massage therapists, naturopathic doctors and TCM practitioners or acupuncturists may not ask patients for reviews or give them a review link ([CCHPBC FAQ](https://cchpbc.ca/wp-content/uploads/2026/05/FAQAdverting.Marketing.V3.FINAL_.pdf)). Our [clinic marketing guide](/blog/clinic-marketing-guide-vancouver/) covers the other colleges. This is general information, not legal advice.
 
 ### 5. Get mentioned on other local sites
 
-Sponsor a community event, join the local business association, pitch a local publication. Every independent mention corroborates that you exist, where you operate, and what you're known for — and corroboration is what models trust. Our [local partnerships guide](/blog/local-partnerships-sponsorship-marketing/) covers how to pick and structure those.
+Sponsor a community event, join the local business association, pitch a local publication. Every independent mention confirms that you exist, where you operate, and what you're known for. Our [local partnerships guide](/blog/local-partnerships-sponsorship-marketing/) covers how to pick and structure those.
 
 ### 6. Let the AI crawlers in
 
@@ -91,8 +100,6 @@ None of this helps if the assistant can't read your site. Check that your robots
 
 ## Audit your AI visibility monthly
 
-Once a month, ask ChatGPT, Claude, Gemini, and Perplexity your money questions — the queries a ready-to-buy customer would type. Log three things: whether you're named, how you're described, and who is named instead. The gaps tell you exactly which fact to publish, which listing to fix, or which review pattern to encourage next.
+Once a month, ask ChatGPT, Gemini, Copilot, Perplexity and Claude your money questions, the ones a ready-to-buy customer would type. Ask each question at least three times, in a fresh chat, because a single run can miss you or flatter you by chance. Log how many times you're named (say, two out of three), how you're described, and who is named instead. The gaps tell you which fact to publish or which listing to fix next.
 
-This is the new rank tracking, and most of your competitors aren't doing it yet.
-
-If you'd like us to run an AI-visibility audit for your business and build the fix list, that is part of our [local SEO and AI search](/services/local-seo-geo/) service, or [email Charlene](mailto:info@kuipra.ca).
+If you'd rather have us check, start with our [free AI visibility check](/audit/). Building and working through the fix list is part of our [local SEO and AI search](/services/local-seo-geo/) service, or [email Charlene](mailto:info@kuipra.ca).

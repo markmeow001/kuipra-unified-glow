@@ -77,7 +77,7 @@ faq:
 
 根據[加拿大統計局](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021S0503933&GENDERlist=1&STATISTIClist=1,4&HEADERlist=0) 2021 年人口普查，大溫哥華都會區有 512,260 人認同自己是華人，佔 19.6%。你的客人裡，很多人可能是用中文在決定去哪裡吃飯。中文菜單和貼文要用中文原生撰寫，不要機器翻譯，並且把內容寫清楚：幾道菜、每人價格、供應日期。
 
-在小紅書上，發一篇筆記：每一道菜一張清楚的照片、內文附上完整菜單文字、價格和地點標籤。內文同時寫「Dine Out」和「溫哥華美食節」這類白話描述，因為客人可能用任何一種方式搜尋。筆記裡不要放電話、微信號和 QR code：小紅書自 2025 年 3 月 12 日起施行的導流規則禁止這些內容，最重可永久封號（[解放日報](https://www.jfdaily.com/wx/detail.do?id=874347)）。訂位請客人到你的 Google 檔案或網站，加微信就留在店裡當面處理。其他做法見[小紅書如何捧紅溫哥華餐廳](/zh/blog/xiaohongshu-restaurant-marketing-vancouver/)。
+在小紅書上，發一篇筆記：每一道菜一張清楚的照片、內文附上完整菜單文字、價格和地點標籤。內文同時寫「Dine Out」和「溫哥華美食節」這類白話描述，因為客人可能用任何一種方式搜尋。筆記裡不要放電話、微信號和 QR code：小紅書自 2025 年 3 月 12 日起施行、[2026 年 9 月 18 日修訂](https://school.xiaohongshu.com/rule/detail/17/119931)的導流規則禁止這些內容，個人簡介、評論和私訊也一樣，最重會封號。訂位請客人到你的 Google 檔案或網站，加微信就留在店裡當面處理。其他做法見[小紅書如何捧紅溫哥華餐廳](/zh/blog/xiaohongshu-restaurant-marketing-vancouver/)。
 
 ### 第一場就拍下真正出餐的樣子
 

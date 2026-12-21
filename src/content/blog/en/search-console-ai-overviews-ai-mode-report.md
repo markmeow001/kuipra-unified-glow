@@ -93,7 +93,7 @@ Our [keyword research guide](/blog/keyword-research-in-the-ai-era/) turns those 
 Pick a fixed day, such as the first Monday of the month.
 
 1. **Generative AI report (3 minutes).** Set the dates to the last full month, compare with the month before, and filter Country to Canada. Note clicks, impressions and CTR.
-2. **Pages (3 minutes).** Is the right page showing for each main service? Note anything new or missing. Google's own guide suggests checking which pages are consistently visible and which spike and fade ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)).
+2. **Pages (3 minutes).** Is the right page showing for each main service? Note anything new or missing. Google's own guide suggests checking which pages are consistently visible and which spike and fade ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)).
 3. **Insights (3 minutes).** If you have the Generative AI features card, find the group closest to your main service in your area and note its impression-share range.
 4. **Saved filters (4 minutes).** Run your four filters in the Performance report and note the clicks for each.
 5. **Write it down (2 minutes).** Use the export button or add three lines to a spreadsheet: what went up, what went down, one thing to fix this month.

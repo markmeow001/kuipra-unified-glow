@@ -2,7 +2,7 @@
 title: '溫哥華小商家的本地 SEO：到底該從哪裡開始'
 description: '拆解地圖包與自然排名的差別、三大本地排名支柱，以及小商家該照著做的優先順序——還有最常見的兩種冤枉錢。'
 pubDate: 2026-07-28
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: zh
 translationKey: local-seo-vancouver
 category: local-marketing
@@ -14,16 +14,16 @@ keywords:
   - 社區關鍵字策略
 heroImage: /blog-images/local-seo-guide-vancouver-small-business.jpg
 heroImageAlt: '溫哥華綠樹成蔭的商業街上一間小店面，遠處是北岸群山'
-quickAnswer: '先做好 Google 商家檔案，再讓店名、地址、電話在每個平台都一模一樣，為每個核心服務和每個真正服務的區域各做一頁，在 Google 的規則內穩定累積評論，並爭取本地組織的連結。用社區思考，不要只想「Vancouver」。AI 答案越來越多，但對本地意圖的搜尋來說，地圖包仍是多數客人做決定的地方。'
+quickAnswer: '先做好 Google 商家檔案，再讓店名、地址、電話在每個平台都一模一樣，為每個核心服務和每個真正服務的區域各做一頁，在 Google 的規則內穩定累積評論，並爭取本地組織的連結。用社區思考，不要只想「Vancouver」。2026 年底的美國測試顯示，Google 的 AI 摘要開始在部分本地搜尋取代地圖包，但它列出的商家帶的仍是 Google 商家檔案的資料，所以這個順序不變。'
 faq:
   - q: '什麼是 Google 地圖包？對小商家為什麼重要？'
-    a: '地圖包是本地意圖搜尋（例如「水管工 near me」）結果最上方、附地圖的三格商家清單。它是搜尋者第一眼看到、也最常直接點的區塊，而且排名邏輯和自然結果不同——所以網站很弱的商家，靠一份完整的 Google 商家檔案照樣能搶下地圖包。'
+    a: '地圖包是本地意圖搜尋（例如「水管工 near me」）結果最上方、附地圖的三格商家清單。它的排名邏輯和自然結果不同，所以網站很弱的商家，靠一份完整的 Google 商家檔案照樣能搶下地圖包。'
   - q: '本地 SEO 要多久才看得到效果？'
-    a: '看是哪一層。把殘缺或錯誤的 Google 商家檔案修好，效果可能很快出現，因為檔案一更新 Google 就會重新評估。至於引用、地區頁面、評論和本地反向連結，是以「月」為單位慢慢複利的——本地 SEO 是蓋房子，不是開關。'
+    a: '看是哪一層。把殘缺或錯誤的 Google 商家檔案修好，效果可能很快出現；不過 Google 說，新檔案或剛驗證完的檔案，最多可能要 30 天才會穩定出現。至於引用、地區頁面、評論和本地反向連結，是以「月」為單位慢慢複利的——本地 SEO 是蓋房子，不是開關。'
   - q: '我需要為每個服務的社區各做一頁嗎？'
     a: '對你生意真正重要的區域，要。一頁專屬的 Kitsilano 或列治文頁面，能排上「大溫全區通用頁」永遠排不上的搜尋——但前提是每頁都有關於那個區域的真實、具體內容。十頁只換掉地名的複製貼上薄頁，只會幫倒忙。'
   - q: 'AI 搜尋會讓本地 SEO 變得不重要嗎？'
-    a: '不會，反而讓它更關鍵。Whitespark 2025 年的研究顯示，有本地意圖的查詢只有 15% 出現 AI 摘要，地圖包則出現在 93%。Google 正在美國測試的 AI 版地圖包，列出的商家比傳統的前三名更少。而多數用 AI 找商家的人，聯絡之前還是會先看 Google 或地圖。這些地方吃的都是同一套基本功。'
+    a: '不會，但你出現的位置會變。Semrush 在 2026 年 11 月發表的研究，在美國做了 480 次本地搜尋：AI 摘要的出現率從第一輪的 38% 升到最後一輪的 99%，而且最後一輪直接取代了獨立的地圖包。作者提醒，最後一輪可能只是 Google 在測試；我們也還沒找到加拿大的同類數據。這些 AI 答案裡的商家卡片，店名、星等、地址都和 Google 商家檔案一致，所以基本功還是要先做。'
 ---
 
 問十家代理商「小商家的本地 SEO 該從哪開始」，你會收到十張不一樣的報價單。誠實的答案其實比他們希望的簡單：本地搜尋獎勵的是一小串基本功，按正確順序做完。以下就是那個順序——以及該繞開的昂貴彎路。
@@ -36,17 +36,19 @@ faq:
 
 ## AI 搜尋改變了什麼、沒改變什麼
 
-AI 答案現在是頁面上的第三個區塊，也很搶眼。但在本地搜尋裡，地圖包仍然是主戰場：
+不久之前，我們還會說地圖包穩穩是主戰場。但在美國，情況正在快速改變：
 
-- **AI 摘要（AI Overviews）主要出現在資訊型搜尋。**Whitespark 在 2025 年手動收集了美國三個城市共 540 組查詢，發現有本地意圖的查詢中，只有 15% 出現 AI 摘要，地圖包則出現在 93%。作者形容兩者「依查詢意圖呈反向關係」（[Whitespark](https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/)）。
-- **Google 在測試 AI 版本的地圖包，列出的商家更少。**Sterling Sky 的客戶數據顯示，這種新版地圖包（目前只在美國的手機上看到）列出的不重複商家數，大約只有傳統前三名地圖包的 32%（[Sterling Sky](https://www.sterlingsky.ca/the-state-of-local-seo-in-2026/)）。撰文時它還沒到加拿大；但如果來了，名額只會更少，下面這些基本功只會更重要。
-- **大家還是會看地圖確認。**BrightLocal 在 2026 年 7 月的美國消費者調查顯示，用 AI 找本地商家的人裡，有 75% 會先看 Google 或地圖，才聯絡商家（[eMarketer](https://www.emarketer.com/content/shoppers-use-ai-find-local-businesses--then-double-check-on-google)）。
+- **AI 摘要（AI Overviews）開始出現在「準備找人」的搜尋。**Semrush 在 2026 年 11 月 17 日發表的研究，在美國 12 個市場手動做了 480 次本地服務搜尋。AI 摘要的出現率，第一輪是 38%，大約兩個月後的最後一輪是 99%。最後一輪裡，它取代了獨立的地圖包，用卡片列出約五家商家。作者註明那一輪是在同一天內收集的，可能只是測試（[Semrush](https://www.semrush.com/blog/ai-overviews-are-taking-over-the-map-pack/)）。對照一下：2025 年 5 月，[Whitespark](https://whitespark.ca/blog/case-study-the-prevalence-of-ai-overviews-in-local-search/) 發現本地意圖的查詢只有 15% 出現 AI 摘要，地圖包則是 93%。
+- **也有 AI 版面列出更少商家。**Sterling Sky 在 2026 年 10 月指出，AI 版地圖包（只在美國的手機上看到）列出的商家數，大約只有傳統前三名地圖包的 32%（[Sterling Sky](https://www.sterlingsky.ca/the-state-of-local-seo-in-2026/)）。
+- **大家還是會再查證。**BrightLocal 在 2026 年 7 月發表的美國消費者調查顯示，已經在用 AI 找本地商家的人裡，只有 18% 覺得可以直接聯絡 AI 推薦的店（[BrightLocal](https://www.brightlocal.com/research/consumer-search-behavior-channels/)）。（2026 年 12 月 21 日更正：舊版引用的 75% 是我們無法證實的數字。）
+
+加拿大的同類數據我們還沒找到，所以請自己測：每個月用手機搜一次「你的主要服務＋城市」，記下看到的是地圖包、AI 答案，還是兩者都有。不管哪一種，下面的順序都不變：在 Semrush 的研究裡，那些卡片上的店名、星等、地址都和 Google 商家檔案一致。
 
 AI 助理那一端的運作方式，我們寫在[《AI 助理怎麼推薦本地商家》](/zh/blog/how-ai-assistants-recommend-local-businesses/)。
 
 ## Google 真正在用的三大支柱
 
-Google 對本地排名的邏輯罕見地透明，就三個因素：
+Google 對本地排名的邏輯罕見地透明，主要看三個因素（[Google 說明](https://support.google.com/business/answer/7091)）：
 
 1. **關聯性**——你的檔案和網站跟搜尋字詞有多對得上。這你能控制：檔案填完整、類別選精準、頁面寫清楚你到底在做什麼。
 2. **距離**——你離搜尋者多遠。這你基本控制不了，也正因如此，社區層級的思考才重要（下面細講）。
@@ -56,13 +58,13 @@ Google 對本地排名的邏輯罕見地透明，就三個因素：
 
 ## 優先順序
 
-**一、Google 商家檔案——先於一切。** 免費、直接餵地圖包，而且多數小商家的檔案都是半成品：類別缺漏、服務沒列、照片停在三張舊圖。認領、每個欄位填滿、類別用心選、持續發動態。完整做法我們寫在[溫哥華商家的 Google 商家檔案指南](/zh/blog/google-business-profile-guide-vancouver/)。接著把 [Bing Places](/zh/blog/bing-places-setup-guide/) 也設好，一次就能做完，涵蓋 Google 以外的搜尋。
+**一、Google 商家檔案——先於一切。** 免費、直接餵地圖包，而且多數小商家的檔案都是半成品：類別缺漏、服務沒列、照片停在三張舊圖。認領、每個欄位填滿、類別用心選、持續發動態。完整做法我們寫在[溫哥華商家的 Google 商家檔案指南](/zh/blog/google-business-profile-guide-vancouver/)。接著把 [Bing Places](/zh/blog/bing-places-setup-guide/) 也設好，一次就能做完，涵蓋 Google 以外的搜尋。[ChatGPT 商家檔案](/zh/blog/chatgpt-business-profile-vancouver/)可以先等等：截至 2026 年 12 月，加拿大的實體店只能認領已經存在的檔案。
 
-**二、一致的 NAP 引用。** 店名、地址、電話在每個出現的地方都必須一模一樣——Google、Yelp、BBB、行業目錄、你自己的網站頁腳。這邊寫「4th Ave」那邊寫「Fourth Avenue」、某個被遺忘的清單掛著舊電話，都會磨掉 Google 對你資料的信心。幾十筆正確的引用，勝過幾百筆邋遢的。哪些平台最重要，可以看[本地生意引用版圖](/zh/blog/local-business-citations-guide/)。
+**二、一致的 NAP 引用。** 店名、地址、電話在每個出現的地方都必須一模一樣——Google、Yelp、BBB、行業目錄、你自己的網站頁腳。這邊寫「4th Ave」那邊寫「Fourth Avenue」、某個被遺忘的清單掛著舊電話，都會讓客人搞混，也讓各平台的資料更難對上。如果你的店有中英文兩個名字，名稱欄請選一個：2026 年 8 月起，Google [不接受同一個店名用兩種語言並列](https://support.google.com/business/answer/3038177)。幾十筆正確的引用，勝過幾百筆邋遢的。哪些平台最重要，可以看[本地生意引用版圖](/zh/blog/local-business-citations-guide/)。
 
 **三、地區專屬的網站頁面。** 網站是地圖清單的後盾，也是自然排名的本錢。每個核心服務一頁講清楚，再為真正服務的區域各做一頁，每頁都放貨真價實的在地內容。還要確定這些頁面能把訪客變成詢問，可以用我們的[網站轉換體檢清單](/zh/blog/website-conversion-audit-checklist/)逐項檢查。
 
-**四、評論——細水長流，不搞突擊。** 評論同時推動知名度和成交。把「請客人留評」做進流程裡（完工後、跟進郵件裡），而不是偶爾恐慌式地求人。每則評論都回覆，尤其是負評——回覆是寫給未來客人看的，不是寫給過去那位。Google 在 2026 年收緊了評論規則（不給好處、不施壓、不要求特定內容），怎麼在規則內累積評論，見 [Google 評論經營指南](/zh/blog/google-reviews-management-guide/)。
+**四、評論——細水長流，不搞突擊。** 評論同時推動知名度和成交。把「請客人留評」做進流程裡（完工後、跟進郵件裡），而不是偶爾恐慌式地求人。記得回覆，尤其是負評——回覆是寫給未來客人看的，不是寫給過去那位。Google 在 2026 年收緊了評論規則（不在店內施壓、不要求特定內容、不替員工設業績），怎麼在規則內累積評論，見 [Google 評論經營指南](/zh/blog/google-reviews-management-guide/)。
 
 **五、本地反向連結。** 來自溫哥華在地的連結——社區商業促進會（BIA）、本地媒體、社區贊助、上下游廠商——傳遞的知名度訊號，是通用目錄給不了的。這是慢工，也正是競爭對手最懶得做的一層。要注意一點：Google 的[垃圾內容政策](https://developers.google.com/search/docs/essentials/spam-policies)規定，付費取得的連結（包括贊助連結）必須標記為 `rel="sponsored"` 或 `nofollow`，所以贊助的價值在於「被提到」和帶來的訪客，而不是排名權重。這類合作怎麼談，可以看[在地合作與贊助指南](/zh/blog/local-partnerships-sponsorship-marketing/)。
 
@@ -76,7 +78,7 @@ Google 對本地排名的邏輯罕見地透明，就三個因素：
 
 偷懶的版本，是一頁列出從 Squamish 到 White Rock 的所有地名。結果是哪個都排不上，因為它對哪個都不具體。
 
-一頁真正的 Mount Pleasant 服務頁，會講你在那裡做過的案子、常遇到的建築類型、停車和出入的眉角、客人一聽就懂的地標。就是這種具體度，讓小店能在那一小塊地圖上贏過更大的對手。只為你真正服務的區域建頁，一次一頁，每頁的內容都要「複製不到下一頁去」。
+一頁真正的 Mount Pleasant 服務頁，會講你在那裡做過的案子、常遇到的建築類型、停車和出入的眉角、客人一聽就懂的地標。就是這種具體度，讓小店能在那一小塊地圖上贏過更大的對手。只為你真正服務的區域建頁，一次一頁，每頁的內容都要「複製不到下一頁去」。Google 的[垃圾內容政策](https://developers.google.com/search/docs/essentials/spam-policies)把「針對不同城市做很多頁、最後都導向同一頁」列為門頁（doorway）濫用。
 
 ## 錢最常浪費在哪
 

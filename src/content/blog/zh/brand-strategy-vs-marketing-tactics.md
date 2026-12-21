@@ -69,7 +69,7 @@ A&W 加拿大則示範了，這個順序放到大企業身上是什麼樣子。�
 
 ## AI 搜尋怎麼介紹你，也是策略決定的
 
-訊息屋裡「證據」那一欄，現在又多了一個重要的理由。BrightLocal 2026 年 7 月針對 1,227 位美國消費者的調查（[eMarketer 報導](https://www.emarketer.com/content/shoppers-use-ai-find-local-businesses--then-double-check-on-google)）顯示，31% 的人每個月都會用 AI 找本地商家推薦，一年前只有 6%。Google 的官方[指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)則說，針對它的 AI 搜尋做優化，本質上還是 SEO，不需要任何特殊檔案或標記。戰術假裝不來的是內容的實質：[Aggarwal 等人（KDD 2024）](https://arxiv.org/abs/2311.09735)的 GEO 研究論文發現，加入統計數據、引述和明確來源，能讓內容在生成式引擎答案中的能見度，依作者的主要指標提升約 30–40%；塞關鍵字反而比基準還差。論文用的是 GPT-3.5 的實驗環境，數字當方向參考就好。但不管怎樣，那些數據和來源總得有個出處，那個出處就是你的策略。實作面可以看我們的 [GEO 完全指南](/zh/blog/generative-engine-optimization-guide/)。
+訊息屋裡「證據」那一欄，現在又多了一個重要的理由。[BrightLocal 2026 年 7 月的調查（英文）](https://www.brightlocal.com/research/consumer-search-behavior-channels/)訪問了 1,227 位美國消費者，31% 的人每個月至少用一次 AI 工具找本地商家推薦。（2026 年 12 月 21 日更正：舊版拿來對照的 6% 出自 BrightLocal 的另一份調查。）Google 的官方[指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)則說，針對它的 AI 搜尋做優化，本質上還是 SEO，不需要任何特殊檔案或標記。戰術假裝不來的是內容的實質：[Aggarwal 等人（KDD 2024）](https://arxiv.org/abs/2311.09735)的 GEO 研究論文發現，加入統計數據、引述和明確來源，能讓內容在生成式引擎答案中的能見度，依作者的主要指標提升約 30–40%；塞關鍵字反而比基準還差。論文用的是 GPT-3.5 的實驗環境，數字當方向參考就好。但不管怎樣，那些數據和來源總得有個出處，那個出處就是你的策略。實作面可以看我們的 [GEO 完全指南](/zh/blog/generative-engine-optimization-guide/)。
 
 ## 策略先行，不代表策略很慢
 

@@ -2,7 +2,7 @@
 title: 'Why Your Website Gets Visitors but No Customers: A 12-Point Conversion Audit'
 description: 'Traffic without inquiries means the website is leaking. A practical 12-point audit — clarity, trust, friction, measurement — you can run on your own site in an afternoon.'
 pubDate: 2026-09-07
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: website-conversion-audit
 category: local-marketing
@@ -23,7 +23,7 @@ faq:
   - q: 'How often should I audit my website?'
     a: 'Run the full checklist twice a year, and after any significant change — new services, price changes, a rebrand, or a new marketing push that will send traffic. Check the measurement layer monthly: broken forms and dead tracking have a habit of failing silently for months.'
   - q: 'What are Core Web Vitals, and does my site need to pass them?'
-    a: 'They are Google''s three measures of real-world page experience: Largest Contentful Paint (main content visible within 2.5 seconds), Interaction to Next Paint (a response to a tap or click within 200 milliseconds; it replaced First Input Delay in March 2024) and Cumulative Layout Shift (0.1 or less, so the page doesn''t jump around). They are measured on real visits, at the 75th percentile, and Google says good scores align with what its core ranking systems seek to reward. For a local business the bigger payoff is simpler: fewer paid-for visitors giving up before the page works. Check yours free in PageSpeed Insights or Search Console.'
+    a: 'They are Google''s three measures of real-world page experience: Largest Contentful Paint (main content visible within 2.5 seconds), Interaction to Next Paint (a response to a tap or click within 200 milliseconds) and Cumulative Layout Shift (0.1 or less, so the page doesn''t jump around). They are measured on real visits, at the 75th percentile, and Google says good scores align with what its core ranking systems seek to reward. For a local business the bigger payoff is simpler: fewer paid-for visitors giving up before the page works. Check yours free in PageSpeed Insights or Search Console; a low-traffic site may not have enough real-visit data to be scored.'
 ---
 
 The most expensive website problem is invisible: the site gets visitors — from ads, from Google, from your Instagram bio — and quietly loses them. No error message, no complaint. People arrive, don't find what they need, and leave.
@@ -36,7 +36,7 @@ If your analytics show traffic but your phone doesn't ring, run this audit. Twel
 
 **2. One page, one job.** Every page needs one primary action — call, book, quote. Five competing buttons equal zero. Decide the job of each page, then design toward it.
 
-**3. Prices, or at least ranges.** Hiding all pricing doesn't create leads; it creates bounces to the competitor who publishes ranges. You don't need a full price list — "projects from $X" filters unqualified inquiries and builds trust with qualified ones.
+**3. Prices, or at least ranges.** Hiding all pricing doesn't create leads; it creates bounces to the competitor who publishes ranges. You don't need a full price list — "projects from $X" filters unqualified inquiries and builds trust with qualified ones. Just make sure someone can actually pay that price: the Competition Bureau says promoting a price that fixed mandatory fees make unattainable is against the law, unless the charge is imposed by government, like sales tax ([Competition Bureau](https://competition-bureau.canada.ca/en/deceptive-marketing-practices/drip-pricing)). Our guide to [BC's consumer contract rules](/blog/bc-consumer-contract-rules-memberships-packages/) covers price displays for packages and memberships. (General information, not legal advice.)
 
 **4. Written for the customer's language.** If your customers search in Chinese, an English-only site is invisible to half your market — and machine-translated pages read as carelessness. Bilingual done properly is a moat; done lazily it's a warning sign.
 
@@ -50,7 +50,7 @@ If your analytics show traffic but your phone doesn't ring, run this audit. Twel
 
 ## Group 3: Friction — is anything in the way?
 
-**8. Mobile speed.** Most local traffic is mobile, and a slow page means paying for visitors who leave before they see it. Google's yardstick is Core Web Vitals, measured on real visits: the main content should appear within 2.5 seconds (Largest Contentful Paint), the page should respond to a tap within 200 milliseconds (Interaction to Next Paint, which replaced First Input Delay as a Core Web Vital in March 2024), and the layout shouldn't jump while it loads (Cumulative Layout Shift of 0.1 or less) ([web.dev](https://web.dev/articles/vitals), [Google Search Central](https://developers.google.com/search/blog/2023/05/introducing-inp)). Run your key pages through PageSpeed Insights, or open Search Console's Core Web Vitals report. Then fix: compress images, kill decorative scripts (in our audits, chat widgets and popups are frequent culprits behind slow taps), and test on a real phone, not your office WiFi.
+**8. Mobile speed.** Test on mobile first: a slow page means paying for visitors who leave before they see it. Google's yardstick is Core Web Vitals, measured on real visits: the main content should appear within 2.5 seconds (Largest Contentful Paint), the page should respond to a tap within 200 milliseconds (Interaction to Next Paint), and the layout shouldn't jump while it loads (Cumulative Layout Shift of 0.1 or less) ([web.dev](https://web.dev/articles/vitals)). Run your key pages through PageSpeed Insights, or open Search Console's Core Web Vitals report. If a page has too few real visits, PageSpeed Insights shows figures for your whole site, or none at all ([Google](https://developers.google.com/speed/docs/insights/v5/about)). That isn't a fail; use the simulated test on the same page to find what's slow. Then fix: compress images, kill decorative scripts (in our audits, chat widgets and popups are frequent culprits behind slow taps), and test on a real phone, not your office WiFi.
 
 **9. Contact without hunting.** Phone number tappable in the header. Form fields cut to the minimum (name, contact, message — every extra field costs completions). For Chinese-market customers, offer the channels they actually use — WeChat or text, not just a form that emails a mailbox nobody watches on weekends. (If WeChat becomes a real inquiry channel, our [WeChat private traffic playbook](/blog/wechat-private-traffic-playbook/) covers running it as one.)
 
@@ -60,7 +60,11 @@ If your analytics show traffic but your phone doesn't ring, run this audit. Twel
 
 **11. Test your own forms.** Submit your contact form right now. Did it arrive? To an inbox someone checks daily? Broken forms fail silently — we've seen businesses lose months of inquiries to a changed email address.
 
-**12. Track the actions, not just the visits.** GA4 with events for calls, form submits and bookings, marked as key events (GA4's current name for what it used to call conversions) — otherwise you're steering by traffic, which is the vanity number. If you run ads, our [landing page and conversion tracking guide](/blog/landing-page-conversion-tracking-guide/) covers passing those same actions to Google Ads and Meta. Bonus: watch a few session recordings; five minutes of real user behaviour beats a month of guessing.
+**12. Track the actions, not just the visits.** Set up GA4 events for calls, form submits and bookings, then go to Admin > Data display > Events and click the star beside each one to make it a key event (GA4's current name for what it used to call conversions). Do it today, because it only counts from then on; past data doesn't change ([Google Help](https://support.google.com/analytics/answer/13128484)). Otherwise you're steering by traffic, which is the vanity number.
+
+Then count the customers who never reach your website. You can now link your Google Business Profile to GA4 (Admin > Product links > Google Business Profile links) and see calls, direction requests and bookings made on the profile itself. You need Editor access in GA4 and Owner or Manager access to the profile, and it only shows the last six months ([Google Help](https://support.google.com/analytics/answer/16930347)). If those numbers are healthy, a quiet website may be less of a problem than it looks.
+
+If you run ads, our [landing page and conversion tracking guide](/blog/landing-page-conversion-tracking-guide/) covers passing those same actions to Google Ads and Meta. Bonus: watch a few session recordings; five minutes of real user behaviour beats a month of guessing.
 
 ## Scoring it
 

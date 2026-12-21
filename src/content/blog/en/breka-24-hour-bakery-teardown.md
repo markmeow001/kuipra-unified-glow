@@ -50,7 +50,7 @@ None of these customers chose Breka over a competitor. At 2 a.m., there usually 
 
 Positioning on availability has one rule: you cannot break it. A café that is closed when you expected it to be open has disappointed you. A 24-hour café that is closed when you arrive has broken the only thing you knew about it.
 
-Breka's behaviour suggests it understands this. In late October 2026, when it moved to a new online ordering platform, it published an [important notice](https://www.breka.ca/important-notice) saying each store would close for "approximately 2 hours overnight" during the switch and then resume its regular 24-hour operations. Even a back-office systems migration was planned around the promise rather than the other way around.
+Breka's behaviour suggests it understands this. In late October 2026, when it moved to a new online ordering platform, it published a notice on its website (since taken down) saying each store would close for "approximately 2 hours overnight" during the switch and then resume its regular 24-hour operations. Even a back-office systems migration was planned around the promise rather than the other way around.
 
 For any small business that leans on hours, whether that is late closing, early opening or weekend service, the practical version is simple: keep your hours accurate everywhere customers check them, especially around holidays. Our [Google Business Profile guide](/blog/google-business-profile-guide-vancouver/) covers how; a wrong listing sends people to a locked door, which costs you far more than one lost sale.
 

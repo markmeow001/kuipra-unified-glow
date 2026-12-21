@@ -61,7 +61,7 @@ faq:
 
 <strong>只公開一道菜，不是整份菜單。</strong>挑一道開幕第一天廚房就能穩定出品的招牌菜，取個名字，拍下那個瞬間：倒湯、拉絲、點火。拍攝清單見[餐廳視覺內容指南](/zh/blog/restaurant-food-visual-content-guide/)。
 
-<strong>寫給華語客人的內容，用中文寫，而不是翻譯。</strong>用中文店名開小紅書帳號，發施工過程和招牌菜的筆記，從一開始就用中文寫。筆記裡不要放微信號、電話和 QR code：小紅書自 2025 年 3 月 12 日起施行的導流規則，禁止發布聯絡方式和二維碼，最重可永久封號（[解放日報](https://www.jfdaily.com/wx/detail.do?id=874347)）。加微信這件事，留給網站和店裡當面處理。
+<strong>寫給華語客人的內容，用中文寫，而不是翻譯。</strong>用中文店名開小紅書帳號，發施工過程和招牌菜的筆記，從一開始就用中文寫。筆記裡不要放微信號、電話和 QR code：小紅書自 2025 年 3 月 12 日起施行、[2026 年 9 月 18 日修訂](https://school.xiaohongshu.com/rule/detail/17/119931)的導流規則，禁止用聯絡方式和 QR code 導流，個人簡介、評論和私訊也一樣，最重會封號。加微信這件事，留給網站和店裡當面處理。
 
 <strong>AI 效果圖要標示。</strong>如果用 AI 生成的室內效果圖來預告，記得加上 AI 標示。Meta 從 2026 年 12 月 2 日起，不再把沒有標示的寫實 AI 內容推薦給 Instagram 和 Facebook 上的新觀眾；各平台怎麼標，看[IG、Facebook、小紅書的 AI 標示新規](/zh/blog/ai-content-labels-instagram-facebook-xiaohongshu/)。說到底，真實的施工照片本來就是更好的素材。
 

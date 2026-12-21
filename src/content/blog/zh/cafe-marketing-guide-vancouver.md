@@ -51,7 +51,7 @@ faq:
 
 對溫哥華的奶茶店和亞洲系咖啡店，小紅書不是選配——目標客人**主動在上面搜**「溫哥華 咖啡廳」「奶茶 推薦」再決定去哪。一篇拍得好的招牌飲品或空間筆記，發出去很久之後都還搜得到，而就我們觀察，本地競爭依然稀薄。原生地發——真實筆記、誠實特寫、詳細文字——[不是翻譯過的 IG 文案](/zh/blog/marketing-to-vancouver-chinese-community/)。大的[平台分工](/zh/blog/instagram-tiktok-xiaohongshu-which-platform-vancouver/)也適用：IG 吃廣泛本地盤、小紅書吃華語盤、短影音兩邊通吃。
 
-發文前先記住一條紅線：2025 年 3 月 12 日起，小紅書禁止用聯絡方式、QR code 和其他平台連結把人導到站外，最重可以永久封號（[解放日報](https://www.jfdaily.com/wx/detail.do?id=874347)）。所以筆記負責把飲品賣出去，剩下的交給櫃檯：放一張小卡，邀請客人加微信收季節新品消息。人加進來之後怎麼經營，[微信私域實戰](/zh/blog/wechat-private-traffic-playbook/)那篇有完整做法。
+發文前先記住一條紅線：2025 年 3 月 12 日起，小紅書禁止用聯絡方式、QR code 和其他平台連結把人導到站外；[2026 年 9 月 18 日修訂的規則](https://school.xiaohongshu.com/rule/detail/17/119931)連個人簡介、評論和私訊都包括在內，最重會封號。所以筆記負責把飲品賣出去，剩下的交給櫃檯：放一張小卡，邀請客人加微信收季節新品消息。人加進來之後怎麼經營，[微信私域實戰](/zh/blog/wechat-private-traffic-playbook/)那篇有完整做法。
 
 ## 頻率就是商業模式
 

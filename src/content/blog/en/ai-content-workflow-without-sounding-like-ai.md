@@ -2,7 +2,7 @@
 title: "An AI Content Workflow That Doesn't Sound Like AI"
 description: 'AI can draft, but it cannot decide. Here is the five-step workflow we use to publish AI-assisted content with real facts, a human voice, and an actual point of view.'
 pubDate: 2026-07-28
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: ai-content-workflow
 category: ai-marketing
@@ -23,12 +23,14 @@ faq:
   - q: 'Does publishing unedited AI content hurt SEO?'
     a: 'It can, though not because a machine wrote it. Google says appropriate use of AI is not against its guidelines, but its spam policy on scaled content abuse names "using generative AI tools or other similar tools to generate many pages without adding value for users." Google also tells publishers to fact-check all AI-generated content before publishing, and its people-first guidance favours first-hand expertise, which raw AI output lacks.'
   - q: 'Do we have to tell readers that a post was written with AI help?'
-    a: 'Google does not require a label on AI-assisted articles, but its guidance says AI disclosures are useful where a reader might reasonably ask "How was this created?", which matters most when automation wrote a large part of the piece. What you must never do is invent an author: Google calls AI-generated headshots, made-up names and false credentials a form of deception. Social platforms are stricter about realistic AI images, video and audio, and have their own labelling rules.'
+    a: 'Google does not require a label on AI-assisted articles, but its guidance says AI disclosures are useful where a reader might reasonably ask "How was this created?", which matters most when automation wrote a large part of the piece. The federal government''s 2026 paper on AI transparency says Canada "does not currently require developers or deployers of generative AI systems to disclose AI-generated content." Never invent an author, though: Google calls made-up names and AI-generated headshots a form of deception. Social platforms are stricter about realistic AI images, video and audio, and since December 2, 2026 Meta stops recommending unlabelled ones it detects to new audiences.'
+  - q: 'Is it safe to paste customer information into ChatGPT?'
+    a: 'Leave it out. OpenAI says it may use content from its individual plans (Free, Plus and Pro) to train its models unless you turn off "Improve the model for everyone" in Settings, under Data controls; ChatGPT Business content is not used by default. This is general information, not legal advice.'
 ---
 
-Every small marketing team we talk to is using AI to write something — blog posts, captions, email sequences. The problem was never using AI. The problem is publishing what it says without doing your job on top of it. Readers can tell within two sentences, and increasingly, so can search engines.
+Every small marketing team we talk to is using AI to write something — blog posts, captions, email sequences. The problem was never using AI. The problem is publishing what it says without doing your job on top of it. Readers notice quickly, and churning out pages that way is what Google's spam policy is written to catch.
 
-We use AI daily at Kuipra. We also rewrite most of what it gives us. Here's the split we've settled on, and the workflow that keeps the machine useful without letting it speak for the brand.
+We use AI daily at Kuipra, and we rewrite most of what it gives us. Here's the split and the workflow we've settled on.
 
 ## Where AI genuinely helps — and where it doesn't
 
@@ -48,7 +50,7 @@ And here's what humans must own, non-negotiably:
 - **The final voice** — the last hands on any piece must be human hands.
 - **The byline** — a real person's name goes on the piece. Google's [people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) calls fabricated creator profiles, "such as by using AI-generated headshots, made-up names, or false credentials", a form of deception.
 
-The rule of thumb: AI for volume and structure, humans for judgment and truth. Social posts carry an extra layer, because images, video and voices raise disclosure questions that text doesn't; we cover those in [what to automate and what never to automate on social](/blog/ai-social-content-boundaries/).
+The rule of thumb: AI for volume and structure, humans for judgment and truth. Social posts carry an extra layer: realistic AI images, video and voices need a platform label. Since December 2, 2026, Meta stops recommending unlabelled ones it detects to new audiences, and Xiaohongshu asks for a label on all AI-generated content. Our [AI label guide](/blog/ai-content-labels-instagram-facebook-xiaohongshu/) shows how to add them, and [what to automate and what never to automate on social](/blog/ai-social-content-boundaries/) covers the judgment calls.
 
 ## The telltale signs of lazy AI content
 
@@ -60,8 +62,6 @@ You've read these posts. You've probably closed them mid-scroll:
 - **Em-dash overload.** A rhythm tic — clause, dash, clause, dash — that reads machine-generated because it usually is.
 - **No point of view.** The piece describes a topic thoroughly and concludes nothing. It could have been published by any brand, which means it builds none.
 
-Individually these are style problems. Together they're a signature — and your audience has learned to recognize it.
-
 ## Our five-step workflow
 
 ### 1. Brief with a point of view
@@ -72,11 +72,13 @@ Before any prompt, write down the one opinion the piece exists to argue, who it'
 
 Feed it the brief, the outline, and examples of your published writing. Ask for a draft, not a finished article. Expect it to be structurally useful and tonally wrong. That's fine; that's its job.
 
+Keep customer information out of the prompt. A brief doesn't need names, phone numbers or message threads. OpenAI says it may train its models on content from its individual plans (Free, Plus and Pro) unless you turn off **Improve the model for everyone** under **Settings > Data controls**, and that it doesn't use ChatGPT Business content by default ([OpenAI](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)). In May 2026, a joint investigation by four Canadian privacy regulators, B.C.'s included, concluded that the way ChatGPT was initially trained did not comply with their privacy laws ([Privacy Commissioner of Canada](https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_260506/)). Whichever tool you use, check its training setting first.
+
 ### 3. Inject the facts only you have
 
 Replace every generic claim with something specific: your service details, your process, your market, what you've actually seen work with clients. This step is also where you delete anything the model asserted that you can't verify — AI fabricates with total confidence, and one invented fact costs more trust than the whole post earned.
 
-Google's [guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) makes the same point: generative models "don't retrieve facts, but predict a likely sequence of words", so it is "critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing." It adds that the review covers the page title, meta description, structured data and image alt text. Those are the fields AI tools often fill in without anyone reading them, and they can appear directly in search results.
+Google's [guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) makes the same point: generative models "don't retrieve facts, but predict a likely sequence of words", so it is "critical to manually factcheck and review all AI-generated content for accuracy and trustworthiness before publishing." It adds that the review covers the page title, meta description, structured data and image alt text. Those fields can appear directly in search results, and they are easy to publish unread.
 
 ### 4. Do a voice pass
 
@@ -92,12 +94,10 @@ AI makes drafts nearly free, so the real limit becomes editing time. Plan output
 
 ## Why publishing raw AI output backfires twice
 
-The first cost is trust. Your content is often the first conversation a prospect has with you. If that conversation sounds like a template, the reasonable conclusion is that your service is one too.
+The first cost is trust. If a prospect's first contact with you sounds like a template, the reasonable conclusion is that your service is one too.
 
-The second cost is search, and it helps to be precise about what Google actually says. It doesn't penalize content for being AI-assisted: its generative AI guidance says AI "can be particularly useful when researching a topic, and to add structure to original content." The line is volume without value. The same page warns that "using generative AI tools or other similar tools to generate many pages without adding value for users may violate Google's spam policy on scaled content abuse." The [spam policy](https://developers.google.com/search/docs/essentials/spam-policies) defines that as "when many pages are generated for the primary purpose of manipulating search rankings and not helping users", and adds "no matter how it's created." Meanwhile Google's people-first questions ask whether your content shows "first-hand expertise and a depth of knowledge": precisely the ingredients steps 1 and 3 add, and precisely what unedited AI output lacks.
+The second cost is search, and it helps to be precise about what Google actually says. It doesn't penalize content for being AI-assisted: its generative AI guidance says AI "can be particularly useful when researching a topic, and to add structure to original content." The line is volume without value. The same page warns that "using generative AI tools or other similar tools to generate many pages without adding value for users may violate Google's spam policy on scaled content abuse." The [spam policy](https://developers.google.com/search/docs/essentials/spam-policies) defines that as "when many pages are generated for the primary purpose of manipulating search rankings and not helping users", and adds "no matter how it's created." Meanwhile Google's people-first questions ask whether your content shows "first-hand expertise and a depth of knowledge", which is what steps 1 and 3 add.
 
-The same qualities that satisfy human readers make your pages quotable to AI assistants, which is [its own discipline worth optimizing for](/blog/generative-engine-optimization-guide/). For a local business, [how AI assistants decide which businesses to recommend](/blog/how-ai-assistants-recommend-local-businesses/) comes down to the same thing: clear, specific, checkable facts. Publishing raw AI content at volume doesn't just fail to help; it matches the pattern Google's spam policy describes.
-
-AI made drafting cheap. That makes judgment, facts, and voice the scarce assets — and they're still yours to supply.
+The same policy covers AI answers. As of December 2026, its definition of spam includes "attempting to manipulate generative AI responses in Google Search," so mass-producing pages to get cited in AI Overviews isn't a loophole. What works is what satisfies human readers, and [optimizing for AI assistants](/blog/generative-engine-optimization-guide/) is its own discipline. For a local business, [how AI assistants decide which businesses to recommend](/blog/how-ai-assistants-recommend-local-businesses/) comes down to the same thing: clear, specific, checkable facts.
 
 Want a content program that uses AI without sounding like it? That's how our [content creation service](/services/content-creation/) works. [Get in touch](mailto:info@kuipra.ca).

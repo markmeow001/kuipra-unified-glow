@@ -64,7 +64,7 @@ faq:
 
 ### 比較型——「X 還是 Y」「最適合⋯⋯的⋯⋯」
 
-搜尋者正在權衡選項。「找代理商還是自己養團隊經營社群」「餐廳開幕最適合的行銷方式」。AI 回答這類問題時會點名具體選項——而搜尋者仍會點進去查證。BrightLocal 2026 年 7 月的美國消費者調查顯示，用 AI 找本地商家的人裡，有 75% 會先看過 Google 或地圖才聯絡店家（[eMarketer，英文](https://www.emarketer.com/content/shoppers-use-ai-find-local-businesses--then-double-check-on-google)）。小企業從這一層開始贏。
+搜尋者正在權衡選項。「找代理商還是自己養團隊經營社群」「餐廳開幕最適合的行銷方式」。AI 回答這類問題時會點名具體選項——而搜尋者仍會點進去查證。BrightLocal 2026 年 7 月的美國消費者調查顯示，最近一次本地搜尋從 AI 工具開始的人，有 43% 接著去查 Google，只用 AI 的僅 2%（[BrightLocal，英文](https://www.brightlocal.com/research/consumer-search-behavior-channels/)）。（2026 年 12 月 21 日更正：舊版引用的 75% 是我們無法證實的數字。）小企業從這一層開始贏。
 
 ### 交易型——「收費」「附近」「找誰做」
 
@@ -80,7 +80,7 @@ faq:
 
 正確做法是：每個**查詢意圖**建一個結構良好的頁面——開頭直接給答案，`##` 小標對應自然的後續問題，底部放一組每則答案都自成一體的 FAQ。這一頁就能在整個問題群裡取得排名、獲得引用。殺死頁面的是相反的錯誤：意圖混雜，讓收費頁越寫越像科普文，結果誰都沒服務好。
 
-有了 AI 搜尋，這點更重要。Google 說明，AI Overview 和 AI 模式可能採用「查詢擴展」（query fan-out）的做法，針對不同子題同時跑好幾個相關搜尋，再組成一個答案（[Google 搜尋中心，英文](https://developers.google.com/search/docs/appearance/ai-features)）。我們的解讀是：一頁已經把自然的追問都答好的頁面，在這些搜尋裡比較有東西可以被找到。
+有了 AI 搜尋，這點更重要。Google 說明，AI Overview 和 AI 模式可能採用「查詢擴展」（query fan-out）的做法，針對不同子題同時跑好幾個相關搜尋，再組成一個答案（[Google 搜尋中心，英文](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)）。我們的解讀是：一頁已經把自然的追問都答好的頁面，在這些搜尋裡比較有東西可以被找到。
 
 ## 免費研究勝過昂貴工具
 

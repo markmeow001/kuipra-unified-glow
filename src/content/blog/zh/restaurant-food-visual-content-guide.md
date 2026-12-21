@@ -52,7 +52,7 @@ Uber Eats 給加拿大商家的核心建議也一樣：用窗邊的柔和自然�
 
 觸及得到非粉絲的格式，是動態的瞬間：澆、拉、滋滋聲、揭曉、第一刀。十五秒、手機拍、上字幕。這是[短影音攻略](/zh/blog/short-form-video-guide-vancouver/)的餐廳應用版——外加一條：<strong>把菜名打在畫面上。</strong>有名字的招牌（「火山牛肉麵」）才會被搜尋、被收藏、被指名點——[有名字的產品機制](/zh/blog/aritzia-social-strategy-teardown/)的菜單版。
 
-面向華語食客，同一批影片直接變成小紅書影片筆記——那裡[誠實詳細的美食特寫是平台的原生貨幣](/zh/blog/xiaohongshu-restaurant-marketing-vancouver/)，而本地競爭還很稀薄。電話、微信號、QR code 都別放進筆記：2025 年 3 月 12 日起，小紅書禁止用聯絡方式和 QR code 把人導到站外，最重可以永久封號（[解放日報](https://www.jfdaily.com/wx/detail.do?id=874347)）。
+面向華語食客，同一批影片直接變成小紅書影片筆記——那裡[誠實詳細的美食特寫是平台的原生貨幣](/zh/blog/xiaohongshu-restaurant-marketing-vancouver/)，而本地競爭還很稀薄。電話、微信號、QR code 都別放進筆記：2025 年 3 月 12 日起，小紅書禁止用聯絡方式和 QR code 把人導到站外；[2026 年 9 月 18 日修訂的規則](https://school.xiaohongshu.com/rule/detail/17/119931)連個人簡介、評論和私訊都包括在內，最重會封號。
 
 ## 真的菜、真的照片：AI 用在哪裡
 

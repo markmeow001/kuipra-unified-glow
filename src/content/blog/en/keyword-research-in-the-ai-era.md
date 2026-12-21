@@ -64,7 +64,7 @@ The searcher wants understanding, not a vendor. This tier has the most volume an
 
 ### Comparative — "X vs Y", "best… for…"
 
-The searcher is weighing options. "Agency vs in-house social media", "best marketing approach for a restaurant opening". Assistants answering these queries name specific options — and searchers still click through to validate. In a July 2026 BrightLocal survey of US consumers, 75% of people who used AI to find a local business checked Google or Maps before contacting it ([eMarketer](https://www.emarketer.com/content/shoppers-use-ai-find-local-businesses--then-double-check-on-google)). This is where small businesses start winning.
+The searcher is weighing options. "Agency vs in-house social media", "best marketing approach for a restaurant opening". Assistants answering these queries name specific options — and searchers still click through to validate. In a July 2026 BrightLocal survey of US consumers, 43% of people whose latest local search started on an AI tool went on to check Google, and just 2% used nothing else ([BrightLocal](https://www.brightlocal.com/research/consumer-search-behavior-channels/)). (Corrected December 21, 2026: this replaces a 75% figure we could not confirm.) This is where small businesses start winning.
 
 ### Transactional — "pricing", "near me", "hire"
 
@@ -80,7 +80,7 @@ Long-tail doesn't mean one page per micro-variation. Search engines and AI syste
 
 Build one well-structured page per **query intent**: a direct answer up top, `##` subheadings for the natural follow-up questions, and an FAQ section with self-contained answers. That single page can rank — and be cited — across the entire cluster. What kills a page is the opposite mistake: mixing intents, so a pricing page drifts into a general explainer and serves no one fully.
 
-This matters more with AI search in the mix. Google says AI Overviews and AI Mode may use a "query fan-out" technique, running several related searches across subtopics to build one answer ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)). Our reading: a page that already answers the natural follow-up questions gives those searches more to find.
+This matters more with AI search in the mix. Google says AI Overviews and AI Mode may use a "query fan-out" technique, running several related searches across subtopics to build one answer ([Google Search Central](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)). Our reading: a page that already answers the natural follow-up questions gives those searches more to find.
 
 ## Free research beats expensive tools
 
