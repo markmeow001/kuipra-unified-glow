@@ -123,7 +123,7 @@ B.C.'s gift card rules are in Part 4.1 of the [Business Practices and Consumer P
 - **Almost no fees.** A supplier "must not charge a fee to a consumer for anything in relation to a prepaid purchase card," except as the regulation allows: replacing a lost or stolen card, or customizing one. (Mall cards usable at several unrelated stores have their own small fees.)
 - **Disclose the terms at the sale.** Section 56.4 requires "all restrictions, limitations, terms and conditions," including any permitted fee or expiry date, plus how the customer can check the remaining balance.
 
-[Consumer Protection BC](https://www.consumerprotectionbc.ca/consumer-help/consumer-information-gift-cards/) gives two examples worth repeating to staff: "a $50 gift card to a spa" can't expire, but "a gift certificate for a manicure can expire."
+[Consumer Protection BC](https://consumerprotectionbc.ca/for-consumers/purchases-contracts/gift-cards) gives two examples worth repeating to staff: "a $50 gift card to a spa" can't expire, but "a gift certificate for a manicure can expire."
 
 So a $100 card never expires; a card for "one Valentine's prix fixe for two" or "one facial" can, if the expiry is clearly disclosed when you sell it; and a free bonus card can carry a short expiry if it says so. If you print cards for the weekend, put the terms and a balance-check method on the card or the e-gift email.
 

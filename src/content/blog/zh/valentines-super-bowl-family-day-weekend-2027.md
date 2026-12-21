@@ -123,7 +123,7 @@ Dine Out Vancouver（溫哥華美食節）一路辦到 2 月 12 日星期五（[
 - **幾乎不能收費。**商家不得就預付消費卡向消費者收取任何費用，除非規例允許：補發遺失或被竊的卡，或客製化卡片。（可在多家無關聯商店使用的商場卡，另有小額收費規定。）
 - **賣卡時就要講清楚條件。**第 56.4 條要求告知所有限制、條件和條款，包括任何允許的費用或到期日，以及客人怎麼查詢餘額。
 
-[卑詩省消費者保護局（Consumer Protection BC）](https://www.consumerprotectionbc.ca/consumer-help/consumer-information-gift-cards/)舉了兩個值得轉告員工的例子：一張 50 元的水療（spa）禮物卡不能到期，但一張美甲禮券可以到期。
+[卑詩省消費者保護局（Consumer Protection BC）](https://consumerprotectionbc.ca/for-consumers/purchases-contracts/gift-cards)舉了兩個值得轉告員工的例子：一張 50 元的水療（spa）禮物卡不能到期，但一張美甲禮券可以到期。
 
 換句話說：100 元的禮物卡永遠不會過期；「情人節雙人套餐一份」或「臉部護理一次」這類卡，只要賣卡時清楚告知，就可以設到期日；免費贈送的回饋卡，只要卡上寫明，也可以設較短的期限。如果要為這個週末印卡，把條件和查詢餘額的方式印在卡上或寫進電子禮物卡的 email 裡。
 

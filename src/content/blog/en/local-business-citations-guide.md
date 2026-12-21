@@ -2,7 +2,7 @@
 title: 'Your Citation Map: Getting Google, Bing, Apple and the Directories Right Once'
 description: 'Most local businesses fix Google and stop. But AI assistants and Apple Maps pull from other sources entirely — and a wrong phone number from 2019 is still out there answering for you.'
 pubDate: 2026-10-05
-updatedDate: 2026-12-08
+updatedDate: 2026-12-21
 lang: en
 translationKey: citations-map
 category: local-marketing
@@ -54,7 +54,7 @@ Not all listings are worth your time. Work down this list and stop when the retu
 
 Then **Apple Business**, because every iPhone user asking Maps for directions is querying Apple's data, not Google's. *(Updated December 2026: an earlier version sent you to Apple Business Connect. Apple replaced it with Apple Business on April 14, 2026, and says existing Business Connect locations, place card details and photos migrated automatically ([Apple](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/)).)* Apple now sells [ads in Maps](https://ads.apple.com/maps) in Canada too; an accurate place card comes before any of that.
 
-**A newcomer: ChatGPT's Business Hub.** Since November 2026, OpenAI has let businesses claim a profile in ChatGPT, in beta ([OpenAI](https://openai.com/index/introducing-businesses-chatgpt/)). For local businesses outside the US, its help centre says some existing listings can be claimed by phone or website domain, but adding a new local listing is "generally unavailable" ([OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)). Search for yours and claim it if you can, with a business-owned account. It does not replace the other layers: OpenAI says ChatGPT "may also use other sources" when answering questions about a business.
+**A newcomer: ChatGPT's Business Hub.** Since November 2026, OpenAI has let businesses claim a profile in ChatGPT, in beta ([OpenAI](https://openai.com/index/introducing-businesses-chatgpt/)). For local businesses outside the US, its help centre says some existing listings can be claimed by phone or website domain, but adding a new local listing is "generally unavailable" ([OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)). Search for yours and claim it if you can, with a business-owned account; our [ChatGPT business profile guide](/blog/chatgpt-business-profile-vancouver/) walks through who can and how. It does not replace the other layers: OpenAI says ChatGPT "may also use other sources" when answering questions about a business.
 
 **Tier 2 — the platforms that get cited.** Claim Yelp even if few of your customers browse it; OpenAI's help centre, for example, says ChatGPT can show restaurant availability from OpenTable, Resy or Yelp ([OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)). Add the review and booking platforms specific to your industry — the ones your customers already use to compare providers.
 

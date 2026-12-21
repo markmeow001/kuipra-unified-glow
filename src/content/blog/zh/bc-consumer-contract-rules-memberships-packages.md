@@ -33,9 +33,9 @@ faq:
 
 ## 改了什麼、什麼時候生效
 
-這次修正來自第 4 號法案《2025 年商業行為與消費者保護修正法》，2025 年 3 月 31 日獲御准。其中一部分當天就生效，其餘大部分在 2026 年 8 月 1 日生效（[消費者保護局公告](https://www.consumerprotectionbc.ca/wordpress/wp-content/uploads/2026/02/Notice-of-Amendments-to-the-BPCPA-and-Regulations-2026.pdf)；[卑詩省政府](https://news.gov.bc.ca/releases/2026AG0057-000915)）。
+這次修正來自第 4 號法案《2025 年商業行為與消費者保護修正法》，2025 年 3 月 31 日獲御准。其中一部分當天就生效，其餘大部分在 2026 年 8 月 1 日生效（[消費者保護局 2026 年 7 月公告](https://consumerprotectionbc.ca/news/is-your-business-ready-for-changes-coming-o-bcs-consumer-protection-laws)；[卑詩省政府](https://news.gov.bc.ca/releases/2026AG0057-000915)）。
 
-[消費者保護局的指引](https://www.consumerprotectionbc.ca/guidance-for-businesses-law-changes/)列出了受影響的商家，包括透過網路、電話或 email 銷售；上門銷售；提供健身服務或訂閱；以及服務或付款不是當下一次完成的合約（金額超過 50 元的「未來履行合約」）。美容院和診所沒有被點名，所以適不適用，要看你怎麼賣。預付套票或會員制，正是要檢查的那類安排。
+[消費者保護局的指引](https://consumerprotectionbc.ca/for-businesses/contract-guidance-for-businesses)列出了受影響的商家，包括透過網路、電話或 email 銷售；上門銷售；提供健身服務或訂閱；以及服務或付款不是當下一次完成的合約（金額超過 50 元的[「未來履行合約」](https://consumerprotectionbc.ca/for-businesses/selling-now-for-future-goods-or-services)）。美容院和診所沒有被點名，所以適不適用，要看你怎麼賣。預付套票或會員制，正是要檢查的那類安排。
 
 ## 對小生意最重要的幾條
 

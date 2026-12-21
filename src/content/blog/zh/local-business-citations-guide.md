@@ -2,7 +2,7 @@
 title: '你的引用版圖：Google、Bing、Apple 和目錄站，一次做對'
 description: '多數在地生意把 Google 弄好就停了。但 AI 助理和 Apple 地圖抓的是完全不同的來源——而一組 2019 年的舊電話，現在還在替你回答問題。'
 pubDate: 2026-10-05
-updatedDate: 2026-12-08
+updatedDate: 2026-12-21
 lang: zh
 translationKey: citations-map
 category: local-marketing
@@ -54,7 +54,7 @@ faq:
 
 然後是 **Apple Business**，因為每一個用 iPhone 開地圖找路的人，查的是 Apple 的資料，不是 Google 的。Apple 現在也在加拿大販售[地圖廣告](https://ads.apple.com/maps)；但地點卡先弄正確，其他都是後話。*（2026 年 12 月更正：舊版要你去 Apple Business Connect。Apple 已在 2026 年 4 月 14 日以 Apple Business 取代它，並表示原本 Business Connect 裡的地點、地點卡資訊和照片會自動轉移（[Apple](https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/)）。）*
 
-**新加入的一層：ChatGPT 的 Business Hub**。OpenAI 從 2026 年 11 月起以測試版開放商家在 ChatGPT 認領檔案（[OpenAI](https://openai.com/index/introducing-businesses-chatgpt/)）。對美國以外的在地商家，它的說明中心寫道：部分既有資料可以用電話或網站網域認領，但新增在地商家目前大致不開放（[OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)）。去搜尋看看，能認領就用公司掌控的帳號認領。它取代不了其他層：OpenAI 自己也說，回答關於你商家的問題時，ChatGPT 可能還會參考其他來源。
+**新加入的一層：ChatGPT 的 Business Hub**。OpenAI 從 2026 年 11 月起以測試版開放商家在 ChatGPT 認領檔案（[OpenAI](https://openai.com/index/introducing-businesses-chatgpt/)）。對美國以外的在地商家，它的說明中心寫道：部分既有資料可以用電話或網站網域認領，但新增在地商家目前大致不開放（[OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt)）。去搜尋看看，能認領就用公司掌控的帳號認領；誰能認領、怎麼做，看我們的 [ChatGPT 商家檔案指南](/zh/blog/chatgpt-business-profile-vancouver/)。它取代不了其他層：OpenAI 自己也說，回答關於你商家的問題時，ChatGPT 可能還會參考其他來源。
 
 **第二層——會被引用的平台**。就算你的客人很少逛 Yelp，也值得認領：舉例來說，OpenAI 的說明中心寫道，ChatGPT 可以顯示來自 OpenTable、Resy 或 Yelp 的餐廳訂位空檔（[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)）。再加上你這一行專屬的評論與預約平台——就是你的客人本來就會拿來比較廠商的那些。
 

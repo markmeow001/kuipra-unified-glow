@@ -33,9 +33,9 @@ With January being the month many studios, gyms, salons and clinics sell package
 
 ## What changed, and when
 
-The changes come from Bill 4, the *Business Practices and Consumer Protection Amendment Act, 2025*, which received Royal Assent on March 31, 2025. One part took effect that day; most of the rest came into force on August 1, 2026 ([Consumer Protection BC notice](https://www.consumerprotectionbc.ca/wordpress/wp-content/uploads/2026/02/Notice-of-Amendments-to-the-BPCPA-and-Regulations-2026.pdf); [B.C. government](https://news.gov.bc.ca/releases/2026AG0057-000915)).
+The changes come from Bill 4, the *Business Practices and Consumer Protection Amendment Act, 2025*, which received Royal Assent on March 31, 2025. One part took effect that day; most of the rest came into force on August 1, 2026 ([Consumer Protection BC, July 2026](https://consumerprotectionbc.ca/news/is-your-business-ready-for-changes-coming-o-bcs-consumer-protection-laws); [B.C. government](https://news.gov.bc.ca/releases/2026AG0057-000915)).
 
-[Consumer Protection BC's guidance](https://www.consumerprotectionbc.ca/guidance-for-businesses-law-changes/) lists the businesses affected, including those that sell online, by phone or email; sell off-premises; offer fitness services or subscriptions; or use contracts where supply or payment isn't completed up front (future-performance contracts over $50). Salons and clinics aren't named, so whether you're covered depends on how you sell. A prepaid package or a membership is exactly the kind of arrangement to check.
+[Consumer Protection BC's guidance](https://consumerprotectionbc.ca/for-businesses/contract-guidance-for-businesses) lists the businesses affected, including those that sell online, by phone or email; sell off-premises; offer fitness services or subscriptions; or use contracts where supply or payment isn't completed up front ([future-performance contracts](https://consumerprotectionbc.ca/for-businesses/selling-now-for-future-goods-or-services) over $50). Salons and clinics aren't named, so whether you're covered depends on how you sell. A prepaid package or a membership is exactly the kind of arrangement to check.
 
 ## The rules that matter most for small businesses
 

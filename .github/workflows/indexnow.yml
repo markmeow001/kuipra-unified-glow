@@ -22,10 +22,11 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Use Node.js 20
+      # Astro 7 needs Node >=22; keep this in step with the Vercel project (24.x).
+      - name: Use Node.js 24
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
       - name: Build the previous production revision
