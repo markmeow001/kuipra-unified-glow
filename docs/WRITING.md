@@ -92,7 +92,8 @@ git config core.hooksPath .githooks
 
 ## 不用做的事
 
-- llms.txt 已存在,維持現狀即可;Google 官方明言 Search(含 AI 功能)不讀取它。
+- llms.txt 不用手改:建置時由 `src/lib/llms.ts` 自動產生(服務、產業、已公開文章都取自網站資料)。Google 官方明言 Search(含 AI 功能)不讀取它,不要為它另外投入。
+- 文章的 Markdown 版(`/blog/<slug>.md`、`/zh/blog/<slug>.md`)也是自動產生,給 AI agent 讀;設了 noindex,引用以網頁版為準。未到 pubDate 的文章兩邊都不會出現。
 - 不要為了 GEO 堆關鍵字或灌水——研究顯示無效,且 GBP 端會被停權。
 
 ## 技術備忘

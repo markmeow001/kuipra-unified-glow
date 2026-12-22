@@ -11,6 +11,7 @@ import {
   formatDate,
   type Post,
 } from '../lib/blog';
+import { markdownPath } from '../lib/markdown';
 
 interface Props {
   post: Post;
@@ -105,6 +106,7 @@ const jsonLd = [articleLd, breadcrumbLd, ...(faqLd ? [faqLd] : [])];
   ogImage={post.data.heroImage}
   ogType="article"
   jsonLd={jsonLd}
+  markdownHref={markdownPath(path)}
 >
   <article class="journal-wrap article">
     <header>

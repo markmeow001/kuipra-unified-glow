@@ -13,6 +13,8 @@ interface Props {
   ogImage?: string;
   ogType?: 'website' | 'article';
   jsonLd?: object[];
+  /** Path of this page's Markdown copy, advertised to AI agents. */
+  markdownHref?: string;
   /** Which nav item is highlighted. */
   active?: 'journal' | 'services' | 'audit';
 }
@@ -26,6 +28,7 @@ const {
   ogImage = '/og-image.jpg',
   ogType = 'website',
   jsonLd = [],
+  markdownHref,
   active = 'journal',
 } = Astro.props;
 
@@ -111,6 +114,7 @@ const t = {
       title="Kuipra Journal"
       href={lang === 'zh' ? '/zh/rss.xml' : '/rss.xml'}
     />
+    {markdownHref && <link rel="alternate" type="text/markdown" href={markdownHref} />}
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
