@@ -2,7 +2,7 @@
 title: 'The Three-Phase Event Marketing Framework: Before, During, After'
 description: 'Most businesses market an event for one day. Here is our three-phase playbook for turning a single event into weeks of brand visibility.'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: event-marketing-framework
 category: brand-strategy
@@ -28,8 +28,6 @@ faq:
 
 We see it constantly in Vancouver: a business pours weeks of budget and effort into an event — a launch, an open house, a pop-up, an anniversary dinner — and its entire social media footprint is one announcement post and a handful of blurry phone photos posted the morning after.
 
-The event was real. The marketing barely happened.
-
 The fix isn't spending more. It's a mental shift: **stop treating an event as a date and start treating it as a campaign.** A date produces one day of content. A campaign has a before, a during, and an after — which is why the same event, covered properly, gives you roughly three times as much to post. That's our rule of thumb, not a measured figure.
 
 Here's the three-phase framework we run for our own client events.
@@ -44,24 +42,21 @@ Pre-event content has one job: make cold audiences care before they've ever hear
 - **Speaker and guest spotlights.** Every speaker, performer, or featured guest is a piece of content *and* a distribution channel. Spotlight them individually, tag them, and most will reshare to their own audience.
 - **Countdown posts.** "Two weeks out," "three days left" — simple, but they create urgency and give fence-sitters a reason to decide.
 - **Partner cross-promotion.** Sponsors, vendors, and the venue all have audiences that overlap with yours but aren't identical. Agree on a shared posting schedule so each partner introduces the event to a fresh pool of people. On Instagram, a [Collab post](https://about.fb.com/news/2023/08/music-and-collabs-on-instagram/) does this in one move: once a partner accepts, the same post appears on both profiles and reaches both audiences. Our guide to [local partnerships and sponsorships](/blog/local-partnerships-sponsorship-marketing/) covers how to pick those partners and put the deal in writing.
-- **Creator invites.** Local creators on the guest list extend your reach, but a free invitation is still a material connection they should disclose. Ad Standards' fall 2025 guidelines suggest #InvitedGuest when a creator was simply invited, and clearer wording if you covered travel or a hotel. Our [influencer marketing guide](/blog/vancouver-influencer-marketing-guide/) has the rest of the rules.
+- **A Google event post.** If the event is open to the public, add it to your [Google Business Profile](/blog/google-business-profile-guide-vancouver/) as an Event post so it can show on Search and Maps. Fill in the start and end times: leave them out and Google [shows the event as lasting 24 hours](https://support.google.com/business/answer/7662907).
+- **Creator invites.** Local creators on the guest list extend your reach, but a free invitation is still a material connection they should disclose. Ad Standards' [fall 2025 guidelines](https://adstandards.ca/wp-content/uploads/Ad-Standards-Influencer-Marketing-Disclosure-Guidelines-2025-10-08.pdf) suggest #InvitedGuest when a creator was simply invited, and clearer wording if you covered travel or a hotel. Our [influencer marketing guide](/blog/vancouver-influencer-marketing-guide/) has the rest of the rules.
 
-Check the date against the [Vancouver seasonal marketing calendar](/blog/vancouver-seasonal-marketing-calendar/) before you announce it. An open house the same week as Lunar New Year or Black Friday is competing for attention it won't get.
-
-This phase is where the funnel actually fills. People discovering you through a speaker spotlight or a partner's story are entering at the top — and by event day, they're no longer cold.
+Check the date against the [Vancouver seasonal marketing calendar](/blog/vancouver-seasonal-marketing-calendar/) before you announce it. In 2027, Lunar New Year is Saturday, February 6, Valentine's Day and the Super Bowl share Sunday, February 14, and Black Friday is November 26. An open house in those weeks is competing for attention it won't get.
 
 ## Phase 2 — During: coverage is a job, not an afterthought
 
-The most common live-coverage failure isn't lack of effort. It's improvisation. Someone remembers mid-event to grab their phone, and the results look like it.
-
-Live coverage works when it's planned like everything else:
+The most common live-coverage failure is improvisation: someone remembers mid-event to grab their phone, and the results look like it. Plan it like everything else:
 
 - **Write a shot list before doors open.** Arrivals, setup details, host close-ups, crowd reactions, product moments. If it's not on the list, it usually doesn't get shot.
 - **Assign content roles.** One person captures, one person posts. When the same person does both, both suffer.
 - **Post stories through the day.** Real-time stories reward followers who couldn't attend and signal momentum to everyone watching.
 - **Bank reel footage for later.** Not everything captured today gets posted today. Short vertical clips — energy, laughter, the room filling up — are raw material for Phase 3.
 - **Hit the peak moments.** The ribbon cut, the toast, the reveal. These are scheduled; being ready for them is a choice, not luck.
-- **Tell guests you're filming.** A small sign at the entrance does it. Before you feature someone's face up close in a post, a quick "okay if we share this?" saves an awkward takedown later.
+- **Tell guests you're filming.** Put it on the invitation and on a sign at the entrance, and say what the footage is for. B.C.'s [Personal Information Protection Act](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01) has a consent exception for a performance, sports meet or similar event that is open to the public. Our reading: don't assume it covers an invitation-only launch or dinner. Before you feature someone's face up close, ask. (General information, not legal advice.)
 
 ## Phase 3 — After: this is where the compounding happens
 
@@ -78,7 +73,9 @@ Most businesses go silent the day after an event. That silence wastes the phase 
 - [ ] One spotlight post per speaker/guest, with tags
 - [ ] Countdown posts at 2 weeks, 1 week, 3 days
 - [ ] Partner cross-promotion schedule agreed
+- [ ] Google event post published, with start and end times
 - [ ] Creator invitations sent, with disclosure expectations in writing
+- [ ] Filming notice on the invitation and at the door
 - [ ] Shot list written; capture and posting roles assigned
 - [ ] Stories posted live at peak moments
 - [ ] Vertical reel footage banked

@@ -2,7 +2,7 @@
 title: '品牌拆解：Lush 退出社群媒體，反而證明了什麼'
 description: '2021 年 Lush 關掉 Instagram、Facebook、TikTok 和 Snapchat，生意照做。這場退出揭示了自有渠道的真正價值——以及在地小生意能偷學的四件事。'
 pubDate: 2026-08-24
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: zh
 translationKey: lush-teardown
 category: case-studies
@@ -15,7 +15,7 @@ keywords:
   - email 名單 vs 社群
 heroImage: /blog-images/lush-social-media-exit-teardown.jpg
 heroImageAlt: '明亮的美妝店陳列架上堆疊著色彩繽紛的手工汽泡彈'
-quickAnswer: 'Lush 在 2021 年 11 月停掉 Instagram、Facebook、TikTok 和 Snapchat，到 2026 年 11 月都還沒回去；2023 年起它也不再發 X，新加入的只有 Bluesky 和 Substack。生意照做，截至 2025 年 6 月的年度營收達 7.362 億英鎊——因為品牌資產、email 名單、有辨識度的產品和實體店，做了原本被歸功給 Instagram 的事。給在地商家的教訓不是「退出社群」，而是自有渠道才是資產，租來的流量應該回頭餵養它們。'
+quickAnswer: 'Lush 在 2021 年 11 月停掉 Instagram、Facebook、TikTok 和 Snapchat，到 2026 年 12 月都還沒回去；2023 年起它也不再發 X，新加入的只有 Bluesky 和 Substack。生意照做，截至 2025 年 6 月的年度營收達 7.362 億英鎊——因為品牌資產、email 名單、有辨識度的產品和實體店，做了原本被歸功給 Instagram 的事。給在地商家的教訓不是「退出社群」，而是自有渠道才是資產，租來的流量應該回頭餵養它們。'
 faq:
   - q: 'Lush 為什麼退出社群媒體？'
     a: '2021 年 11 月，Lush 在它營運的全部 48 個國家停掉 Instagram、Facebook、TikTok 和 Snapchat 帳號，理由是有證據顯示這些平台的設計會傷害年輕用戶的身心——而那正是 Lush 的核心客群。公司把「繼續留在平台上」視為與自家身心療癒使命的矛盾；共同創辦人 Mark Constantine 更直言，為此少賺 1,000 萬英鎊他也「樂意」。'
@@ -24,20 +24,20 @@ faq:
   - q: '我的小生意也應該退出社群媒體嗎？'
     a: '對多數在地生意來說，不應該——你沒有 Lush 的知名度、媒體關注度和街邊人流。可以帶走的教訓在於「比重」而非「退出」：把社群平台當成租來的曝光渠道，持續把關係搬到你擁有的地方——email 名單、預約資料庫、會員系統——這樣任何演算法改版都帶不走你的客人。'
   - q: 'Lush 後來有回到 Instagram 或 TikTok 嗎？'
-    a: '截至 2026 年 11 月，沒有。Lush 從 2021 年起就沒在 Instagram、Facebook、TikTok 發文或投廣告，2023 年也停止在 X 發文。2026 年 6 月它加入了 Bluesky，並表示仍堅持不回 Meta 旗下平台、TikTok、Snapchat 和 X；另外經營 Substack，以及不投廣告的 YouTube 和 Pinterest。'
+    a: '截至 2026 年 12 月，沒有。Lush 從 2021 年起就沒在 Instagram、Facebook、TikTok 發文或投廣告，2023 年也停止在 X 發文。2026 年 6 月它加入了 Bluesky，並表示仍堅持不回 Meta 旗下平台、TikTok、Snapchat 和 X；另外經營 Substack，以及不投廣告的 YouTube 和 Pinterest。2026 年 9 月它還在門市推出 Safer Socials，談大型平台造成的傷害。'
 ---
 
 多數品牌把社群媒體當氧氣。2021 年 11 月，Lush 把氧氣關了——然後活得好好的。
 
-照例先聲明：**Lush 不是 Kuipra 的客戶。**這是一篇針對公開品牌的外部拆解，依據是它的門市、官方聲明和公開報導。我們挑品牌時盡量找有在地連結的，Lush 符合：它在北美的第一家店，1996 年開在溫哥華的 Denman Street（[BCBusiness](https://bcbusiness.ca/business/retail/meet-the-woman-who-made-vancouvers-lush-a-cosmetics-powerhouse/)）；溫哥華也長年是它的製造基地之一，直到 2024 年 Lush 宣布把這裡的生產移往多倫多（[Daily Hive](https://dailyhive.com/vancouver/lush-vancouver-manufacturing-close-layoffs)）。
+照例先聲明：**Lush 不是 Kuipra 的客戶。**這是一篇針對公開品牌的外部拆解，依據是它的門市、官方聲明和公開報導。Lush 跟在地也有淵源：北美第一家店 1996 年開在溫哥華的 Denman Street（[BCBusiness](https://bcbusiness.ca/business/retail/meet-the-woman-who-made-vancouvers-lush-a-cosmetics-powerhouse/)）；溫哥華也長年是它的製造基地之一，直到 2024 年 Lush 宣布把這裡的生產移往多倫多（[Daily Hive](https://dailyhive.com/vancouver/lush-vancouver-manufacturing-close-layoffs)）。
 
-值得研究的是這個決定：在 Facebook 內部文件揭露平台傷害青少年的風口浪尖，Lush 在它營運的全部 48 個國家停掉了 Instagram、Facebook、TikTok 和 Snapchat 帳號（[Lush 官方公告](https://weare.lush.com/press-releases/lush-is-taking-fresh-approach-social/)）。不是週末限定的噱頭、不是只關單一市場——全球帳號一起熄燈，共同創辦人 Mark Constantine 還說，為此少賺 1,000 萬英鎊他也「樂意」（[Cosmetics Business](https://cosmeticsbusiness.com/lush-boss-mark-constantine-happy-to-lose-10m-after-quitting-social-media--180904)）。一個產品拍起來像糖果一樣好看的美妝品牌，主動離開了世界上最大的圖片平台。
+值得研究的是這個決定：在 Facebook 內部文件揭露平台傷害青少年的風口浪尖，Lush 在它營運的全部 48 個國家停掉了 Instagram、Facebook、TikTok 和 Snapchat 帳號（[Lush 官方公告](https://weare.lush.com/press-releases/lush-is-taking-fresh-approach-social/)）。共同創辦人 Mark Constantine 還說，為此少賺 1,000 萬英鎊他也「樂意」（[Cosmetics Business](https://cosmeticsbusiness.com/lush-boss-mark-constantine-happy-to-lose-10m-after-quitting-social-media--180904)）。一個產品拍起來像糖果一樣好看的美妝品牌，主動離開了世界上最大的圖片平台。
 
-那麼，一個沒有動態可發的品牌，接下來做什麼？
+那麼，沒有動態可發，接下來做什麼？
 
 ## 退出本身就是行銷活動
 
-先看最諷刺的部分：退出社群媒體帶來的報導量，超過 Lush 在社群上做過的任何一檔活動。全球媒體、評論專欄、案例研究（包括你正在讀的這篇）——一個決定換來好幾年的 earned media，因為這個決定是*有代價的*。
+諷刺的是，退出社群媒體本身就成了一檔活動。全球媒體、評論專欄、案例研究——一個決定換來好幾年的 earned media，因為這個決定是*有代價的*。
 
 這就是要看懂的機制。任何人都能在貼文裡宣稱價值觀；但一個要花掉數百萬的宣稱，說服力是貼文永遠給不了的。一個沐浴品牌說「我們在乎青少年身心健康」，是壁紙；一個沐浴品牌為此離開自己的 TikTok，是新聞。價值觀要在你付出代價的那一刻才變成品牌資產——這也是為什麼多數「使命行銷」毫無效果：因為它什麼都沒賭上。
 
@@ -59,15 +59,17 @@ faq:
 
 ## 五年後：還是沒回去，而且更挑了
 
-五年過去，最自然的問題是：這場退出撐住了嗎？撐住了。截至 2026 年底，Lush 從 2021 年起就沒在 Instagram、Facebook 或 TikTok 發文或投廣告；2023 年馬斯克接手 X 之後，它也停止在 X 發文；TikTok 帳號上只剩一則貼文，寫著「Be somewhere else」（去別的地方吧）（[Digiday](https://digiday.com/marketing/how-lush-quit-social-media-ads-and-still-drove-growth/)）。唯一新加入的社群平台是 Bluesky：Lush 在 2026 年 6 月經過發言人所說的「詳細評估」後進駐，同時表明仍「堅持不回 Meta 旗下平台、TikTok、Snapchat 和 X」（[BeautyMatter](https://beautymatter.com/articles/lushs-social-media-comeback-has-conditions)）。它也開了 Substack，並維持不投廣告的 YouTube 和 Pinterest。Lush 北美行銷主管 Julia Hamfelt 對 Digiday 說得很乾脆：「有些界線是畫死的。」
+五年過去，這場退出撐住了嗎？撐住了：截至 2026 年 12 月 21 日，我們沒有找到任何回歸的公告。Lush 從 2021 年起就沒在 Instagram、Facebook 或 TikTok 發文或投廣告；2023 年馬斯克接手 X 之後，它也停止在 X 發文；TikTok 帳號上只剩一則貼文，寫著「Be somewhere else」（去別的地方吧）（[Digiday](https://digiday.com/marketing/how-lush-quit-social-media-ads-and-still-drove-growth/)）。唯一新加入的社群平台是 Bluesky：Lush 在 2026 年 6 月經過發言人所說的「詳細評估」後進駐，同時表明仍「堅持不回 Meta 旗下平台、TikTok、Snapchat 和 X」（[BeautyMatter](https://beautymatter.com/articles/lushs-social-media-comeback-has-conditions)）。它也開了 Substack，並維持不投廣告的 YouTube 和 Pinterest。Lush 北美行銷主管 Julia Hamfelt 對 Digiday 說：「有些界線是畫死的。」
+
+後來，這個立場乾脆變成一檔活動。2026 年 9 月，Lush 在英國、歐盟、美國和加拿大的門市推出 Safer Socials，其中一款沐浴軟糖把稅後售價的 75% 捐給向科技巨頭爭回主導權的團體（[Cosmetics Business](https://cosmeticsbusiness.com/lush-launches-safer-socials-campaign)）。2026 年聖誕檔期則看得出它拿什麼補上空缺：在倫敦 Liverpool Street 車站立起 25 英尺高、掛滿超大手工吊飾的聖誕樹，指定日期現場發試用品（[Lush](https://weare.lush.com/press-releases/liverpool-streets-2026-christmas-tree-stacked-and-scented-by-lush/)）；英國的 SPA 抽獎，要到店裡填一張紙卡、投進箱子才能參加（[Lush](https://weare.lush.com/press-releases/wish-upon-a-spa-lush-is-giving-away-20-dreamy-spa-treatments-this-winter/)）。紙卡這招，任何在地小店都學得來，只要在把人加進 email 名單前先取得明確同意。
 
 2021 年之後的財報，不能拿來當這場退出的乾淨對照組——可可價格飆漲、歐洲與加拿大的製造整併，都在影響數字。但最新財報顯示，少了那些動態牆，生意一樣能成長：截至 2025 年 6 月的年度營收為 7.362 億英鎊，同店營收成長 8%（門市 7%、數位平台 13%）（[Cosmetics Business](https://www.cosmeticsbusiness.com/lush-reports-full-year-2025-results)）。
 
-這次更新讓教訓更清楚：Lush 從來不是退出「社群媒體」這整個類別，而是依照明說的條件退出特定平台，新平台也要符合條件才加入。這是一套公開的渠道政策，不是一時情緒。Fluevog 在 2018 年對 Amazon 做過類似的決定，因為品牌放在那裡「顯得不特別」（[Fluevog 拆解](/zh/blog/fluevog-community-teardown/)）。對照 [Duolingo](/zh/blog/duolingo-social-media-teardown/)：它在 2025 年把尺度大的貼文收了好幾個月，才發現自己的成長很依賴那個被調低音量的動態牆。只有當關係早就住在別處，沉默才算得上策略。
+Lush 從來不是退出「社群媒體」這整個類別，而是依照明說的條件退出特定平台，新平台也要符合條件才加入。Fluevog 在 2018 年對 Amazon 做過類似的決定，因為品牌放在那裡「顯得不特別」（[Fluevog 拆解](/zh/blog/fluevog-community-teardown/)）。對照 [Duolingo](/zh/blog/duolingo-social-media-teardown/)：它在 2025 年把尺度大的貼文收了好幾個月，才發現自己的成長很依賴那個被調低音量的動態牆。只有當關係早就住在別處，沉默才算得上策略。
 
 ## 這個案例授權你做什麼、不授權什麼
 
-小心解讀這個故事的寓意。Lush 敢退出，是因為它入場時就帶著三樣多數生意沒有的資產：數十年的知名度、媒體必然的關注、以及路過就能發現它的街邊人流。一家開兩年的咖啡店刪掉 Instagram，不會有人寫評論文章，只會被忘記。
+小心解讀這個故事的寓意。Lush 敢退出，是因為它入場時就帶著三樣多數生意沒有的資產：數十年的知名度、媒體必然的關注、以及路過就能發現它的街邊人流。一家開兩年的咖啡店刪掉 Instagram，只會被忘記。
 
 可以帶走的教訓是關於*依賴度*，不是關於退出：
 

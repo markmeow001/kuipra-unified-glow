@@ -2,7 +2,7 @@
 title: 'Case Study: Level Best Concrete Lifting — Making Technical Work Impossible to Ignore'
 description: 'Local SEO and GEO for a concrete-lifting company: city-by-city job stories that rank, structured answers AI can cite, and a RedNote presence competitors don''t have.'
 pubDate: 2026-08-08
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: level-best-case-study
 category: case-studies
@@ -19,7 +19,7 @@ faq:
   - q: 'Why would a concrete-lifting company invest in content marketing?'
     a: 'Because the service is high-trust and low-frequency: homeowners buy it rarely, understand it poorly, and are quietly afraid of being upsold a full replacement they don''t need. Content that shows the actual process — the cracks, the injection, the level result — answers the fear before the sales conversation starts. For trades, education content is trust built in advance.'
   - q: 'Why RedNote (Xiaohongshu) for a trades business?'
-    a: 'A large share of Metro Vancouver homeowners research home services in Chinese, and RedNote is where that research happens — while almost no trades companies publish there. Being present, in-language, with real process content makes Level Best one of the only names in the category a Chinese-speaking homeowner will actually find.'
+    a: 'About one in five Metro Vancouver residents identified as Chinese in the 2021 Census. In our experience, Chinese-speaking homeowners look up home services on RedNote, and we see very few trades companies publishing there. Real process content in Chinese makes Level Best one of the few names in the category they will actually find.'
   - q: 'Is Level Best a real Kuipra client?'
     a: 'Yes — unlike our teardown articles, which analyze public brands from the outside, this is work we run. Level Best Concrete Lifting Ltd. is a Vancouver-area concrete lifting and levelling company, and the social, content and RedNote system described here is the engagement.'
   - q: 'What should a contractor give an agency to write city-level SEO articles?'
@@ -32,9 +32,9 @@ It's also the kind of business marketing advice usually ignores: no storefront, 
 
 ## The challenge: invisible expertise, high-stakes purchase
 
-Concrete lifting is a classic trust purchase. A homeowner sees a sunken driveway or a cracked garage slab, has no idea whether it's a $900 fix or a $20,000 replacement, and is one bad Google search away from being told the worst. The companies that win aren't the loudest — they're the ones a homeowner feels safe calling.
+Concrete lifting is a classic trust purchase. A homeowner sees a sunken driveway or a cracked garage slab, has no idea whether it needs a modest repair or a full replacement, and is one bad Google search away from being told the worst. The companies that win aren't the loudest — they're the ones a homeowner feels safe calling.
 
-Level Best's craft was strong; its visibility wasn't. The expertise lived in the crews' heads and nowhere online. And in a region where a large share of homeowners research in Chinese, the entire category was effectively silent in that language.
+Level Best's craft was strong; its visibility wasn't. The expertise lived in the crews' heads and nowhere online. And in a region where [about one in five residents](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&DGUIDlist=2021S0503933&GENDERlist=1&STATISTIClist=1,4&HEADERlist=0) identified as Chinese in the 2021 Census, the category was, as far as we could see, close to silent in that language.
 
 ## The approach: show the process, win the trust
 
@@ -44,7 +44,7 @@ Our strategy was built on one conviction: **for technical trades, the process is
 
 **2. GEO: structured answers AI can cite.** The same job stories are built to be quotable — clear problem/method/outcome structure, plain-language FAQs, consistent business facts, the basics of [generative engine optimization](/blog/generative-engine-optimization-guide/) — so when a homeowner asks an AI assistant about sunken concrete in Metro Vancouver, Level Best is the kind of source [assistants can actually cite](/blog/how-ai-assistants-recommend-local-businesses/). This is our [Local SEO & GEO service](/services/local-seo-geo/) running on a real trades business.
 
-**3. RedNote: the bilingual layer competitors skip.** We take the same process stories to RedNote in Chinese — where a large share of Metro Vancouver homeowners genuinely research home services, and where the concrete category was close to empty. First-mover presence in an uncontested channel, run natively per the [translated-is-not-localized principle](/blog/marketing-to-vancouver-chinese-community/).
+**3. RedNote: the bilingual layer competitors skip.** We take the same process stories to RedNote in Chinese — where, in our experience, Chinese-speaking homeowners look things up before they call anyone, and where the concrete category was close to empty. First-mover presence in an uncontested channel, run natively per the [translated-is-not-localized principle](/blog/marketing-to-vancouver-chinese-community/).
 
 ## What this looks like in practice
 
@@ -68,8 +68,8 @@ None of this is vanity work — it's the readable-to-AI, organized, provable fou
 
 1. **Your process is your portfolio.** If your work is technical, showing it beats describing it — the mess and the machines are the authenticity.
 2. **Answer the scary question first.** Every trade has one ("do I need a full replacement?"). Content that addresses it honestly converts better than any slogan.
-3. **Look for the empty channel.** For Vancouver trades, Chinese-language platforms are wide open — the [bilingual gap](/services/chinese-marketing/) is a first-mover opportunity, not a translation chore. In our experience RedNote also behaves more like a search engine than a feed, so a useful post keeps getting found for months; our [Xiaohongshu guide](/blog/xiaohongshu-marketing-vancouver/) covers whether to run it yourself or hand it off.
+3. **Look for the empty channel.** For Vancouver trades, Chinese-language platforms are wide open — the [bilingual gap](/services/chinese-marketing/) is a first-mover opportunity, not a translation chore. In our experience RedNote also behaves more like a search engine than a feed, so a useful post keeps getting found for months; our [Xiaohongshu guide](/blog/xiaohongshu-marketing-vancouver/) covers whether to run it yourself or hand it off. Keep phone numbers and WeChat IDs out of the posts: the platform's [rules, revised in September 2026](https://school.xiaohongshu.com/rule/detail/17/119931) (in Chinese), ban steering people off the app.
 4. **Consistency over production value.** A sustainable rhythm of real content compounds; a one-time brand shoot doesn't.
-5. **Get the listings right underneath the stories.** Job stories work harder when the basic facts about your business agree everywhere: a complete [Google Business Profile](/blog/google-business-profile-guide-vancouver/), a matching [Bing Places listing](/blog/bing-places-setup-guide/), and the same name, address and phone across the [directories that feed maps and AI answers](/blog/local-business-citations-guide/). Conflicting details give search engines and assistants less reason to trust any of them.
+5. **Get the listings right underneath the stories.** Job stories work harder when the basic facts about your business agree everywhere: a complete [Google Business Profile](/blog/google-business-profile-guide-vancouver/), a matching [Bing Places listing](/blog/bing-places-setup-guide/), and the same name, address and phone across the [directories that feed maps and AI answers](/blog/local-business-citations-guide/). Conflicting details give search engines and assistants less reason to trust any of them. If you travel to customers, set service areas honestly: Google allows up to 20, within [about two hours' drive](https://support.google.com/business/answer/9157481) of your base. And don't plan on buying your way onto Apple Maps: its ads [prohibit home services](https://ads.apple.com/news-and-stocks-maps-and-sports-programming-policies) such as plumbing, electrical and roofing, so for those trades a free, accurate listing is the way in.
 
 Run a trades or home-services business and want your expertise visible before the phone rings? This is exactly the kind of engagement we build — email [info@kuipra.ca](mailto:info@kuipra.ca).

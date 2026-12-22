@@ -2,6 +2,7 @@
 title: 'Teardown: Fluevog Turned Its Customers Into Co-Authors'
 description: 'A Gastown shoe shop founded in 1970 let customers design shoes, vote on its ads and gather at their own festival. What Fluevog shows about building a brand people join, not just buy.'
 pubDate: 2026-10-29
+updatedDate: 2026-12-21
 lang: en
 translationKey: fluevog-teardown
 category: case-studies
@@ -58,19 +59,23 @@ In 2009 Fluevog took the idea to advertising. Under FluevogCreative, customers m
 
 There is a trade-off. You give up some polish and a lot of control. In exchange, the ads speak in your customers' own language, and the people who voted on them have a reason to point at them in public and say "I picked that one."
 
-## Role three: customers as a community with somewhere to go
+## Role three: customers as resellers
 
-Fluevog gave its fans a name, the "Flummunity," and then a place to gather. Flummunity Fest started in New Orleans in 2019. For the 2025 edition, the [festival page](https://fluevog.com/pages/flummunity-fest) reports that "over 700 Fluevogers joined us," and the 2026 edition ran in Chicago, New Orleans, Calgary and Montréal. The company also funds an artist grant of $10,000, and its stores host smaller recurring events, from knitting nights in Seattle to "Tea Time with John."
+In February 2026 Fluevog [relaunched Fluemarket](https://www.fluevog.com/blogs/flueblog/a-new-fluemarket-is-here), its marketplace for second-hand Fluevogs. By its [FAQ's](https://fluemarket.fluevog.com/faq) own example, a US$100 sale pays the seller US$80 in cash or US$110 in store credit. Selling an old pair becomes the first step towards buying the next one. A kids' clothing store or a bookshop could offer the same choice with a notebook at the till.
+
+## Role four: customers as a community with somewhere to go
+
+Fluevog gave its fans a name, the "Flummunity," and then a place to gather. Flummunity Fest started in New Orleans in 2019. For the 2025 edition, the [festival page](https://fluevog.com/pages/flummunity-fest) reports that "over 700 Fluevogers joined us," and the 2026 edition ran in October in Chicago, New Orleans, Calgary and Montréal. The company also funds an artist grant of $10,000, and its stores host smaller events, from knitting nights in Seattle to a free [holiday cookie exchange](https://www.fluevog.com/blogs/flueblog/holiday-cookie-exchange-at-fluevog-haight-st) in San Francisco on December 20, 2026.
 
 John Fluevog explained the logic to BCBusiness: stores "need to become a social place where like-minded people get together." A store that only sells is easy to replace with a website. A store where your people are is not.
 
 We saw the same principle at a much larger scale in the [lululemon teardown](/blog/lululemon-community-marketing-teardown/), where free classes made stores into gathering places. Fluevog's version is quirkier and smaller, which makes it closer to what a local business can actually copy. If you are planning your own gathering, our [event marketing framework](/blog/event-marketing-guide-three-phase-framework/) covers the before, during and after.
 
-Celebrity moments help too. The Globe and Mail notes fans "from Beyoncé to Jack White." But celebrity sightings are not what persuades 700 people to travel to a shoe festival. Belonging does.
+The Globe and Mail notes celebrity fans "from Beyoncé to Jack White." But they are not what persuades 700 people to turn up for a shoe festival. Belonging does.
 
 ## A voice that refused to change
 
-In the late 1980s, Fluevog introduced its Angel soles, with a line the company timeline still quotes: "Resists alkali, water, acid, fatigue and Satan." Nearly four decades later, the same line appears in the 2026 relaunch of the Original Angels. The FAQ keeps the joke going. Asked whether the soles really resist Satan, the answer is: "Look around – do you see him? Nope!"
+In the late 1980s, Fluevog introduced its Angel soles, with a line the company timeline still quotes: "Resists alkali, water, acid, fatigue and Satan." Nearly four decades later, the same line appears in the [September 2026 relaunch](https://www.fluevog.com/blogs/flueblog/the-reincarnation-of-the-original-angels) of the Original Angels. The FAQ keeps the joke going. Asked whether the soles really resist Satan, the answer is: "Look around – do you see him? Nope!"
 
 Most businesses tire of their own voice long before customers do, and "refresh" it into something safer. Fluevog's consistency means a customer reading a product page today hears the same brand that was talking in the late 1980s. That continuity is a large part of why the community feels like a culture rather than a mailing list. If your own voice keeps drifting, our [brand voice guide](/blog/building-a-brand-voice-guide/) is a practical place to start.
 

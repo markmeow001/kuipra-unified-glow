@@ -2,6 +2,7 @@
 title: '品牌拆解：Fluevog 把顧客變成了共同作者'
 description: '1970 年從 Gastown 一間鞋店起家的 Fluevog，讓顧客設計鞋款、投票決定廣告、還有自己的粉絲節。拆解一個讓人「加入」而不只是「購買」的品牌是怎麼建起來的。'
 pubDate: 2026-10-29
+updatedDate: 2026-12-21
 lang: zh
 translationKey: fluevog-teardown
 category: case-studies
@@ -58,19 +59,23 @@ Fluevog 這二十多年來，還跟顧客要了別的：他們的點子、他們
 
 這是有代價的：你放掉一些精緻度，也放掉很多控制權。換來的是廣告講的是顧客自己的語言，而投過票的人，有理由在公開場合指著它說「那支是我選的」。
 
-## 角色三：顧客是一個有地方可去的社群
+## 角色三：顧客當二手賣家
 
-Fluevog 替粉絲取了名字叫「Flummunity」，然後給他們一個聚會的地方。Flummunity Fest 粉絲節 2019 年從紐奧良開始；[活動頁面](https://fluevog.com/pages/flummunity-fest)記錄，2025 年那一屆「超過 700 位 Fluevog 迷參加」，2026 年則在芝加哥、紐奧良、卡加利和蒙特婁舉辦。公司也設立了 10,000 元的藝術家補助，門市還有規模小一點、固定舉辦的活動，從西雅圖的編織之夜到「和 John 喝下午茶」。
+2026 年 2 月，Fluevog [重新推出 Fluemarket](https://www.fluevog.com/blogs/flueblog/a-new-fluemarket-is-here)，這是自家的二手鞋交易平台。照[官方 FAQ](https://fluemarket.fluevog.com/faq) 舉的例子，賣出一雙 100 美元的鞋，賣家可以拿 80 美元現金，或 110 美元的購物金。於是，賣掉舊鞋就成了買下一雙的第一步。童裝店或書店，櫃檯放一本筆記本就能照做。
+
+## 角色四：顧客是一個有地方可去的社群
+
+Fluevog 替粉絲取了名字叫「Flummunity」，然後給他們一個聚會的地方。Flummunity Fest 粉絲節 2019 年從紐奧良開始；[活動頁面](https://fluevog.com/pages/flummunity-fest)記錄，2025 年那一屆「超過 700 位 Fluevog 迷參加」，2026 年則在 10 月於芝加哥、紐奧良、卡加利和蒙特婁舉辦。公司也設立了 10,000 元的藝術家補助，門市還有規模小一點的活動，從西雅圖的編織之夜，到 2026 年 12 月 20 日在舊金山的免費[聖誕餅乾交換會](https://www.fluevog.com/blogs/flueblog/holiday-cookie-exchange-at-fluevog-haight-st)。
 
 John Fluevog 對 BCBusiness 解釋過背後的邏輯：門市「需要變成一個社交場所，讓志同道合的人聚在一起」。只負責賣東西的店，很容易被網站取代；有「自己人」在的店，取代不了。
 
 我們在 [lululemon 案例拆解](/zh/blog/lululemon-community-marketing-teardown/)裡看過同一個原則的大規模版本：免費課程讓門市變成聚會的地方。Fluevog 的版本更古怪、規模更小，反而更接近本地小生意真的學得來的樣子。如果你也在規劃自己的聚會，[活動行銷三階段框架](/zh/blog/event-marketing-guide-three-phase-framework/)把事前、現場、事後都拆好了。
 
-名人效應當然有幫助，《環球郵報》就提到它的粉絲「從碧昂絲到 Jack White」都有。但讓 700 個人特地跑一趟去參加鞋子粉絲節的，不是名人，是歸屬感。
+《環球郵報》提到它的名人粉絲「從碧昂絲到 Jack White」都有。但讓 700 個人來參加鞋子粉絲節的，不是名人，是歸屬感。
 
 ## 一個拒絕改變的語氣
 
-1980 年代末，Fluevog 推出 Angel 鞋底，搭配一句公司年表至今仍在引用的文案：「耐鹼、耐水、耐酸、耐疲勞，還耐撒旦。」將近四十年後，2026 年經典 Angel 系列重新推出，這句話還在。FAQ 也把這個梗接下去：被問到鞋底是不是真的耐撒旦，官方回答：「你看看四周——有看到他嗎？沒有吧！」
+1980 年代末，Fluevog 推出 Angel 鞋底，搭配一句公司年表至今仍在引用的文案：「耐鹼、耐水、耐酸、耐疲勞，還耐撒旦。」將近四十年後，2026 年 9 月經典 Angel 系列[重新推出](https://www.fluevog.com/blogs/flueblog/the-reincarnation-of-the-original-angels)，這句話還在。FAQ 也把這個梗接下去：被問到鞋底是不是真的耐撒旦，官方回答：「你看看四周——有看到他嗎？沒有吧！」
 
 大多數生意人會比顧客更早膩了自己的語氣，然後把它「改版」成更安全的樣子。Fluevog 的一貫性，讓今天讀產品頁的顧客，聽到的還是 1980 年代末那個在說話的品牌。這份延續性，是它的社群感覺像一種文化、而不是一份郵寄名單的重要原因。如果你的品牌語氣老是飄來飄去，可以從我們的[品牌語氣指南](/zh/blog/building-a-brand-voice-guide/)開始。
 

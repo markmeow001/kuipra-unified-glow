@@ -2,7 +2,7 @@
 title: '案例拆解：Liquid Death——把礦泉水賣成搖滾樂團'
 description: 'Liquid Death 賣的是最普通的商品——水，護城河卻全在品牌上。我們拆解它的重金屬打法，整理出在地企業能借用的差異化課程。'
 pubDate: 2026-08-10
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: zh
 translationKey: liquid-death-teardown
 category: case-studies
@@ -23,14 +23,12 @@ faq:
   - q: '小型企業套用 Liquid Death 的打法，不怕嚇跑客人嗎？'
     a: '能帶走的從來不是骷髏頭，而是「翻轉品類慣例、並接受尖銳定位必然趕走一部分人」的意志。烘焙坊、健身房、診所都可以挑出同行全都在遵守的那一條慣例，刻意打破它。但前提是全力投入：做一半的版本不會顯得大膽，只會顯得莫名其妙。'
   - q: '美國以外還買得到 Liquid Death 嗎？'
-    a: '就我們查得到的資料，目前沒有。2025 年 2 月，公司暫停海外銷售，包括英國 Tesco、Ocado、Co-op 等通路的上架，理由是生產線從奧地利搬回美國後，在美國以外已經沒有產能。根據 The Grocer 引用的 NielsenIQ 數據，它在英國截至 2024 年 9 月的 52 週銷售額約 200 萬英鎊。截至 2026 年 11 月，我們沒有找到重返海外的公告。'
+    a: '就我們查得到的資料，目前沒有。2025 年 2 月，公司暫停海外銷售，包括英國 Tesco、Ocado、Co-op 等通路的上架和澳洲的拓展，理由是生產線從奧地利搬回美國後，在美國以外已經沒有產能。根據 The Grocer 引用的 NielsenIQ 數據，它在英國截至 2024 年 9 月的 52 週銷售額約 200 萬英鎊。截至 2026 年 12 月，我們沒有找到重返海外的公告。'
 ---
 
 先說清楚：Liquid Death 不是 Kuipra 的客戶——這是一篇純粹基於公開資訊的外部拆解，對象是過去十年被討論最多的挑戰者品牌之一。
 
 它值得討論，因為 Liquid Death 賣的是世界上最沒有差異化空間的商品：水。沒有獨家配方、沒有功能優勢、盲測也喝不出高下。這反而讓它成為你能找到的最純粹的品牌學教材——把其他因素全部剝掉之後，剩下的護城河，百分之百是品牌。
-
-以下是這座護城河怎麼蓋起來的，以及在地企業真正能帶走什麼。
 
 ## 前提：不把水當飲料賣，把水當樂團經營
 
@@ -42,7 +40,7 @@ faq:
 
 ## 娛樂在前，產品在後
 
-Cessario 講得很直白：「說到底，我們其實是在打造一家娛樂公司，同時也是一家水公司。」（2022 年接受 [CNBC](https://www.cnbc.com/make-it/2022/11/26/liquid-death-ceo-mike-cessario-we-chose-the-dumbest-possible-name-for-water.html) 訪問）這不是俏皮話，是營運模式。它產出的內容——搞笑短片、荒謬的病毒式行銷事件、名人聯名、一條真的有人排隊買的周邊產品線——全都以「本身好看」為標準。產品只是客串，不負責推銷。
+Cessario 講得很直白：「說到底，我們其實是在打造一家娛樂公司，同時也是一家水公司。」（2022 年接受 [CNBC](https://www.cnbc.com/make-it/2022/11/26/liquid-death-ceo-mike-cessario-we-chose-the-dumbest-possible-name-for-water.html) 訪問）它產出的內容——搞笑短片、荒謬的病毒式行銷事件、名人聯名、一條真的有人排隊買的周邊產品線——全都以「本身好看」為標準。產品只是客串，不負責推銷。
 
 這件事重要，因為注意力的數學已經反過來了。廣告打斷的是沒開口要看的人，而人們早就學會跳過；娛樂是人們*主動選擇*的東西——他們一選，品牌就免費搭了便車。我們在[Duolingo 社群行銷拆解](/zh/blog/duolingo-social-media-teardown/)裡看過同一顆引擎：那隻貓頭鷹在 TikTok 上的混亂人設之所以有效，正是因為它先娛樂、轉換只是副作用。
 
@@ -50,7 +48,7 @@ Cessario 講得很直白：「說到底，我們其實是在打造一家娛樂�
 
 ## 故意趕走大多數人
 
-接下來是讓人不舒服的部分：一罐印滿骷髏的水，真的會讓很多消費者退避三舍。但這不是 bug。極端定位之所以有效，*正是因為*它排斥了大多數人——把多數人推開的那股尖銳，跟把一小群人緊緊綁住的那股尖銳，是同一股力量。粉絲不只喝 Liquid Death，他們穿它的周邊、搶它的限量、把這個品牌當成身分的一部分。周邊賣的是歸屬感，不是商品。Fluevog 則從另一個方向抵達同樣的歸屬感：讓顧客在品牌裡真的有角色可演（[Fluevog 拆解](/zh/blog/fluevog-community-teardown/)）。
+接下來是讓人不舒服的部分：一罐印滿骷髏的水，真的會讓很多消費者退避三舍。但這不是 bug。極端定位之所以有效，*正是因為*它排斥了大多數人——把多數人推開的那股尖銳，跟把一小群人緊緊綁住的那股尖銳，是同一股力量。粉絲不只喝 Liquid Death，他們穿它的周邊、搶它的限量、把這個品牌當成身分和歸屬。Fluevog 則從另一個方向抵達同樣的歸屬感：讓顧客在品牌裡真的有角色可演（[Fluevog 拆解](/zh/blog/fluevog-community-teardown/)）。
 
 一個設計成不得罪任何人的品牌，就是一個設計成被所有人遺忘的品牌。正如我們在[《品牌策略 vs. 行銷戰術》](/zh/blog/brand-strategy-vs-marketing-tactics/)裡說過的：決定「我們不服務誰」是策略層級的選擇——必須在「討好所有人」的戰術壓力出現之前，刻意做好。把這個選擇濃縮成一句話，就是[品牌定位宣言](/zh/blog/how-to-write-a-positioning-statement/)的用途。
 
@@ -58,11 +56,13 @@ Cessario 講得很直白：「說到底，我們其實是在打造一家娛樂�
 
 所有的戲劇效果，都架在一個真實的立場上：「Death to Plastic」（塑膠去死）。品牌把鋁罐定位成塑膠瓶的替代方案，因為鋁可以一再回收；永續這一角讓整場叛逆有了美學之外的理由。這個組合——用囂張的包裝，裹著貨真價實的內核——正是「品牌」和「惡搞」的分界線。
 
-## 品牌背後的生意：2026 年底的現況
+## 品牌背後的生意：2026 年 12 月的現況
 
-品牌替 Liquid Death 買到很多東西，但不是全部。我們查得到最近一輪有公開估值的募資是 2024 年 3 月：募得 6,700 萬美元、估值 14 億美元，2023 年零售銷售額 2.63 億美元，鋪貨點遍及美國和英國共 113,000 個（[Beverage Industry](https://www.bevindustry.com/articles/96481-liquid-death-closes-67-million-in-strategic-financing)）。不到一年後的 2025 年 2 月，公司暫停海外銷售，包括英國 Tesco、Ocado、Co-op 的上架。官方說法是生產線從奧地利搬回美國之後，海外已經沒有產能；The Grocer 引用 NielsenIQ 數據指出，它在英國截至 2024 年 9 月的 52 週銷售額約 200 萬英鎊，擠不進當地瓶裝水品牌前 30 名（[The Grocer](https://www.thegrocer.co.uk/news/liquid-death-to-exit-uk-after-sales-fail-to-make-a-splash/700752.article)）。我們的解讀：品牌可以創造需求，但罐子不會自己長腳走到貨架上。
+品牌替 Liquid Death 買到很多東西，但不是全部。我們查得到最近一輪有公開估值的募資是 2024 年 3 月：募得 6,700 萬美元、估值 14 億美元，2023 年零售銷售額 2.63 億美元，鋪貨點遍及美國和英國共 113,000 個（[Beverage Industry](https://www.bevindustry.com/articles/96481-liquid-death-closes-67-million-in-strategic-financing)）。不到一年後的 2025 年 2 月，公司暫停海外銷售，包括英國 Tesco、Ocado、Co-op 的上架，以及[在澳洲的拓展](https://www.bandt.com.au/liquid-death-pauses-international-efforts-linkedin-divided/)。官方說法是生產線從奧地利搬回美國之後，海外已經沒有產能；The Grocer 引用 NielsenIQ 數據指出，它在英國截至 2024 年 9 月的 52 週銷售額約 200 萬英鎊，擠不進當地瓶裝水品牌前 30 名（[The Grocer](https://www.thegrocer.co.uk/news/liquid-death-to-exit-uk-after-sales-fail-to-make-a-splash/700752.article)）。我們的解讀：品牌可以創造需求，但罐子不會自己長腳走到貨架上。
 
-在美國本土，這套打法還在運轉。2025 年 7 月，Liquid Death 宣布推出第一條能量飲料線，零糖、主打「unextreme」（不極限），等於把能量飲料最吵的那條慣例整個反過來。Cessario 說：「我們不想再做一顆灌滿化學物質的炸彈。」（[Athletech News](https://athletechnews.com/liquid-death-announces-first-energy-drink-launch/)）這條產品線如今已經上了[官網](https://liquiddeath.com/)。它還和 Pop-Tarts 互換過兩次口味：先是一款以 Pop-Tarts 為靈感的 Liquid Death 冰茶，再來是 2026 年 11 月上市、以 Liquid Death 口味為靈感的限定柳橙口味 Pop-Tarts 夾心酥餅（[Bakery & Snacks](https://www.bakeryandsnacks.com/Article/2026/11/02/pop-tarts-cheerios-and-snickers-launch-brand-collaborations/)）。當別的品牌想借用你的個性時，你的品牌就已經是一項獨立的資產了。
+在美國本土，這套打法還在運轉。2025 年 7 月，Liquid Death 宣布推出第一條能量飲料線，零糖、主打「unextreme」（不極限），等於把能量飲料最吵的那條慣例整個反過來。Cessario 說：「我們不想再做一顆灌滿化學物質的炸彈。」（[Athletech News](https://athletechnews.com/liquid-death-announces-first-energy-drink-launch/)）它還和 Pop-Tarts 互換過兩次口味：先是一款以 Pop-Tarts 為靈感的 Liquid Death 冰茶，再來是 2026 年 11 月上市、以 Liquid Death 口味為靈感的限定柳橙口味 Pop-Tarts 夾心酥餅（[Bakery & Snacks](https://www.bakeryandsnacks.com/Article/2026/11/02/pop-tarts-cheerios-and-snickers-launch-brand-collaborations/)）。
+
+最新的一步，是把這套語氣本身拿出來賣。2026 年 9 月，Cessario 說公司內部的廣告團隊 Death Machine 已經接了「少數精選品牌」當外部客戶（[Semafor](https://www.semafor.com/article/09/27/2026/water-brand-liquid-death-will-make-others-ads)）。它經手的第一個不屬於 Liquid Death 的產品，是烈酒公司 Sazerac 的罐裝氣泡酒 Mr. Fancy，10 月 1 日先在美國三個州上市（[DesignRush](https://news.designrush.com/mr-fancy-liquid-death-sazerac-canned-bubbly-launch)）。11 月曝光的首支廣告裡，一位前世界大賽冠軍球員拿球棒砸碎一瓶 25,000 美元的香檳（[DesignRush](https://news.designrush.com/mr-fancy-25000-champagne-mike-moustakas-liquid-death)）。我們的解讀：方法沒變，只是換了品類——找出大家供著的東西，然後打破它。
 
 ## 在地企業能偷走的四件事
 

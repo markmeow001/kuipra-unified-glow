@@ -2,7 +2,7 @@
 title: "Brand Storytelling: A Framework That Isn't About You"
 description: 'Most brand stories fail because the brand plays the hero. Here is the framework that puts your customer at the centre — and where that story should show up.'
 pubDate: 2026-08-03
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: brand-storytelling
 category: brand-strategy
@@ -30,11 +30,9 @@ Ask a business owner to tell you their brand story and you'll usually hear a bio
 
 It's all true. And almost none of it works — because it casts the brand as the hero of the story. Your customer isn't looking for a hero to admire. They're the hero of their own story, and they're looking for a **guide**.
 
-That single shift — customer as hero, brand as guide — is the difference between storytelling that sells and storytelling that decorates.
-
 ## The framework: five parts, one narrative
 
-We build brand stories on a simple arc. Every part answers a question your customer is already asking.
+The customer-as-hero idea isn't ours. It is the core of Donald Miller's 2017 book *Building a StoryBrand*, and our five parts follow the same logic. Miller's warning about brands that open with their own history: customers "may admire you, but they don't want to do business with you" ([Entrepreneur, March 2025](https://www.entrepreneur.com/growing-a-business/how-to-tell-your-brands-whole-story-in-just-a-few-words/487369)). Each part below answers a question your customer is already asking.
 
 ### 1. Character — who is the hero?
 
@@ -47,13 +45,13 @@ Two layers, and most brands only write the first:
 - **External problem** — the practical obstacle. The paperwork, the pain, the confusing process.
 - **Internal frustration** — how the obstacle makes them *feel*. Overwhelmed. Behind. Embarrassed to ask basic questions.
 
-People buy solutions to external problems, but they choose brands that name the internal one.
+Write both. The first tells customers they're in the right place; the second tells them you understand.
 
 ### 3. Guide — why you?
 
 The guide needs two credentials, in this order: **empathy** ("we know how this feels") and **authority** ("we've walked hundreds of people through it"). Empathy without authority is sympathy; authority without empathy is arrogance. You need both, and empathy comes first.
 
-Authority lands best as one specific claim a customer could check, not a pile of adjectives. A&W Canada didn't tell people its burgers were "quality." It quietly switched its supply for six to nine months, then announced Better Beef in 2013 with one promise: beef raised without added hormones or steroids. By the time the ads ran, the claim was already true in every restaurant. That is a guide earning trust with proof. Our [A&W teardown](/blog/aw-canada-better-beef-teardown/) walks through the sequence.
+Authority lands best as one specific claim a customer could check, not a pile of adjectives. A&W Canada didn't tell people its burgers were "quality." It spent [18 months building a supply chain](https://www.betterfarming.com/magazines/better-farming-ontario/featured-articles/aws-hormone-free-strategy-irks-canadian-farmers), then announced Better Beef in September 2013 with one promise: beef raised without added hormones or steroids. By then the claim was already true of every burger it sold. That is a guide earning trust with proof. Our [A&W teardown](/blog/aw-canada-better-beef-teardown/) walks through the sequence.
 
 ### 4. Plan — what happens next?
 
@@ -81,7 +79,7 @@ Origin stories aren't banned — they're repositioned. The test: does your origi
 
 "I spent ten years watching first-time buyers get rushed through the biggest decision of their lives, and I started this practice to slow that down" — that's a guide's origin story. "We've won twelve industry awards since 2012" — that's a hero's, and it belongs further down the page, as proof, not as plot.
 
-The best origin details are small and checkable. Herschel Supply, founded in Vancouver in 2009 by brothers Lyndon and Jamie Cormack, is named after the Saskatchewan hamlet where their great-grandparents settled after emigrating from Scotland in 1906. You can look it up, which is exactly why it reads as true. "A passion for quality" can't be checked; a town, a year and a family can ([Herschel teardown](/blog/herschel-supply-brand-teardown/)).
+The best origin details are small and checkable. Herschel Supply, founded in Vancouver in 2009 by brothers Lyndon and Jamie Cormack, is named after the Saskatchewan hamlet where their great-grandparents [settled in 1906](https://slate.com/human-interest/2016/09/how-herschel-backpacks-became-ubiquitous.html). You can look it up, which is exactly why it reads as true. "A passion for quality" can't be checked; a town, a year and a family can ([Herschel teardown](/blog/herschel-supply-brand-teardown/)).
 
 ## One story, many expressions
 
@@ -97,7 +95,7 @@ Both brands have more than half a century of history, but in both cases it is th
 
 ## The bilingual nuance
 
-Serving Vancouver often means telling the same story in two cultural registers. The arc holds, but the delivery shifts. In Chinese-market contexts, blunt self-declared authority ("we're the best") often reads as boastful; authority lands better through evidence, longevity, and third-party trust. Internal frustrations are frequently framed around family and community — a decision that affects parents, kids, the household — rather than purely individual ambition. Same character, same problem, same guide; different emphasis. Translating the words without re-weighting the story is how bilingual content ends up technically correct and emotionally flat.
+Serving Vancouver often means telling the same story in two cultural registers. The arc holds, but the delivery shifts. In our experience, blunt self-declared authority ("we're the best") often reads as boastful to Chinese-speaking customers; authority lands better through evidence, longevity, and third-party trust. Internal frustrations are frequently framed around family and community — a decision that affects parents, kids, the household — rather than purely individual ambition. Same character, same problem, same guide; different emphasis.
 
 ## A worked example
 
@@ -105,11 +103,16 @@ Take a fictional archetype: a Vancouver physiotherapy clinic.
 
 - **Character:** a recreational runner in her 40s sidelined by a recurring knee injury.
 - **External problem:** pain that keeps coming back. **Internal frustration:** fear that "maybe I'm just done with running."
-- **Guide:** "We've helped hundreds of runners return to the trails — and we know how much this is about more than a knee."
+- **Guide:** "We've worked with hundreds of runners, and we know this is about more than a knee." (Use a number only if your records back it up.)
 - **Plan:** assessment → personalized program → graduated return to running.
-- **Stakes:** back on the seawall by fall — or another year of flare-ups and shrinking goals.
+- **Stakes:** training for a spring 10K — or another year of flare-ups and shrinking goals.
 
-Notice the clinic's equipment, credentials, and history appear nowhere in the arc. They appear as *proof*, once the story has earned attention.
+On the homepage, the arc changes the first screen:
+
+> **Before:** "Established 2012. State-of-the-art equipment. A team passionate about your health."
+> **After:** "Knee pain keeps ending your runs? We'll look for the cause and plan your return step by step. Book an assessment."
+
+The equipment, credentials, and history move further down, as *proof*, once the story has earned attention.
 
 ## The takeaway
 

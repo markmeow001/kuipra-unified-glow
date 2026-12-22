@@ -1,8 +1,8 @@
 ---
 title: 'Teardown: Saje Sells a Symptom, Not a Category — and That''s Why You Can Name Its Products'
-description: 'Saje began as a single kiosk at Lonsdale Quay in 1992 and now runs about 70 stores. The mechanism: name the remedy after the problem, then let customers recommend it out loud.'
+description: 'Saje grew from a single kiosk at Lonsdale Quay in 1992 to about 70 stores. The mechanism: name the remedy after the problem, then let customers recommend it out loud.'
 pubDate: 2026-09-09
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: saje-teardown
 category: case-studies
@@ -18,7 +18,7 @@ heroImageAlt: 'Warm apothecary shelf of amber essential oil bottles with soft na
 quickAnswer: 'Saje names products after the problem they solve: Peppermint Halo launched in 1992 as a headache remedy, not as "peppermint oil," and it is still the company''s best seller. A named remedy is repeatable in conversation, searchable by name, and recommendable without explanation. Pair that with stores built for sampling a product you cannot evaluate online, and word of mouth becomes the primary channel instead of a nice-to-have.'
 faq:
   - q: 'Who founded Saje Natural Wellness?'
-    a: 'Kate and Jean-Pierre LeBlanc founded Saje in 1992 with a single kiosk at Lonsdale Quay Market in North Vancouver, originally under the name AromaJoy. Their first formulation, Peppermint Halo, is still what the company calls its "#1 all-time best seller" more than three decades later. Saje now runs around 70 stores in Canada and the United States, and since 2025 it also sells through Ulta Beauty in the US.'
+    a: 'Kate and Jean-Pierre LeBlanc founded Saje in 1992 with a single kiosk at Lonsdale Quay Market in North Vancouver, originally under the name AromaJoy. Their first formulation, Peppermint Halo, is still what the company calls its "#1 all-time best seller" more than three decades later. Trade press put it at around 70 stores in Canada and the United States in late 2025, and since August 2025 it has also sold through Ulta Beauty in the US.'
   - q: 'Why does Saje rely so heavily on physical stores?'
     a: 'Because the product cannot be evaluated on a screen. Scent has no thumbnail, so the store functions as the sampling mechanism: you walk in, smell six blends, and the trial that would be impossible online happens in ninety seconds. For any product whose value is sensory or experiential, retail space is not a cost centre competing with e-commerce — it is the acquisition channel that makes the e-commerce repeat purchase possible.'
   - q: 'What can a small business learn from Saje?'
@@ -33,7 +33,7 @@ That is not an accident of popularity. It is the strategy.
 
 The usual disclosure: **Saje is not a Kuipra client.** This is an outside teardown of a public brand, built from its stores, its own telling of its history and public reporting.
 
-The facts first. Kate and Jean-Pierre LeBlanc opened Saje in 1992 as a single kiosk at North Vancouver's Lonsdale Quay Market ([Saje](https://www.saje.ca/pages/about-us)), originally under the name AromaJoy ([The Globe and Mail](https://www.theglobeandmail.com/business/small-business/growth/article-aromatherapy-company-saje-natural-wellness-enjoys-the-sweet-smell-of/)). Their first formulation was Peppermint Halo, and more than thirty years later the company still calls it its "#1 all-time best seller" ([Saje](https://saje.ca/blogs/blog/wellness-gifts-black-friday)). Saje had around 70 stores in Canada and the US by late 2025 ([Beauty Independent](https://www.beautyindependent.com/saje-first-us-retail-partnership-ulta-beauty/)), and that August it began selling through Ulta Beauty, its first national retail partner.
+The facts first. Kate and Jean-Pierre LeBlanc opened Saje in 1992 as a single kiosk at North Vancouver's Lonsdale Quay Market ([Saje](https://www.saje.ca/pages/about-us)), originally under the name AromaJoy ([The Globe and Mail](https://www.theglobeandmail.com/business/small-business/growth/article-aromatherapy-company-saje-natural-wellness-enjoys-the-sweet-smell-of/)). Their first formulation was Peppermint Halo, and more than thirty years later the company still calls it its "#1 all-time best seller" ([Saje](https://saje.ca/blogs/blog/wellness-gifts-black-friday)). [Beauty Independent](https://www.beautyindependent.com/saje-first-us-retail-partnership-ulta-beauty/) put it at around 70 stores in Canada and the US in October 2025, two months after it began selling through Ulta Beauty, its first national retail partner.
 
 One kiosk to about seventy stores, with the very first blend still leading the business. Here is the mechanism.
 
@@ -53,7 +53,7 @@ That difference does most of the work. When a product is named after the problem
 
 Most small businesses name things after what they *are*. "60-minute massage." "Social media package." The upgrade is naming them after what they *do* — and then never changing it.
 
-One detail worth noticing: Saje's product page today does not call Peppermint Halo a headache cure. It sells "our #1 bestseller" for moments when "your head, neck and shoulders could use a cooling reset" ([Saje](https://saje.com/pages/peppermint-halo-roll-on-discover)). Wellness products live under health-claim rules, and the company says it began registering products with Health Canada in 2012. A name that points at the problem keeps doing its work even when the label copy has to stay careful. If you sell in a regulated category, our [clinic marketing guide](/blog/clinic-marketing-guide-vancouver/) covers where those lines sit.
+One detail worth noticing: the wording changes at the border. The [Canadian listing](https://www.saje.ca/products/peppermint-halo-headache-remedy-roll-on) is titled "Peppermint Halo Headache Remedy Roll-On" and shows a Health Canada natural product number (NPN 80036830). The [US page](https://saje.com/pages/peppermint-halo-roll-on-discover) says it is made for moments when "your head, neck and shoulders could use a cooling reset." Our reading: the claim follows the licence, and the name works in both places. If you sell in a regulated category, check what your licence lets you say before you name the problem out loud; our [clinic marketing guide](/blog/clinic-marketing-guide-vancouver/) covers where those lines sit.
 
 ## Named heroes compound; refreshed lineups don't
 
@@ -73,9 +73,11 @@ The transferable question is not "should I open a store." It is: **what is the t
 
 ## The names travel to someone else's shelf
 
-In August 2025 Saje added its first-ever national retail partner, Ulta Beauty, launching 48 products in more than 200 US Ulta stores and on ulta.com, with about 50 more stores planned by year-end ([Retail Insider](https://retail-insider.com/retail-insider/2025/08/saje-natural-wellness-expands-retail-presence-with-launch-in-1st-national-retailer-ulta-beauty/)). CEO Barbara De Laere told [Beauty Independent](https://www.beautyindependent.com/saje-first-us-retail-partnership-ulta-beauty/) the choice was between asking people to keep coming to Saje's stores and trying to "find a partner where consumers were already shopping." The same report said the company was on track for $250 million in North American sales in 2026.
+In August 2025 Saje added its first national retail partner, Ulta Beauty, launching 48 products in more than 200 US Ulta stores and on ulta.com, with about 50 more stores planned by year-end ([Saje](https://www.prnewswire.com/news-releases/saje-natural-wellness-expands-retail-presence-with-launch-in-first-national-retailer-ulta-beauty-302522278.html)). In October 2025 Beauty Independent reported it was on track for $250 million in North American sales in 2026; we have not seen a result published.
 
-That looks like it cuts against the store-as-sampling-machine argument above. Our reading is that it depends on it. A shopper who heard "Peppermint Halo" from a friend can find it on an Ulta shelf without a Saje associate to explain anything, because the name already did the explaining. Ingredients do not travel that way. [Purdys made a similar channel move in 2025](/blog/purdys-chocolatier-teardown/) when it walked into Save-On-Foods after 118 years in its own shops. In both cases the brand waited until customers already asked for it by name.
+A year later, that shelf was already standing in for a store. When Saje announced that its Abbot Kinney shop in Los Angeles would close on August 15, 2026, the [notice](https://www.saje.com/pages/store-closure-abbot-kinney) pointed customers to its website, its Century City store and Ulta Beauty.
+
+That seems to cut against the store-as-sampling-machine argument. Our reading is that it depends on it. A shopper who heard "Peppermint Halo" from a friend can find it on an Ulta shelf without a Saje associate to explain anything, because the name already did the explaining. Ingredients do not travel that way. [Purdys made a similar channel move in 2025](/blog/purdys-chocolatier-teardown/) when it walked into Save-On-Foods after 118 years in its own shops. In both cases the brand waited until customers already asked for it by name.
 
 ## Why word of mouth is the channel, not a bonus
 

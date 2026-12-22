@@ -2,6 +2,7 @@
 title: 'Teardown: How TELUS Kept the Same Critters for a Quarter Century'
 description: 'TELUS''s animals-on-white look started at a rival it bought, then survived agency changes, a tagline update and AI production. Why owning a visual frame beats chasing a new campaign idea.'
 pubDate: 2026-11-05
+updatedDate: 2026-12-21
 lang: en
 translationKey: telus-teardown
 category: case-studies
@@ -14,7 +15,7 @@ keywords:
   - marketing teardown
 heroImage: /blog-images/telus-critters-brand-teardown.jpg
 heroImageAlt: 'A small green chameleon on a branch in front of a seamless white backdrop in a bright photo studio, with a softbox at the edge of the frame'
-quickAnswer: 'TELUS''s animals-on-white advertising began in 1997 at Clearnet, a wireless rival, working with the agency Taxi. When TELUS bought Clearnet in 2000, it adopted Clearnet''s look and its line "the future is friendly" instead of imposing its own. The system has since survived agency changes, a 2021 tagline update and AI-generated production. The lesson for a small business: own a frame you can repeat for years, and change only what goes inside it.'
+quickAnswer: 'TELUS''s animals-on-white advertising began in 1997 at Clearnet, a wireless rival, working with the agency Taxi. When TELUS bought Clearnet in 2000, it adopted Clearnet''s look and its line "the future is friendly" instead of imposing its own. The system has since survived agency changes, a 2021 tagline update, AI-generated production and a new CEO in 2026. The lesson for a small business: own a frame you can repeat for years, and change only what goes inside it.'
 faq:
   - q: 'Where did the TELUS critters come from?'
     a: 'From Clearnet, a wireless company that launched its PCS service in 1997 with the agency Taxi. According to a 2020 Strategy column, Taxi''s Jane Hope and Paul Lavoie drew the nature idea from the 1996 insect film Microcosmos, and Hope set the animals on white because she liked a Japanese aesthetic. TELUS acquired Clearnet in 2000 and adopted the look.'
@@ -26,7 +27,7 @@ faq:
 
 Cover the logo on a TELUS ad and you can probably still tell whose ad it is.
 
-That is not just our impression; it is the point. In a 2020 [Strategy](https://strategyonline.ca/2020/11/23/long-live-telus-and-its-critters/) column, CEO Darren Entwistle is cited making exactly that claim: people recognize a TELUS ad without seeing the logo. Very few brands in any category can say that, and almost none of them got there by accident.
+That is not just our impression. In a 2020 [Strategy](https://strategyonline.ca/2020/11/23/long-live-telus-and-its-critters/) column, Darren Entwistle, then CEO, is cited making exactly that claim: people recognize a TELUS ad without seeing the logo. Very few brands in any category can say that, and almost none of them got there by accident.
 
 What makes the TELUS story worth studying is not just the consistency. It is that the critters did not start at TELUS at all.
 
@@ -47,7 +48,7 @@ This is the hardest kind of brand decision, because it requires putting customer
 People call them "the critters," but the asset is not any one animal. It is a system:
 
 - **A subject from nature**, different almost every time.
-- **A plain white background**, every time.
+- **A plain white background**, almost every time.
 - **Bright colour** against that white.
 - **A friendly, slightly playful tone.**
 
@@ -60,9 +61,10 @@ That is the most useful idea in this teardown for a small business. You do not n
 Brand platforms tend to die at predictable moments: a new agency, a new marketing head, a new strategy. The critters have been through all of them.
 
 - **A new agency.** Taxi held the account for almost 18 years before The&Partnership became creative agency of record in 2014, according to [Strategy](https://strategyonline.ca/2014/06/27/telus-names-thepartnership-aor/). The critters stayed.
-- **More agencies.** In 2017 The&Partnership and Cossette formed a joint team for TELUS, and in 2023 TELUS added Rethink, Carat and Hogarth to its roster, with The&Partnership keeping the masterbrand.
+- **More agencies.** In 2017 The&Partnership and Cossette formed a joint team for TELUS, and in 2023 TELUS [added Rethink, Carat and WPP](https://www.telus.com/about/news-and-events/media-releases/TELUS-selects-Rethink-WPP-and-Carat) to its roster, with The&Partnership staying on.
 - **A detour, and a return.** In March 2023, Strategy described a new [critter campaign](https://strategyonline.ca/2023/03/07/telus-re-ups-on-its-critters-in-latest-brand-campaign/) as a recommitment to the mascots after they had been left out of a campaign about the company's environmental and social work.
 - **New production technology.** In December 2025, a Google Pixel 10 campaign with TELUS used [AI-generated critters](https://www.cossette.com/en/blog/google-pixel-telus-and-cossette-introduce-a-breakthrough-in-ai-generated-brand-storytelling), and TELUS said the critters had been at the heart of its brand for 25 years.
+- **A new chief executive.** Entwistle [retired on June 30, 2026](https://www.newswire.ca/news-releases/darren-entwistle-to-retire-june-30-after-over-26-years-of-transformational-leadership-telus-corporation-names-victor-dodig-next-president-and-ceo-849955445.html) after 26 years, and Victor Dodig took over the next day. In December 2026 the [2027 critter calendar](https://www.telus.com/calendar) could no longer be ordered online, and the [TELUS homepage](https://www.telus.com/en/) was selling Boxing Week deals "you'll fawn over" with two fawns, on black this time.
 
 The lesson is not that TELUS never wavered. It did, at least once. The lesson is that the system was clear enough that people could tell when it was missing, and bring it back.
 
@@ -82,7 +84,7 @@ Wireless service is close to a commodity. Most providers sell similar plans at s
 
 According to its CASSIES case, Clearnet deliberately chose brand-building over price-led promotion. The case reports that between Q3 1999 and Q3 2000, Clearnet's subscriber base grew 51%, against 27% for Bell Mobility and 18% for Rogers Cantel, and the work won two Gold awards. The case is also honest about its limits: no brand research was run in that period, and its editor notes that strict cause and effect is hard to prove.
 
-So treat it as a strong signal, not proof. But the logic will be familiar to any small business in a crowded category, whether that is plumbing, dentistry or coffee: if what you sell looks the same as everyone else's, how you show up becomes the difference.
+So treat it as a strong signal, not proof. Brand does not replace offers, either: for [Q3 2026](https://www.prnewswire.com/news-releases/telus-reports-third-quarter-2026-results-demonstrates-continued-discipline-in-core-telecom-advances-transformation-strategy-302931502.html), TELUS put a three-year low in mobile churn (1.01%) down to retention work, network quality and "successful promotions." But the logic will be familiar to any small business in a crowded category, whether that is plumbing, dentistry or coffee: if what you sell looks the same as everyone else's, how you show up becomes the difference.
 
 TELUS has also put its name on other people's brands. For fifteen years it held naming rights to Science World, which we covered in the [Science World teardown](/blog/science-world-advertising-teardown/).
 
@@ -94,6 +96,6 @@ TELUS has also put its name on other people's brands. For fifteen years it held 
 
 **Write it down so it survives people.** TELUS's system outlived its original agency and several marketing leaders because it was clear enough to hand over. A one-page guide does the same job for a small team; our [brand voice guide](/blog/building-a-brand-voice-guide/) shows how to write one.
 
-The critters are almost thirty years old, older than many of TELUS's customers. They have lasted because nobody had to reinvent them, only look after them.
+The critters turn thirty in 2027. They have lasted because nobody had to reinvent them, only look after them.
 
 If you want help finding the frame your business could own for the next decade, that is the work our [brand strategy](/services/brand-strategy/) service does. Or use the form below to tell us about your business.

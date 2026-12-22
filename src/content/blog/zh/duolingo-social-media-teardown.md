@@ -2,7 +2,7 @@
 title: '案例拆解：Duolingo 的「發瘋式」社群語氣——什麼時候該學、什麼時候千萬別學'
 description: '那隻綠色貓頭鷹是全網被模仿最多的品牌語氣，但九成模仿者都翻車。我們拆解瘋癲表象下的紀律，以及溫哥華在地企業真正能借用的三件事。'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: zh
 translationKey: duolingo-teardown
 category: case-studies
@@ -14,7 +14,7 @@ keywords:
   - 社群行銷案例 溫哥華
 heroImage: /blog-images/duolingo-social-media-teardown.jpg
 heroImageAlt: '一隻綠色貓頭鷹玩偶在明亮攝影棚背景前擺出戲劇化的姿勢'
-quickAnswer: 'Duolingo 的「發瘋式」語氣之所以有效，是因為它其實是一個紀律嚴明的角色：Duo 的人設固定、紅線清楚，背後的社群團隊被授權快速出手。2025 年同時示範了正反兩面：2 月的「Duo 之死」是它聲量最大的一役；但 4 月「AI 優先」內部信引發反彈後，公司暫停了尺度大的貼文，執行長事後承認這拖慢了每日活躍用戶的成長。在地商家該學的是角色紀律和出手速度，不是那份瘋癲。'
+quickAnswer: 'Duolingo 的「發瘋式」語氣之所以有效，是因為它其實是一個紀律嚴明的角色：Duo 的人設固定、紅線清楚，背後的社群團隊被授權快速出手。2025 年同時示範了正反兩面：2 月的「Duo 之死」是它聲量最大的一役；但 4 月「AI 優先」內部信引發反彈後，公司暫停了尺度大的貼文，執行長事後承認這拖慢了每日活躍用戶的成長。到 2026 年第三季，每日活躍用戶年增 29%，他說主要是因為用戶留得更久。在地商家該學的是角色紀律和出手速度，不是那份瘋癲。'
 faq:
   - q: '為什麼 Duolingo 的發瘋式語氣有效，別的品牌一學就翻車？'
     a: '因為它根本不是隨機發瘋，而是一場紀律嚴明的角色扮演。Duo 這隻貓頭鷹有一致的人設、清楚的紅線，背後還有一支被充分授權、能跟上熱點速度的團隊。只抄瘋癲、不做角色系統的品牌，看起來就只是一家在硬凹的公司。'
@@ -42,7 +42,7 @@ Duolingo 從來不是以「公司」的身分發文，而是以 **Duo** 這個�
 
 ### 二、瘋癲，但圍著柵欄
 
-這個語氣看起來失控，仔細看卻驚人地一致：Duo 只對「你沒上課」這件事陰森，從不對「人」陰森；玩笑永遠打在品牌自己身上，不打在用戶身上。角色是混亂的，但運作角色的系統極有紀律——明確的人設、清楚的禁區，不管是蹭熱點還是發產品公告，語氣都認得出來。這正是一份品牌語氣指南在發揮作用，也是我們在[《打造品牌語氣指南》](/zh/blog/building-a-brand-voice-guide/)裡講的那套紀律。
+這個語氣看起來失控，仔細看卻驚人地一致：Duo 只對「你沒上課」這件事陰森，從不對「人」陰森；玩笑永遠打在品牌自己身上，不打在用戶身上。角色是混亂的，但運作角色的系統極有紀律。這正是一份品牌語氣指南在發揮作用，也是我們在[《打造品牌語氣指南》](/zh/blog/building-a-brand-voice-guide/)裡講的那套紀律。
 
 ### 三、速度，來自被信任的團隊
 
@@ -58,7 +58,9 @@ Duolingo 從來不是以「公司」的身分發文，而是以 **Duo** 這個�
 
 真正值得看的是後續。2025 年 8 月的財報電話會議上，von Ahn 說他們「停掉了尺度大的貼文，改發能讓輿論轉正面的內容」。當季每日活躍用戶成長 40%，落在公司預估 40%–45% 的最低點，他直接歸因於 AI 風波（[TechCrunch](https://techcrunch.com/2025/08/07/the-backlash-against-duolingo-going-ai-first-didnt-even-matter/)）。11 月他講得更白：公司「暫停了社群上所有發瘋貼文一陣子」，貼文因此「更難爆紅」，而這「確實影響了 DAU 成長」；發瘋貼文已經重新開始，而且「回升了不少」（[Q3 2025 財報會議逐字稿](https://www.fool.com/earnings/call-transcripts/2025/11/06/duolingo-duol-q3-2025-earnings-call-transcript/)）。到了 2026 年，行銷長 Orssaud 也在主動調整：「要跟上我們這些年一路加碼的胡鬧程度，真的很難。」他拿一檔時裝週發音企劃當新方向的範本：一樣好笑、一樣出人意料，但跟「學語言」這個核心更有關係（[Net Influencer](https://www.netinfluencer.com/duolingo-cmo-talks-risk-trust-and-knowing-when-to-pull-back/)）。
 
-依我們的解讀，這段有三個教訓。第一，角色沒辦法用玩笑化解一個顧客不買單的經營決策；語氣能被信任的程度，取決於背後那家公司——這跟我們在 [AI 社群素材的邊界](/zh/blog/ai-social-content-boundaries/)裡講的信任算術是同一回事。第二，那份瘋癲是真的在幹活：執行長自己都把「關掉它」和用戶成長放緩連在一起。第三，加碼有天花板，連 Duolingo 都在把笑點拉回產品本身。對照 [Lush](/zh/blog/lush-social-media-exit-teardown/)：它在 2021 年刻意離開、而且至今沒回去——在那裡，沉默本身就是訊息。
+2026 年的數字補上一個但書。第三季每日活躍用戶達 6,490 萬，年增 29%。公司的[股東信](https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm)說，跟 Brawl Stars、Eggy Party（蛋仔派對）兩款手機遊戲的合作都由 Duo 登場，帶來「數百萬名新用戶和回流用戶」。但 von Ahn 11 月也對投資人說，活躍用戶的進步「絕大部分來自留存率改善」（[CX Dive](https://www.customerexperiencedive.com/news/duolingo-ceo-monetize-without-degrading-free-user-experience/873877/)）。
+
+依我們的解讀，這段有三個教訓。第一，角色沒辦法用玩笑化解一個顧客不買單的經營決策；語氣能被信任的程度，取決於背後那家公司——這跟我們在 [AI 社群素材的邊界](/zh/blog/ai-social-content-boundaries/)裡講的信任算術是同一回事。第二，那份瘋癲是真的在幹活：執行長自己都把「關掉它」和用戶成長放緩連在一起；不過角色只負責把人帶進門，留住人的是產品。第三，加碼有天花板，連 Duolingo 都在把笑點拉回產品本身。對照 [Lush](/zh/blog/lush-social-media-exit-teardown/)：它在 2021 年刻意離開、而且至今沒回去——在那裡，沉默本身就是訊息。
 
 ## 為什麼模仿者會翻車
 

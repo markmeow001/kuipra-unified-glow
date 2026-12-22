@@ -2,7 +2,7 @@
 title: 'How to Choose a Marketing Agency in Vancouver: The Questions That Actually Matter'
 description: 'An honest buyer''s guide from an agency: what to define before you shop, the questions worth asking, and the red flags that should end the conversation.'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: choose-agency-vancouver
 category: brand-strategy
@@ -26,13 +26,13 @@ faq:
     a: 'Not on the strength of the promise. Nobody controls what AI assistants say, and their answers vary from run to run: a January 2026 SparkToro and Gumshoe study found less than a 1-in-100 chance that ChatGPT or Google''s AI gave the same list of brands twice. Google also says optimizing for its AI search is still SEO, with no special files or markup required. Hire for solid fundamentals and transparent tracking, not for a guarantee.'
 ---
 
-Let's get the disclosure out of the way: we're a marketing agency, so we have an obvious interest in how you make this decision. But we've also sat across the table from enough Vancouver business owners burned by their last agency to know that a clear-eyed buyer is a better client — for us and for whoever you end up choosing. So here's the guide we wish every prospect had read first. (Updated November 2026 with a section on judging the AI and GEO claims that now appear in almost every pitch.)
+Let's get the disclosure out of the way: we're a marketing agency, so we have an obvious interest in how you make this decision. But a clear-eyed buyer is a better client, for us and for whoever you end up choosing, so here's the guide we wish every prospect had read first. (Updated December 2026: what a Google Partner badge tells you, and Google's spam rule on AI answers.)
 
 ## Before you shop: know what you're actually buying
 
 The most common purchasing mistake isn't picking the wrong agency. It's buying the wrong thing.
 
-Most agency services fall into two buckets: **strategy** (positioning, audience, message, plan) and **execution** (content, ads, community management, production). Plenty of businesses buy execution — more posts, more ads — when the real problem is that nobody has decided what the brand should say or to whom. Execution on top of a vague strategy just makes the vagueness louder. We've written before about [why that order matters](/blog/brand-strategy-vs-marketing-tactics/); read that first if you're not sure which bucket your problem lives in.
+Most agency services fall into two buckets: **strategy** (positioning, audience, message, plan) and **execution** (content, ads, community management, production). Plenty of businesses buy execution — more posts, more ads — when the real problem is that nobody has decided what the brand should say or to whom. We've written before about [why that order matters](/blog/brand-strategy-vs-marketing-tactics/); read that first if you're not sure which bucket your problem lives in.
 
 If you can't articulate your positioning in one sentence, you need strategy before you need a content calendar — and the right first engagement is small and strategic (the kind of [brand strategy work](/services/brand-strategy/) that ends in a decision, not a deck), not a twelve-month execution retainer.
 
@@ -47,11 +47,13 @@ It also helps to know roughly what the work should cost before anyone quotes you
 5. **What do you need from us?** Agencies that promise results with zero involvement from you are lying. The honest answer includes your time — approvals, subject-matter input, access.
 6. **Who owns the accounts and assets?** Ad accounts, social logins, creative files, audience data — all of it should live in accounts *you* own, with the agency granted access. An agency that insists on owning your ad account or holding your logins is building leverage for the day you try to leave. This one is non-negotiable, and Google backs it: its [guide for advertisers working with third parties](https://support.google.com/adspolicy/answer/9457109) says an agency should set up a separate Ads account for you, and that you're entitled at minimum to your ads' clicks, impressions and total cost.
 
+**If they show you a Google Partner badge,** know what it covers. [Google's requirements](https://support.google.com/google-ads/answer/9702452?hl=en) are a 70% optimization score, US$10,000 in ad spend across managed accounts over 90 days, and certification for at least half of the agency's account strategists. That tells you they run Google Ads regularly. It says nothing about SEO, social media or the results you'll get, and Google's [badge rules](https://support.google.com/google-ads/answer/9028798?hl=en) bar using it to imply an affiliation with Google. Online, the badge must link to the agency's public Partner profile, so click it.
+
 ## Red flags that should end the conversation
 
 - **Guaranteed rankings or follower counts.** Nobody controls Google or the Instagram algorithm. Google's own [advice on hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) puts it plainly: "No one can guarantee a #1 ranking on Google." Guarantees mean either ignorance or bought followers.
-- **Guaranteed AI citations or "the top spot in ChatGPT."** Nobody controls what an AI assistant says either, and its answers change from one run to the next (more on that below). The honest version of this pitch is "we'll strengthen the signals AI tools rely on and track how often you appear."
-- **Offers to "boost" your reviews.** Paying or rewarding customers for reviews, or only asking the happy ones, breaks [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114), and the Competition Bureau has warned that businesses [can be liable for misleading reviews](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html). Our [reviews guide](/blog/google-reviews-management-guide/) covers the legitimate way to earn them.
+- **Guaranteed AI citations or "the top spot in ChatGPT."** Nobody controls what an AI assistant says either, and its answers change from one run to the next (more on that below). Shortcuts are risky too: since [May 2026](https://www.seroundtable.com/google-spam-policies-apply-ai-responses-41331.html), Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) explicitly cover "attempting to manipulate generative AI responses in Google Search." The honest version of this pitch is "we'll strengthen the signals AI tools rely on and track how often you appear."
+- **Offers to "boost" your reviews.** Rewarding customers for reviews, asking only the happy ones, or pressuring people to post while they're on your premises breaks [Google's review policy](https://support.google.com/contributionpolicy/answer/7400114), and the Competition Bureau has warned that businesses [can be liable for misleading reviews](https://www.canada.ca/en/competition-bureau/news/2024/01/online-reviews-posted-by-employees-businesses-could-be-liable.html). Our [reviews guide](/blog/google-reviews-management-guide/) covers the legitimate way to earn them.
 - **A package quoted before they've asked about your business.** One-size pricing before discovery means one-size work after it.
 - **No questions for you.** If the whole meeting is them presenting, they're selling a product, not solving your problem.
 - **Long lock-in contracts with no exit.** Confident agencies earn renewal monthly. Twelve months with no out clause is a retention strategy substituting for a results strategy.
@@ -85,6 +87,6 @@ None of these is inherently right. What matters is that the agency can explain t
 
 ## Reduce the risk: start with a trial project
 
-You don't have to decide everything on day one. A scoped four-to-eight-week engagement — a strategy sprint, one campaign, a single-channel audit — shows you how an agency thinks, communicates, and reports, at a fraction of a retainer's commitment. Agencies confident in their work welcome this. The ones that push hard for the annual contract before proving anything are answering your most important question for you.
+You don't have to decide everything on day one. A scoped four-to-eight-week engagement — a strategy sprint, one campaign, a single-channel audit — shows you how an agency thinks, communicates, and reports, at a fraction of a retainer's commitment. Confident agencies welcome this. The ones that push hard for the annual contract before proving anything are answering your most important question for you.
 
 Choosing well is mostly about asking better questions than the pitch deck was built to answer. If you'd like to see how we answer them, [email Charlene](mailto:info@kuipra.ca) — trial projects welcome.

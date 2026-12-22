@@ -2,7 +2,7 @@
 title: 'When to Rebrand a Company: 4 Real Triggers and a Safe Switch'
 description: 'Wondering when to rebrand your company? The four triggers that actually justify it, the reasons that don''t, and how to switch without losing the customers you have.'
 pubDate: 2026-07-29
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: when-to-rebrand
 category: brand-strategy
@@ -16,12 +16,12 @@ keywords:
   - brand equity audit
 heroImage: /blog-images/when-to-rebrand-guide.jpg
 heroImageAlt: 'Old and new brand signage side by side during a business transition'
-quickAnswer: 'Rebrand a company when the current brand blocks the business: the name no longer describes what you sell, a merger or pivot put two audiences under one brand, a real reputation reset is needed, or a new positioning contradicts the old identity. Boredom and a new owner''s taste are not reasons; those usually call for a refresh that keeps the name and what customers recognize. If you do switch, run old and new side by side for one to three months, redirect every old URL, and check Google''s Business Profile name rules before choosing the new name.'
+quickAnswer: 'Rebrand a company when the current brand blocks the business: the name no longer describes what you sell, a merger or pivot put two audiences under one brand, a real reputation reset is needed, or a new positioning contradicts the old identity. Boredom and a new owner''s taste are not reasons; those usually call for a refresh that keeps the name and what customers recognize. If you do switch, run old and new side by side for one to three months, redirect every old URL, and check B.C. name approval, the trademark database and Google''s Business Profile rules before choosing the new name.'
 faq:
   - q: 'When should a company rebrand?'
     a: 'A company should rebrand when the current brand blocks the business: the name no longer describes what you sell, an acquisition or pivot merged two audiences, a genuine reputation reset follows real operational change, or a repositioning contradicts the old identity. Boredom, a new decision-maker''s taste, or trend-chasing are not valid triggers — those call for a refresh at most.'
-  - q: 'How do I know if my business actually needs a rebrand?'
-    a: 'A rebrand is justified when the current brand actively blocks where the business is going — the name no longer describes what you sell, you serve a merged or different audience, or a repositioning is underway that the old identity cannot carry. If the brand still works and you are simply tired of it, that is a refresh problem, not a rebrand problem.'
+  - q: 'What should I check before choosing a new business name in B.C.?'
+    a: 'Check three things before paying for design. First, B.C. name approval: a request costs $30 and an approved name is held for 56 days. Second, the federal trademark database, because a registered trademark is a separate right that covers all of Canada. Third, Google''s Business Profile rules, which decide whether you keep your reviews. This is general information, not legal advice.'
   - q: 'Will rebranding hurt my SEO and Google reviews?'
     a: 'Search authority can carry over if you set 301 redirects from every old URL to its new equivalent, keep them for at least a year as Google recommends, and update your directory listings. Reviews depend on how big the name change is. Under Google''s Business Profile rules, a minor change that keeps the same proper nouns, services and category can be edited on your existing profile, so the reviews stay; an entirely new name is treated as a new business, so the old profile is marked closed and the new one starts without reviews.'
   - q: 'How long should the transition period between old and new brand last?'
@@ -32,7 +32,7 @@ faq:
 
 The most expensive sentence in branding is "let's just start fresh." The second most expensive is "let's never touch it."
 
-We meet businesses at both extremes: owners who want to torch a brand that customers still love, and owners clinging to a name that stopped describing the business years ago. The real skill isn't deciding *whether* rebranding is good or bad — it's diagnosing whether *your* situation calls for it, and if so, how to switch without losing the people who already buy from you.
+We meet owners at both extremes. The real skill is diagnosing whether *your* situation calls for a rebrand, and if so, how to switch without losing the people who already buy from you.
 
 ## When to rebrand a company: the triggers that actually justify it
 
@@ -63,15 +63,23 @@ Most businesses need less surgery than they think. Three tiers:
 
 Start at tier one and only escalate when the diagnosis demands it.
 
-For a textbook refresh, look at TELUS in March 2021. "The future is friendly" became "let's make the future friendly," pink joined the purple and green, a new typeface came in, and the animals became more natural, with Canadian wildlife such as a lynx and a black bear. The white backgrounds, the animals and the friendly tone all stayed ([Campaign Canada](https://www.campaigncanada.ca/article/telus-invites-canadians-to-work-with-them-to-make-the-future-friendly/4239wg8zfh590w6gmk14m0n2xr)). Modernize the details, keep what customers recognize.
+For a textbook refresh, look at TELUS in March 2021. "The future is friendly" became "let's make the future friendly." [Campaign Canada](https://www.campaigncanada.ca/article/telus-invites-canadians-to-work-with-them-to-make-the-future-friendly/4239wg8zfh590w6gmk14m0n2xr) reported that pink joined the purple and green, a new typeface came in, and the animals became more natural, with Canadian wildlife such as a lynx and a black bear. The white backgrounds, the animals and the friendly tone all stayed.
 
 ## Audit your equity before you touch anything
 
 Before any change, ask: **what do customers actually recognize and value?** It's rarely everything. Sometimes it's the name; sometimes it's a colour, a mascot, a tagline, a storefront look. That recognized element is your equity — the thing regulars scan for.
 
-The cardinal rule: **never discard the recognized asset blindly.** If people know you by your green awning and your name, you can modernize everything else while keeping those two anchors. Rebrands fail most often not because the new identity is bad, but because it deleted the one thing people were actually attached to.
+The cardinal rule: **never discard the recognized asset blindly.** If people know you by your green awning and your name, you can modernize everything else while keeping those two anchors.
 
-Roots shows the discipline: it has kept the beaver, "est. 1973" and the Salt & Pepper name for five decades ([Roots teardown](/blog/roots-heritage-brand-teardown/)). Science World shows how sticky a name can be. TELUS paid $9 million for naming rights in 2005, and the building was formally "Science World at TELUS World of Science" for years, yet the SkyTrain station kept "Science World" throughout, and since the deal ended in 2020 Science World's own materials use just that ([Science World teardown](/blog/science-world-advertising-teardown/)). Our reading: the name customers actually use is the asset, whatever the sign says.
+Roots shows the discipline: by its own account the beaver has been there from the very beginning, and it gives signature lines lasting names such as Salt & Pepper ([Roots teardown](/blog/roots-heritage-brand-teardown/)). Science World shows how sticky a name can be. TELUS paid $9 million for naming rights in 2005, and the building was formally "Science World at TELUS World of Science" for years, yet the SkyTrain station kept "Science World" throughout, and since the deal ended in 2020 Science World's own materials use just that ([Science World teardown](/blog/science-world-advertising-teardown/)). Our reading: the name customers actually use is the asset, whatever the sign says.
+
+## Check the new name before you design anything
+
+If the diagnosis really does call for a new name, run three checks before anyone draws a logo. This is general information, not legal advice.
+
+- **B.C. name approval.** A name request costs [$30](https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/permits-licences/businesses-incorporated-companies/forms-corporate-registry), plus $100 to change an existing company's name, and an approved name is [reserved for 56 days](https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/permits-licences/businesses-incorporated-companies/approval-business-name). Only incorporated companies, cooperatives and societies can guarantee exclusive use; the Province says there is "no name protection" for a sole proprietorship or partnership.
+- **Trademark.** This is a separate, federal right: registration gives you sole use of the mark across Canada for 10 years, and the Canadian Intellectual Property Office [suggests searching existing trademarks first](https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/trademarks/trademarks-guide). Applying online costs [$491.06 for the first class](https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/trademarks/fees-trademarks) of goods or services, or $499.41 if payment arrives on or after January 1, 2027.
+- **One language on Google.** Since August 2026, a Business Profile [can't repeat the same name in two languages](https://support.google.com/business/answer/3038177), even if your sign does. Decide which version goes there.
 
 ## The transition plan
 
@@ -81,13 +89,13 @@ A rebrand is not a launch day; it's a managed overlap. The essentials:
 - **Every touchpoint, systematically.** Google Business Profile, directory listings, social handles, email signatures, invoices, packaging, uniforms. Make the list before day one; the touchpoints you forget are the ones customers screenshot.
 - **Google Business Profile, by Google's rules.** Under Google's [name guidelines](https://support.google.com/business/answer/3038177), a minor change that keeps the same proper nouns, services and category (or a name change across a multi-location business) can be edited on your existing profile. Any other new name counts as a new business: Google says to mark the old profile closed and create a new one. The profile name should also reflect the name on your storefront and website, so change it when the signage changes, not before.
 - **Redirects for SEO.** Every old URL should 301 to its new equivalent. Google's [site-move guidance](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) says permanent redirects don't cause a loss in PageRank, recommends keeping them "generally at least 1 year," and asks for a Change of Address in Search Console when the domain changes. Skip the redirects and you hand years of search authority to your competitors.
-- **Reviews continuity.** Reviews live on profiles, not on names. If your new name qualifies as a rebrand under Google's rules, editing the existing profile carries them forward. If it doesn't, the new profile starts at zero, so price that into the decision and plan how you'll [earn reviews again legitimately](/blog/google-reviews-management-guide/).
+- **Reviews continuity.** Reviews live on profiles, not on names. If Google's rules force a new profile, it starts at zero, so price that into the decision and plan how you'll [earn reviews again legitimately](/blog/google-reviews-management-guide/).
 
 ## Announce it — without apologizing
 
 The tone of the announcement matters. Don't apologize ("we know change is hard…") and don't over-explain the design process. State the reason in one confident line — "we've grown beyond what our old name described" — show the new look, and reaffirm what isn't changing: the people, the quality, the service.
 
-And whatever you do, don't go silent. The most common failure we see is the **silent rebrand**: the sign changes, the handle changes, and regulars quietly conclude the business closed or was sold to strangers. Confusion doesn't announce itself — customers simply drift away. If you've earned recognition, spend some of it telling people the story.
+And whatever you do, don't go silent. The most common failure we see is the **silent rebrand**: the sign changes, the handle changes, and regulars quietly conclude the business closed or was sold to strangers.
 
 ## The takeaway
 

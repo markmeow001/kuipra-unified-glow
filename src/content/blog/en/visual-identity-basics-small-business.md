@@ -2,7 +2,7 @@
 title: 'Visual Identity on a Small Budget: What Actually Needs to Be Consistent'
 description: 'You don''t need a brand book. You need one colour rule, two typefaces, a photo style, and a logo that survives 40 pixels. The minimum viable identity kit, explained.'
 pubDate: 2026-08-20
-updatedDate: 2026-11-06
+updatedDate: 2026-12-21
 lang: en
 translationKey: visual-identity-basics
 category: brand-strategy
@@ -37,7 +37,9 @@ Four decisions. That's the whole kit.
 
 ### One primary colour, one accent — used everywhere
 
-Not a palette of six. One colour that owns your brand, one accent for contrast, applied to every post, sign, and document without exception. Restraint is what creates recognition, not spend: a single colour repeated two hundred times beats six colours rotated tastefully.
+Not a palette of six. One colour that owns your brand, one accent for contrast, applied to every post, sign, and document without exception. A single colour repeated two hundred times beats six rotated tastefully.
+
+Before you lock the pair, run it through a free online contrast checker. The web accessibility standard asks for [at least 4.5:1 for normal text and 3:1 for large text](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). A pale accent that fails can still be a background, but don't set prices or opening hours in it.
 
 ### Two typefaces, with clear jobs
 
@@ -61,14 +63,14 @@ Once those four hold, one signature detail can do work a logo can't. Herschel's 
 
 If you can only enforce the system in a few places, enforce it here:
 
-- **The social feed grid.** Nine recent posts, seen in one glance, is your storefront window. This is where the covered-name test is passed or failed. Note that Instagram [switched profile grids](https://www.engadget.com/social-media/instagram-swoops-in-with-3-minute-reels-and-rectangular-profile-grids-as-the-tiktok-ban-gets-real-201316339.html) from squares to taller rectangles in early 2025, so templates designed as squares get cropped in the grid view. Keep text and logos away from the edges, and check how each template looks on your profile, not just in the post.
+- **The social feed grid.** Nine recent posts, seen in one glance, is your storefront window. This is where the covered-name test is passed or failed. Instagram [switched profile grids](https://www.engadget.com/social-media/instagram-swoops-in-with-3-minute-reels-and-rectangular-profile-grids-as-the-tiktok-ban-gets-real-201316339.html) from squares to taller rectangles in early 2025. Buffer's [2026 size guide](https://buffer.com/resources/instagram-image-size/) puts feed posts at 1080 x 1350 pixels and grid thumbnails at 3:4, so keep text and logos inside that centre area, and check each template on your profile, not just in the post.
 - **Packaging and signage.** Physical encounters repeat with the same customers — repetition is the whole mechanism.
 - **Proposals and invoices.** The identity should keep working while money changes hands, not dissolve into a default Word template at the exact moment trust matters.
-- **Email.** Header, colours, sign-off. Low effort, high frequency.
+- **Email.** Header, colours, sign-off.
 
 ## The mistakes that erase recognition
 
-We see the same four constantly: a different template every post, because novelty feels like effort. Five fonts, because each new graphic invited a new choice. A logo too intricate to survive small sizes, so it gets inconsistently cropped instead. And the most expensive one — the trend-chasing rebrand. Aesthetic consistency compounds; it's the same lesson we pulled from [our Aritzia teardown](/blog/aritzia-social-strategy-teardown/), where a feed reads as one continuous visual system you'd recognize without the handle. A refresh every eighteen months resets that meter to zero and hands the compounding back. If you're itching to change, our guide on [when to rebrand](/blog/when-to-rebrand-guide/) helps separate a real business reason from plain boredom.
+We see the same four constantly: a different template every post, because novelty feels like effort. Five fonts, because each new graphic invited a new choice. A logo too intricate to survive small sizes, so it gets inconsistently cropped instead. And the most expensive one — the trend-chasing rebrand. Aesthetic consistency compounds; it's the same lesson we pulled from [our Aritzia teardown](/blog/aritzia-social-strategy-teardown/), where a feed reads as one continuous visual system you'd recognize without the handle. If you're itching to change, our guide on [when to rebrand](/blog/when-to-rebrand-guide/) helps separate a real business reason from plain boredom.
 
 ## Put the system on one page
 
@@ -76,6 +78,6 @@ Colours with hex codes. Both typefaces and their roles. Three or four photo do/d
 
 ## The bilingual layer
 
-For many Vancouver businesses, the identity has to work in English and Chinese — and this is where DIY systems quietly break. Your Latin typeface has no Chinese companion by default; choose a pairing that matches its weight and mood, or the two languages will look like two brands. And Chinese is denser: the same message takes fewer characters carrying more visual weight each, so a layout sized for an English sentence can feel empty or cramped in translation. Test every template with both languages before you lock it.
+For many Vancouver businesses, the identity has to work in English and Chinese — and this is where DIY systems quietly break. Your Latin typeface has no Chinese companion by default; choose a pairing that matches its weight and mood, or the two languages will look like two brands. A free starting point is Noto Sans TC, a Traditional Chinese font [under the SIL Open Font License](https://github.com/google/fonts/tree/main/ofl/notosanstc) whose single variable file covers multiple weights, so you can match your English bold and regular. And Chinese is denser: the same message takes fewer characters carrying more visual weight each, so a layout sized for an English sentence can feel empty or cramped in translation. Test every template with both languages before you lock it.
 
 Want an identity kit your whole team can actually follow? [Email Charlene](mailto:info@kuipra.ca) and we'll build the one-pager with you, as part of our [brand strategy](/services/brand-strategy/) work.
