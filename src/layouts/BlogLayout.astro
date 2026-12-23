@@ -371,10 +371,13 @@ const t = {
     margin-top: 120px;
     padding: 32px 48px;
   }
+  /* Both rows wrap rather than push the page wider than the screen. */
   .footer-bottom {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+    gap: 12px 16px;
   }
   .footer-copy {
     font-size: 13px;
@@ -382,7 +385,8 @@ const t = {
   }
   .footer-links {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 8px 20px;
     align-items: baseline;
   }
   .footer-links a {
@@ -409,6 +413,17 @@ const t = {
     }
     footer {
       padding: 24px;
+    }
+    /* Stacked and centred, as the homepage footer is on a phone. */
+    .footer-bottom {
+      flex-direction: column;
+      flex-wrap: nowrap;
+    }
+    .footer-links {
+      justify-content: center;
+    }
+    .footer-copy {
+      text-align: center;
     }
   }
 </style>
