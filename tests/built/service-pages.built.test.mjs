@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { parse } from 'node-html-parser';
-import { SERVICES } from '../../src/data/services.ts';
+import { SERVICES } from '../../src/data/services/index.ts';
 
 const DIST = new URL('../../dist/', import.meta.url);
 const LANGS = ['en', 'zh'];

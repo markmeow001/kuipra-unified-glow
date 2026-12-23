@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { CATEGORIES } from '../src/data/categories.ts';
 import { INDUSTRIES } from '../src/data/industries.ts';
-import { SERVICES } from '../src/data/services.ts';
+import { SERVICES } from '../src/data/services/index.ts';
 import { buildLlmsTxt } from '../src/lib/llms.ts';
 import {
   absolutizeLinks,

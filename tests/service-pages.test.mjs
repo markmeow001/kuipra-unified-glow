@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
 import { test } from 'node:test';
-import { SERVICES } from '../src/data/services.ts';
+import { SERVICES } from '../src/data/services/index.ts';
 import { pickServicePosts, serviceFacts, serviceFaq } from '../src/lib/service-page.ts';
 
 const LANGS = ['en', 'zh'];

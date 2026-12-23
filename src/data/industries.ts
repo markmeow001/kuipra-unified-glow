@@ -19,7 +19,7 @@ interface IndustryLocale {
 export interface Industry {
   slug: string;
   heroImage: string;
-  /** Service slugs from src/data/services.ts, in display order. */
+  /** Service slugs from src/data/services/, in display order. */
   services: string[];
   /** Journal slugs; unpublished ones are skipped at build time. */
   related: string[];
