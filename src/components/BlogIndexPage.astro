@@ -171,7 +171,8 @@ function excerpt(post: Post): string {
   }
   .post-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    /* 300px columns, but never wider than the list itself on a small phone. */
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
     gap: 40px 32px;
   }
   .post-card {
