@@ -1,5 +1,10 @@
 interface ServiceLocale {
+  /** Short service name: navigation, cards, breadcrumbs and llms.txt. */
   name: string;
+  /** Page H1: the service and the city, in the words people search with. */
+  heading: string;
+  /** Opening sentence that stands on its own: who, where, for whom, what. */
+  lede: string;
   metaTitle: string;
   metaDescription: string;
   tagline: string;
@@ -16,6 +21,8 @@ export interface Service {
   formValue: string;
   /** Related journal article slugs (language-neutral). */
   related: string[];
+  /** Journal slug of a client case study that shows this service at work. */
+  caseStudy?: string;
   en: ServiceLocale;
   zh: ServiceLocale;
 }
@@ -28,9 +35,14 @@ export const SERVICES: Service[] = [
       'instagram-tiktok-xiaohongshu-which-platform-vancouver',
       'content-calendar-for-small-business',
       'bilingual-social-media-account-strategy',
+      'xiaohongshu-marketing-vancouver',
     ],
+    caseStudy: 'level-best-concrete-lifting-case-study',
     en: {
       name: 'Social Media Management',
+      heading: 'Social Media Management in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual (English and Chinese) marketing agency in Greater Vancouver that manages Instagram, TikTok, Xiaohongshu (RED) and WeChat accounts for local businesses.',
       metaTitle: 'Social Media Management Vancouver | Kuipra Communications',
       metaDescription:
         'Full-service social media management for Vancouver businesses: strategy, content, community and reporting — in English and Chinese.',
@@ -74,6 +86,10 @@ export const SERVICES: Service[] = [
           a: 'Instagram, TikTok, Facebook and LinkedIn on the Western side, plus Xiaohongshu (RED) and WeChat for Chinese-speaking audiences. We recommend the mix based on where your customers actually discover businesses like yours — usually one or two platforms done well.',
         },
         {
+          q: 'Do you manage Xiaohongshu (RED) accounts?',
+          a: 'Yes. Kuipra takes on Xiaohongshu (RED) account management for Vancouver businesses: account positioning, content planning, on-site shoots, writing and publishing notes, replying to comments and monthly reporting. Notes are written natively in Chinese for the platform, not translated from your English posts.',
+        },
+        {
           q: 'Do you create the content or do we?',
           a: 'We handle strategy, copywriting, design and editing. We will occasionally need raw material from you — product shots, event access, subject-matter input — and we make that as light as possible with a simple monthly capture routine.',
         },
@@ -85,6 +101,9 @@ export const SERVICES: Service[] = [
     },
     zh: {
       name: '社群經營管理',
+      heading: '溫哥華社群代操與經營管理',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷團隊，替在地商家代操 Instagram、TikTok、小紅書和微信。',
       metaTitle: '溫哥華社群代操與經營管理｜Kuipra Communications',
       metaDescription:
         '溫哥華企業的全方位社群經營：策略、內容、社群互動與月報，中英雙語一個團隊搞定，涵蓋 IG、TikTok、小紅書、微信。',
@@ -128,6 +147,10 @@ export const SERVICES: Service[] = [
           a: '西方平台包括 Instagram、TikTok、Facebook、LinkedIn；中文受眾則有小紅書和微信。我們會根據你的客人實際在哪裡「發現」同類型商家來建議組合——通常是一到兩個平台做深做好。',
         },
         {
+          q: '你們有接小紅書代操嗎？',
+          a: '有。Kuipra 承接溫哥華商家的小紅書代操（中國大陸多稱「代運營」）：帳號定位、內容企劃、到店拍攝、筆記撰寫與發佈、留言互動和每月報告。筆記用中文原生撰寫，不是把英文貼文翻譯過去。',
+        },
+        {
           q: '內容是你們做還是我們做？',
           a: '策略、文案、設計、剪輯都由我們處理。偶爾需要你提供素材——產品照、活動現場、專業知識輸入——我們會用簡單的每月拍攝例行流程把你的負擔降到最低。',
         },
@@ -146,8 +169,12 @@ export const SERVICES: Service[] = [
       'building-a-brand-voice-guide',
       'content-calendar-for-small-business',
     ],
+    caseStudy: 'level-best-concrete-lifting-case-study',
     en: {
       name: 'Content Creation',
+      heading: 'Content Creation in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual marketing agency in Greater Vancouver that produces copy, visuals and short-form video for local businesses, written natively in English and Chinese.',
       metaTitle: 'Content Creation Vancouver | Copy, Visuals & Video | Kuipra',
       metaDescription:
         'Original copy, visuals and short-form video for Vancouver brands — strategic content built to position, not just fill a feed.',
@@ -198,10 +225,17 @@ export const SERVICES: Service[] = [
           q: 'What does a typical monthly content package include?',
           a: 'Most clients combine a set number of written posts, designed graphics and short videos per month, planned on a shared calendar. Volume depends on your cadence and platforms — we scope it around what your audience needs, not a fixed bundle.',
         },
+        {
+          q: 'Do you create content in both English and Chinese?',
+          a: 'Yes. Kuipra works in English, Traditional Chinese and Simplified Chinese. Each language is written natively for its audience and platform, not translated from the other.',
+        },
       ],
     },
     zh: {
       name: '傳達內容創作',
+      heading: '溫哥華內容創作：文案、視覺與短影音',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷團隊，替在地商家製作文案、視覺素材和短影音，中英文都原生撰寫，不靠翻譯。',
       metaTitle: '溫哥華內容創作｜文案、視覺與短影音｜Kuipra',
       metaDescription:
         '為溫哥華品牌打造原創文案、視覺與短影音——每件內容都有策略目的，不只是填滿版面。',
@@ -252,6 +286,10 @@ export const SERVICES: Service[] = [
           q: '一般的每月內容方案包含什麼？',
           a: '多數客戶是每月固定數量的文案貼文、設計視覺與短影音，排進共享日曆。量體取決於你的節奏和平台——我們按受眾需要來規劃，不是賣固定套餐。',
         },
+        {
+          q: '內容可以中英文都做嗎？',
+          a: '可以。Kuipra 的工作語言是英文、繁體中文和簡體中文；每種語言都針對受眾和平台原生撰寫，不是互相翻譯。',
+        },
       ],
     },
   },
@@ -265,6 +303,9 @@ export const SERVICES: Service[] = [
     ],
     en: {
       name: 'Brand Strategy & Personal Branding',
+      heading: 'Brand Strategy & Personal Branding in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual marketing agency in Greater Vancouver that builds brand strategy for local businesses and founders: positioning, messaging, brand voice and personal branding.',
       metaTitle: 'Brand Strategy Vancouver | Positioning & Personal Branding | Kuipra',
       metaDescription:
         'Brand positioning, messaging and personal branding for Vancouver businesses and founders — clarity first, then content.',
@@ -315,10 +356,17 @@ export const SERVICES: Service[] = [
           q: 'What is personal branding, practically?',
           a: 'A deliberate system for making a founder or executive\'s expertise visible: positioning, content themes, platform choice and a sustainable publishing rhythm. Done right it compounds into inbound opportunities — clients, speaking, press — that the business brand alone cannot attract.',
         },
+        {
+          q: 'Can you do brand strategy in Chinese as well as English?',
+          a: 'Yes. Kuipra works in English, Traditional Chinese and Simplified Chinese. For brands that serve both audiences, we define one positioning and write the message natively in each language, rather than translating one into the other.',
+        },
       ],
     },
     zh: {
       name: '品牌策略及個人品牌塑造',
+      heading: '溫哥華品牌策略與個人品牌塑造',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷團隊，替在地商家和創辦人做品牌策略：定位、訊息、品牌語氣和個人品牌。',
       metaTitle: '溫哥華品牌策略｜定位、訊息與個人品牌｜Kuipra',
       metaDescription:
         '為溫哥華企業與創辦人打造品牌定位、訊息系統與個人品牌——先有清晰，再談內容。',
@@ -369,6 +417,10 @@ export const SERVICES: Service[] = [
           q: '個人品牌實際上是做什麼？',
           a: '一套讓創辦人或高管的專業被看見的刻意系統：定位、內容主題、平台選擇、可持續的發布節奏。做得對，它會複利成主動上門的機會——客戶、演講、媒體——這些是公司品牌單獨吸引不到的。',
         },
+        {
+          q: '品牌策略可以用中文進行嗎？',
+          a: '可以。Kuipra 的工作語言是英文、繁體中文和簡體中文。品牌如果同時面對兩種受眾，我們會定一套定位，再用兩種語言各自原生撰寫訊息，不是把一種翻譯成另一種。',
+        },
       ],
     },
   },
@@ -382,6 +434,9 @@ export const SERVICES: Service[] = [
     ],
     en: {
       name: 'Web Design & Development',
+      heading: 'Web Design & Development in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual marketing agency in Greater Vancouver that designs and builds websites for local businesses, in English, Chinese or both, ready for Google and AI search from launch.',
       metaTitle: 'Web Design Vancouver | SEO-Ready Brand Websites | Kuipra',
       metaDescription:
         'Elegant, fast, SEO- and AI-search-ready websites for Vancouver businesses — designed to convert and built to grow.',
@@ -436,6 +491,9 @@ export const SERVICES: Service[] = [
     },
     zh: {
       name: '網頁設計與開發',
+      heading: '溫哥華網頁設計與開發',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷團隊，替在地商家做網站設計與開發，中文、英文或雙語網站都接，上線時就為 Google 和 AI 搜尋做好準備。',
       metaTitle: '溫哥華網頁設計｜SEO 與 AI 搜尋就緒的品牌網站｜Kuipra',
       metaDescription:
         '為溫哥華企業打造優雅、快速、SEO 與 AI 搜尋就緒的網站——為轉換而設計，隨業務成長。',
@@ -498,8 +556,12 @@ export const SERVICES: Service[] = [
       'how-ai-assistants-recommend-local-businesses',
       'google-reviews-management-guide',
     ],
+    caseStudy: 'level-best-concrete-lifting-case-study',
     en: {
       name: 'Local SEO & AI Search (GEO)',
+      heading: 'Local SEO & AI Search Optimization (GEO) in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual marketing agency in Greater Vancouver that handles local SEO and AI search optimization (GEO) for local businesses, in English and Chinese.',
       metaTitle: 'Local SEO & AI Search Optimization (GEO) Vancouver | Kuipra',
       metaDescription:
         'Get found on Google Maps and recommended by AI assistants. Local SEO plus generative engine optimization (GEO) for Vancouver businesses — bilingual, measurable.',
@@ -553,6 +615,9 @@ export const SERVICES: Service[] = [
     },
     zh: {
       name: '在地 SEO 與 AI 搜尋優化（GEO）',
+      heading: '溫哥華在地 SEO 與 AI 搜尋優化（GEO）',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷團隊，替在地商家做在地 SEO 和 AI 搜尋優化（GEO）：Google 商家檔案、網站 SEO，以及 ChatGPT、Gemini 這類 AI 助理引用得到的內容。',
       metaTitle: '溫哥華在地 SEO 與 AI 搜尋優化（GEO）｜Kuipra',
       metaDescription:
         '讓 Google 地圖找得到你、讓 AI 助理推薦你。溫哥華企業的在地 SEO＋生成式引擎優化（GEO）——中英雙語、可量測。',
@@ -610,12 +675,16 @@ export const SERVICES: Service[] = [
     formValue: 'Bilingual / Chinese Marketing',
     related: [
       'marketing-to-vancouver-chinese-community',
+      'xiaohongshu-marketing-vancouver',
       'wechat-marketing-canadian-business',
       'bilingual-social-media-account-strategy',
-      'instagram-tiktok-xiaohongshu-which-platform-vancouver',
     ],
+    caseStudy: 'level-best-concrete-lifting-case-study',
     en: {
       name: 'Bilingual & Chinese-Market Marketing',
+      heading: 'Chinese Marketing Agency in Vancouver',
+      lede:
+        'Kuipra Communications is a bilingual (English and Chinese) marketing agency in Greater Vancouver that helps local businesses reach Chinese-speaking customers on Xiaohongshu (RED) and WeChat.',
       metaTitle: 'Chinese Marketing Agency Vancouver | Bilingual EN/ZH | Kuipra',
       metaDescription:
         'Reach the 500,000+ Chinese-speaking customers of Metro Vancouver natively — Xiaohongshu, WeChat and bilingual campaigns run by a team that lives in both languages.',
@@ -662,6 +731,10 @@ export const SERVICES: Service[] = [
           a: 'Mandarin and Cantonese, Traditional and Simplified Chinese writing, and English — across Xiaohongshu, WeChat, Instagram, TikTok, Google and AI search. We are a bilingual team, not an agency with a translator on call.',
         },
         {
+          q: 'Do you manage Xiaohongshu (RED) accounts for Vancouver businesses?',
+          a: 'Yes, it is one of the main things we do for the Chinese-speaking market. Kuipra takes on Xiaohongshu (RED) account management for Vancouver businesses: account positioning, content planning, on-site shoots, writing and publishing notes, replying to comments and monthly reporting, kept consistent with your brand on Instagram and WeChat.',
+        },
+        {
           q: 'My business is not Chinese-owned — does this still work for me?',
           a: 'Yes — some of the biggest wins are non-Chinese businesses entering the market: restaurants, clinics, beauty, real estate and retail that Chinese-speaking customers already buy from, just via competitors who show up in their language. If your product serves this audience, the channel gap is your opportunity.',
         },
@@ -669,6 +742,9 @@ export const SERVICES: Service[] = [
     },
     zh: {
       name: '雙語與華人市場行銷',
+      heading: '溫哥華華人行銷公司',
+      lede:
+        'Kuipra Communications 是大溫哥華的中英雙語行銷公司，承接小紅書代操、微信經營和中英雙語行銷活動，替在地商家接觸說中文的客人。',
       metaTitle: '溫哥華華人行銷公司｜中英雙語行銷｜Kuipra',
       metaDescription:
         '用母語觸及大溫 50 萬華語客群——小紅書、微信與中英雙語行銷，由真正活在兩種語言裡的團隊操盤。',
@@ -713,6 +789,14 @@ export const SERVICES: Service[] = [
         {
           q: '你們實際支援哪些語言和平台？',
           a: '國語和粵語、繁體與簡體書寫、加上英文——涵蓋小紅書、微信、Instagram、TikTok、Google 與 AI 搜尋。我們是雙語團隊，不是「有配合譯者」的公司。',
+        },
+        {
+          q: '你們有接小紅書代操嗎？',
+          a: '有，這是我們華人市場行銷的主要項目之一。Kuipra 承接溫哥華商家的小紅書代操：帳號定位、內容企劃、到店拍攝、筆記撰寫與發佈、留言互動和每月報告，並和你在 Instagram、微信上的品牌樣貌保持一致。',
+        },
+        {
+          q: '「行銷」「營銷」「推廣」是同一件事嗎？',
+          a: '大致是同一件事，只是各地用詞不同：台灣多說「行銷」，中國大陸和香港多說「營銷」或「推廣」；小紅書「代操」在中國大陸叫「代運營」。不管你習慣哪一種說法，我們都服務；內容會依你的受眾用繁體或簡體撰寫。',
         },
         {
           q: '我的生意不是華人開的，這對我有用嗎？',

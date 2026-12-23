@@ -33,7 +33,7 @@ faq:
 
 If any of your customers are Chinese-speaking, you've probably heard the question already: "Are you on Xiaohongshu?" The people asking aren't making small talk about social media — they're telling you **where they found you, or where they failed to**.
 
-We run bilingual social media for Vancouver businesses. This guide explains what Xiaohongshu actually is, which businesses should care, what doing it well takes, what an agency costs, and how to avoid the most expensive mistakes.
+We run bilingual social media for Vancouver businesses, and Xiaohongshu account management is part of that work. This guide explains what Xiaohongshu actually is, which businesses should care, what doing it well takes, what an agency costs, and how to avoid the most expensive mistakes.
 
 ## What Xiaohongshu is in Metro Vancouver: a search engine, not another Instagram
 
@@ -107,4 +107,4 @@ So screening takes one question: **"How often will you shoot in my store?"** No 
 
 ## Where we fit
 
-Kuipra is a Vancouver-based team, and [bilingual and Chinese-market marketing](/services/chinese-marketing/) is one of our core services: native content in both languages, on-site shoots, and one coherent brand across Xiaohongshu and Instagram. If you want a straight answer on whether Xiaohongshu fits your business, [email us](mailto:info@kuipra.ca) or use the form below.
+Kuipra is a Vancouver-based team that takes on Xiaohongshu (RED) account management: account positioning, content planning, on-site shoots, writing and publishing notes, replying to comments and monthly reporting. It is part of our [bilingual and Chinese-market marketing](/services/chinese-marketing/) and [social media management](/services/social-media-management/) services, with native content in both languages and one coherent brand across Xiaohongshu and Instagram. If you want a straight answer on whether Xiaohongshu fits your business, [email us](mailto:info@kuipra.ca) or use the form below.

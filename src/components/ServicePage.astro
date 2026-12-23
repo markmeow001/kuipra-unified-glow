@@ -2,7 +2,9 @@
 import BlogLayout from '../layouts/BlogLayout.astro';
 import { ORG_ID } from '../lib/org';
 import ContactForm from './ContactForm.astro';
-import { getPosts, postPath, type Post } from '../lib/blog';
+import { getPosts, postPath } from '../lib/blog';
+import { COMPANY_NAME, EMAIL } from '../data/company';
+import { pickServicePosts, serviceFacts, serviceFaq } from '../lib/service-page';
 import type { Service } from '../data/services';
 
 interface Props {
@@ -18,13 +20,11 @@ const path = `${base}${service.slug}/`;
 const altPath = `${altBase}${service.slug}/`;
 const SITE = 'https://www.kuipra.ca';
 
-const posts = await getPosts(lang);
-const designated = service.related
-  .map((slug) => posts.find((p) => p.id === `${lang}/${slug}`))
-  .filter((p): p is Post => Boolean(p));
-// Keep the row full: pad with the latest other live posts up to 4 cards.
-const fill = posts.filter((p) => !designated.includes(p));
-const related = [...designated, ...fill].slice(0, 4);
+// getPosts() returns live posts only, so nothing unpublished is linked.
+const { caseStudy, related } = pickServicePosts(service, lang, await getPosts(lang));
+
+const facts = serviceFacts(lang);
+const faq = serviceFaq(service, lang);
 
 const serviceLd = {
   '@context': 'https://schema.org',
@@ -40,9 +40,9 @@ const serviceLd = {
   provider: {
     '@type': 'ProfessionalService',
     '@id': ORG_ID,
-    name: 'Kuipra Communications',
+    name: COMPANY_NAME,
     url: SITE,
-    email: 'info@kuipra.ca',
+    email: EMAIL,
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Vancouver',
@@ -55,7 +55,7 @@ const serviceLd = {
 const faqLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: s.faq.map(({ q, a }) => ({
+  mainEntity: faq.map(({ q, a }) => ({
     '@type': 'Question',
     name: q,
     acceptedAnswer: { '@type': 'Answer', text: a },
@@ -80,6 +80,9 @@ const t = {
   pains: lang === 'zh' ? '如果這聽起來像你' : 'Does this sound familiar?',
   deliverables: lang === 'zh' ? '服務內容' : "What's included",
   process: lang === 'zh' ? '我們怎麼做' : 'How we work',
+  caseStudy: lang === 'zh' ? '實際案例' : 'In practice',
+  caseLink: lang === 'zh' ? '看完整案例 →' : 'Read the case study →',
+  facts: lang === 'zh' ? '服務概要' : 'At a glance',
   faq: lang === 'zh' ? '常見問題' : 'Frequently Asked Questions',
   related: lang === 'zh' ? '相關文章' : 'From the Journal',
   allServices: lang === 'zh' ? '← 所有服務' : '← All services',
@@ -100,7 +103,8 @@ const t = {
       <div class="svc-head-text">
         <a href={base} class="svc-back">{t.allServices}</a>
         <p class="journal-eyebrow">{s.tagline}</p>
-        <h1>{s.name}</h1>
+        <h1>{s.heading}</h1>
+        <p class="svc-lede">{s.lede}</p>
         <p class="svc-intro">{s.intro}</p>
         <a href="#contact" class="svc-cta-top">
           {lang === 'zh' ? '聯繫我們 →' : 'Get in touch →'}
@@ -145,9 +149,36 @@ const t = {
       </ol>
     </section>
 
+    {caseStudy && (
+      <section>
+        <h2>{t.caseStudy}</h2>
+        <div class="svc-case">
+          <h3>
+            <a href={postPath(caseStudy)}>{caseStudy.data.title}</a>
+          </h3>
+          <div class="svc-case-text">
+            <p>{caseStudy.data.quickAnswer ?? caseStudy.data.description}</p>
+            <span class="svc-case-more" aria-hidden="true">{t.caseLink}</span>
+          </div>
+        </div>
+      </section>
+    )}
+
+    <section class="svc-facts">
+      <h2>{t.facts}</h2>
+      <dl>
+        {facts.map((row) => (
+          <div>
+            <dt>{row.label}</dt>
+            <dd>{row.href ? <a href={row.href}>{row.value}</a> : row.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
     <section class="svc-faq">
       <h2>{t.faq}</h2>
-      {s.faq.map(({ q, a }) => (
+      {faq.map(({ q, a }) => (
         <details>
           <summary>{q}</summary>
           <p>{a}</p>
@@ -217,8 +248,15 @@ const t = {
     line-height: 1.12;
     margin-top: 16px;
   }
-  .svc-intro {
+  .svc-lede {
     margin-top: 24px;
+    max-width: 620px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .svc-intro {
+    margin-top: 16px;
     max-width: 620px;
     font-size: 18px;
     line-height: 1.7;
@@ -316,6 +354,82 @@ const t = {
     line-height: 1.65;
     font-weight: 300;
   }
+  .svc-case {
+    position: relative;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 40px;
+    padding: 32px 36px;
+    background: var(--paper-pure);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--orange);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .svc-case:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(13, 13, 13, 0.08);
+  }
+  .svc-case h3 {
+    font-family: var(--serif);
+    font-size: 22px;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  .svc-case h3 a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  /* The title link covers the whole card, so the card is one click target. */
+  .svc-case h3 a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .svc-case p {
+    color: var(--ink-soft);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+  .svc-case-more {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 15px;
+    color: var(--orange);
+  }
+  .svc-facts dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 48px;
+  }
+  .svc-facts dl > div {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  /* A top rule on the first row of each column, however many rows follow. */
+  .svc-facts dl > div:nth-child(-n + 2) {
+    border-top: 1px solid var(--rule);
+  }
+  .svc-facts dt {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink-faint);
+    padding-top: 3px;
+  }
+  .svc-facts dd,
+  .svc-facts dd a {
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+  .svc-facts dd a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .svc-facts dd a:hover {
+    color: var(--orange);
+  }
   .svc-faq details {
     border-bottom: 1px solid var(--rule);
     padding: 18px 0;
@@ -383,6 +497,16 @@ const t = {
     .svc-steps {
       grid-template-columns: 1fr;
     }
+    .svc-case {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .svc-facts dl {
+      grid-template-columns: 1fr;
+    }
+    .svc-facts dl > div:nth-child(2) {
+      border-top: none;
+    }
   }
   @media (max-width: 640px) {
     .svc {
@@ -390,6 +514,13 @@ const t = {
     }
     .svc-grid {
       grid-template-columns: 1fr;
+    }
+    .svc-case {
+      padding: 24px;
+    }
+    .svc-facts dl > div {
+      grid-template-columns: 1fr;
+      gap: 4px;
     }
   }
 </style>
