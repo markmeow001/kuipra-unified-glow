@@ -15,8 +15,8 @@ interface Props {
   jsonLd?: object[];
   /** Path of this page's Markdown copy, advertised to AI agents. */
   markdownHref?: string;
-  /** Which nav item is highlighted. */
-  active?: 'journal' | 'services' | 'audit';
+  /** Which nav item is highlighted. Leave out on a page with no nav item of its own. */
+  active?: 'journal' | 'services' | 'audit' | 'about';
 }
 
 const {
@@ -29,7 +29,7 @@ const {
   ogType = 'website',
   jsonLd = [],
   markdownHref,
-  active = 'journal',
+  active,
 } = Astro.props;
 
 const SITE = 'https://www.kuipra.ca';
@@ -143,7 +143,10 @@ const t = {
         <a href={servicesHome} class={active === 'services' ? 'nav-active' : ''}
           >{t.services}</a
         >
-        <a href={lang === 'zh' ? '/zh/about/' : '/about/'}>{t.about}</a>
+        <a
+          href={lang === 'zh' ? '/zh/about/' : '/about/'}
+          class={active === 'about' ? 'nav-active' : undefined}>{t.about}</a
+        >
         <a href={`${homeBase}#projects`}>{t.work}</a>
         <a href={`${homeBase}#team`}>{t.team}</a>
         <a href={blogHome} class={active === 'journal' ? 'nav-active' : ''}
